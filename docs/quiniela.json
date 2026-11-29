@@ -15,22 +15,22 @@
       },
       "pick": "2",
       "modelProbs": {
-        "p1": 21,
+        "p1": 22,
         "px": 23,
-        "p2": 56
+        "p2": 55
       },
       "marketProbs": {
         "p1": 16,
-        "px": 18,
-        "p2": 66
+        "px": 19,
+        "p2": 65
       },
       "advice": "fijo",
       "confidence": 64,
-      "xgHome": 1.22,
-      "xgAway": 2.07,
+      "xgHome": 1.24,
+      "xgAway": 2.05,
       "likelyScore": "1-1",
       "over25": 64,
-      "btts": 62,
+      "btts": 63,
       "formHome": [
         "P",
         "G",
@@ -39,15 +39,15 @@
         "G"
       ],
       "formAway": [
-        "G",
+        "P",
         "G",
         "G",
         "G",
         "G"
       ],
       "posHome": 5,
-      "posAway": 2,
-      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (64%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 2.1 goles suyos por 1.2 del rival; viene de 5G-0E-0P en sus últimos 5. Baja: Raúl Asencio (Real Madrid).",
+      "posAway": 3,
+      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (64%) que nuestras estadísticas. Real Madrid (3º) parte como favorito: se esperan 2.0 goles suyos por 1.2 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Raúl Asencio (Real Madrid).",
       "scorers": [
         {
           "player": "Luka Sucic",
@@ -85,22 +85,20 @@
           "team": "Real Madrid",
           "goals": 13,
           "perGame": 1,
-          "chance": 61,
+          "chance": 59,
           "tag": "racha",
-          "recent": 6,
+          "recent": 5,
           "window": 6,
-          "note": "en racha: 6 goles en sus últimos 5 partidos"
+          "note": "en racha: 5 goles en sus últimos 5 partidos"
         },
         {
           "player": "Jude Bellingham",
           "team": "Real Madrid",
           "goals": 5,
           "perGame": 0.38,
-          "chance": 30,
-          "tag": "racha",
+          "chance": 26,
           "recent": 2,
-          "window": 6,
-          "note": "en racha: 2 goles en sus últimos 5 partidos"
+          "window": 6
         }
       ],
       "absences": [
@@ -131,21 +129,21 @@
           "title": "Valladolid 3 - 1 Real Sociedad B"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Real Sociedad - Sevilla"
+          "src": "Marca",
+          "title": "Real Sociedad - Sevilla | Una victoria para lamer las heridas: previa, análisis, pronóstico y predicción"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Luis García Plaza podría repetir el once del derbi ante la Real Sociedad"
+          "title": "Posibles alineaciones y previa fantasy del Real Sociedad - Sevilla"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 14,
-        "px": 10,
-        "p2": 76
+        "p1": 2,
+        "px": 44,
+        "p2": 54
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 2,
@@ -246,17 +244,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 52,
-        "px": 20,
-        "p2": 28
+        "p1": 35,
+        "px": 32,
+        "p2": 33
       },
-      "publicSrc": "estimado",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.3,
-        "value": 1.505554800831399
-      },
-      "valuePick": true
+      "publicSrc": "quinielista"
     },
     {
       "n": 3,
@@ -290,11 +282,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ELCHE (55%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 18,
-        "px": 15,
-        "p2": 67
+        "p1": 2,
+        "px": 1,
+        "p2": 97
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 4,
@@ -328,11 +320,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BETIS (64%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 12,
-        "px": 11,
-        "p2": 77
+        "p1": 1,
+        "px": 1,
+        "p2": 98
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 5,
@@ -366,11 +358,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ATH.CLUB (68%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 11,
-        "px": 8,
-        "p2": 81
+        "p1": 31,
+        "px": 28,
+        "p2": 41
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 6,
@@ -405,15 +397,15 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito LEGANÉS (39%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 33,
-        "px": 22,
-        "p2": 45
+        "p1": 5,
+        "px": 5,
+        "p2": 90
       },
-      "publicSrc": "estimado",
+      "publicSrc": "quinielista",
       "surprise": {
         "sign": "X",
         "prob": 0.32,
-        "value": 1.4285427469958734
+        "value": 6.625258799171842
       },
       "valuePick": true
     },
@@ -534,17 +526,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 56,
-        "px": 17,
-        "p2": 27
+        "p1": 38,
+        "px": 31,
+        "p2": 31
       },
-      "publicSrc": "estimado",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.27,
-        "value": 1.6003542114000098
-      },
-      "valuePick": true
+      "publicSrc": "quinielista"
     },
     {
       "n": 8,
@@ -578,11 +564,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MALLORCA (53%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 25,
-        "px": 12,
-        "p2": 63
+        "p1": 2,
+        "px": 1,
+        "p2": 97
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 9,
@@ -616,11 +602,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VILLARREAL (55%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 18,
-        "px": 15,
-        "p2": 67
+        "p1": 2,
+        "px": 1,
+        "p2": 97
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 10,
@@ -654,11 +640,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito SEVILLA (75%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 6,
-        "px": 7,
-        "p2": 87
+        "p1": 1,
+        "px": 0,
+        "p2": 99
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 11,
@@ -692,11 +678,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito OSASUNA (67%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 11,
-        "px": 9,
-        "p2": 80
+        "p1": 1,
+        "px": 1,
+        "p2": 98
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 12,
@@ -731,16 +717,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BURGOS (40%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 39,
-        "px": 16,
-        "p2": 45
+        "p1": 36,
+        "px": 30,
+        "p2": 34
       },
-      "publicSrc": "estimado",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.26,
-        "value": 1.5960635139493422
-      }
+      "publicSrc": "quinielista"
     },
     {
       "n": 13,
@@ -774,11 +755,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MÁLAGA (64%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 12,
-        "px": 11,
-        "p2": 77
+        "p1": 28,
+        "px": 27,
+        "p2": 45
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 14,
@@ -812,11 +793,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VALENCIA (54%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 21,
-        "px": 14,
-        "p2": 65
+        "p1": 3,
+        "px": 0,
+        "p2": 97
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     }
   ],
   "pleno15": {
@@ -831,7 +812,7 @@
         0.109,
         0.241,
         0.268,
-        0.383
+        0.382
       ],
       "a": [
         0.416,
@@ -867,12 +848,12 @@
   "ticketValue": {
     "signs": [
       "2",
-      "X",
+      "1",
       "2",
       "2",
       "2",
       "X",
-      "X",
+      "1",
       "2",
       "2",
       "2",
@@ -881,12 +862,10 @@
       "2",
       "2"
     ],
-    "expectedHits": 7.5,
-    "pAll": 0.00804,
+    "expectedHits": 7.8,
+    "pAll": 0.018761,
     "surprises": [
-      2,
-      6,
-      7
+      6
     ]
   },
   "distribution": {
@@ -898,17 +877,17 @@
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (3 con estadísticas propias, 14 con cuotas) y se reparten los signos en 2 unos, 0 equis y 12 doses. Lo más claro: ATL.PASO-SEVILLA (2, 75%) y NUMANCIA-ATH.CLUB (2, 68%). Lo más abierto: MIRANDÉS-LEGANÉS (39%) y R.ZARAGOZA-BURGOS (40%).",
   "confidence": 56,
   "columns": 16,
-  "generatedAt": "2026-11-28T23:38:28.185Z",
+  "generatedAt": "2026-11-29T07:19:07.086Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 14,
       "laliga2": 16
     },
-    "results": 299
+    "results": 303
   },
   "aiUsed": null,
   "notes": [
-    "Las sorpresas 💎 usan una estimación de lo que juega la gente (aún no hay porcentajes publicados).",
+    "Las sorpresas 💎 usan lo que están jugando los quinielistas (el dato oficial de Loterías aún no ha salido).",
     "Sin clave de IA: textos automáticos del modelo."
   ],
   "source": "SELAE y porcentajes (eduardolosilla.es) · cuotas de casas de apuestas · futbolfantasy.com · modelo estadístico propio",
@@ -917,7 +896,7 @@
   "escrutada": 24,
   "market": {
     "odds": 14,
-    "publicSrc": "estimado"
+    "publicSrc": "quinielista"
   },
   "record": {
     "entries": [
