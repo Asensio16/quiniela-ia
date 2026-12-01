@@ -9,28 +9,28 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 17,
-        "px": 19,
-        "p2": 64
+        "p1": 16,
+        "px": 18,
+        "p2": 66
       },
       "pick": "2",
       "modelProbs": {
-        "p1": 21,
+        "p1": 19,
         "px": 22,
-        "p2": 57
+        "p2": 59
       },
       "marketProbs": {
-        "p1": 16,
-        "px": 19,
-        "p2": 65
+        "p1": 15,
+        "px": 18,
+        "p2": 67
       },
       "advice": "fijo",
-      "confidence": 64,
-      "xgHome": 1.24,
+      "confidence": 66,
+      "xgHome": 1.15,
       "xgAway": 2.11,
       "likelyScore": "1-1",
-      "over25": 65,
-      "btts": 63,
+      "over25": 63,
+      "btts": 61,
       "formHome": [
         "P",
         "P",
@@ -54,7 +54,7 @@
           "team": "Real Sociedad",
           "goals": 4,
           "perGame": 0.33,
-          "chance": 18,
+          "chance": 17,
           "recent": 2,
           "window": 6
         },
@@ -63,7 +63,8 @@
           "team": "Real Sociedad",
           "goals": 4,
           "perGame": 0.36,
-          "chance": 18,
+          "chance": 0,
+          "out": "Lesión — Disponible para la jornada 23",
           "recent": 2,
           "window": 6
         },
@@ -72,7 +73,7 @@
           "team": "Real Madrid",
           "goals": 13,
           "perGame": 1,
-          "chance": 60,
+          "chance": 61,
           "tag": "racha",
           "recent": 5,
           "window": 6,
@@ -100,35 +101,35 @@
           "reason": "Lesión: Lesión en el abductor — Baja hasta principios de diciembre"
         },
         {
-          "team": "Real Sociedad",
-          "player": "Ander Barrenetxea",
-          "reason": "Lesión: Rotura en los isquiotibiales — Baja hasta mayo"
+          "team": "Real Madrid",
+          "player": "Ibrahima Konaté",
+          "reason": "Lesión: Lesión en el sóleo — Baja confirmada para la jornada 23"
         },
         {
           "team": "Real Sociedad",
-          "player": "Yangel Herrera",
-          "reason": "Lesión: Lesión en el sóleo — Baja confirmada para la jornada 23"
+          "player": "Ander Barrenetxea",
+          "reason": "Lesión: Rotura en los isquiotibiales — Baja hasta mayo"
         }
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Real Sociedad"
+          "src": "Marca",
+          "title": "Real Sociedad - Sevilla: resumen, resultado y goles"
+        },
+        {
+          "src": "Marca",
+          "title": "Valladolid 3 - 1 Real Sociedad B"
         },
         {
           "src": "FutbolFantasy",
-          "title": "La Real Sociedad inicia la preparación del Real Madrid con Zubeldia al margen"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Villarreal - Real Sociedad"
+          "title": "Posibles alineaciones y previa fantasy del Real Sociedad - Real Madrid"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 24,
-        "px": 19,
-        "p2": 57
+        "p1": 22,
+        "px": 18,
+        "p2": 60
       },
       "publicSrc": "lae"
     },
@@ -179,7 +180,7 @@
       ],
       "posHome": 17,
       "posAway": 8,
-      "reasoning": "Las casas de apuestas ven más probable el 1 (43%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.2-1.3 goles y hay pocas diferencias entre los dos equipos. Baja: Javi Moreno (Albacete).",
+      "reasoning": "Las casas de apuestas ven más probable el 1 (43%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.2-1.3 goles y hay pocas diferencias entre los dos equipos. Baja: Antonio Puertas (Albacete).",
       "scorers": [
         {
           "player": "Taisei Miyashiro",
@@ -196,23 +197,23 @@
       "absences": [
         {
           "team": "Albacete",
-          "player": "Javi Moreno",
-          "reason": "Lesión: Lesión de rodilla — Baja para la jornada 16"
+          "player": "Antonio Puertas",
+          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja para la jornada 17"
         },
         {
           "team": "Albacete",
-          "player": "Antonio Puertas",
-          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja para la jornada 16"
+          "player": "Samuel Obeng",
+          "reason": "Lesión: Rotura de ligamento cruzado y menisco — Baja para la jornada 17"
+        },
+        {
+          "team": "Albacete",
+          "player": "Javi Moreno",
+          "reason": "Lesión: Lesión de rodilla — Duda para la jornada 17"
         },
         {
           "team": "Albacete",
           "player": "Higinio Marín",
-          "reason": "Lesión: Lesión en el aductor — Baja para la jornada 16"
-        },
-        {
-          "team": "Albacete",
-          "player": "Víctor San Bartolomé",
-          "reason": "Lesión: Esguince de tobillo — Baja para la jornada 16"
+          "reason": "Lesión: Lesión en el aductor — Duda para la jornada 17"
         }
       ],
       "news": [
@@ -231,9 +232,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 38,
+        "p1": 40,
         "px": 26,
-        "p2": 36
+        "p2": 34
       },
       "publicSrc": "lae"
     },
@@ -270,9 +271,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ELCHE (45%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 25,
+        "p1": 23,
         "px": 19,
-        "p2": 56
+        "p2": 58
       },
       "publicSrc": "lae",
       "surprise": {
@@ -290,12 +291,12 @@
       "priced": true,
       "probs": {
         "p1": 11,
-        "px": 17,
-        "p2": 72
+        "px": 16,
+        "p2": 73
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 72,
+      "confidence": 73,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -308,15 +309,15 @@
       "news": [],
       "marketProbs": {
         "p1": 11,
-        "px": 17,
-        "p2": 72
+        "px": 16,
+        "p2": 73
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BETIS (72%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BETIS (73%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 19,
-        "px": 13,
-        "p2": 68
+        "p1": 16,
+        "px": 11,
+        "p2": 73
       },
       "publicSrc": "lae"
     },
@@ -328,12 +329,12 @@
       "priced": true,
       "probs": {
         "p1": 10,
-        "px": 18,
-        "p2": 72
+        "px": 19,
+        "p2": 71
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 72,
+      "confidence": 71,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -346,15 +347,15 @@
       "news": [],
       "marketProbs": {
         "p1": 10,
-        "px": 18,
-        "p2": 72
+        "px": 19,
+        "p2": 71
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ATH.CLUB (72%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ATH.CLUB (71%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 19,
-        "px": 17,
-        "p2": 64
+        "p1": 16,
+        "px": 15,
+        "p2": 69
       },
       "publicSrc": "lae"
     },
@@ -392,14 +393,14 @@
       "source": "cuotas",
       "publicPct": {
         "p1": 33,
-        "px": 26,
-        "p2": 41
+        "px": 25,
+        "p2": 42
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "X",
         "prob": 0.29,
-        "value": 1.1153846153846152
+        "value": 1.16
       },
       "valuePick": true
     },
@@ -449,7 +450,7 @@
       ],
       "posHome": 1,
       "posAway": 3,
-      "reasoning": "Almería (1º) parte como favorito: se esperan 2.0 goles suyos por 1.2 del rival; viene de 4G-1E-0P en sus últimos 5. Baja: Nico Melamed (Almería).",
+      "reasoning": "Almería (1º) parte como favorito: se esperan 2.0 goles suyos por 1.2 del rival; viene de 4G-1E-0P en sus últimos 5. Baja: Rodrigo Ely (Almería).",
       "scorers": [
         {
           "player": "Sergio Arribas",
@@ -467,33 +468,32 @@
           "team": "Granada",
           "goals": 4,
           "perGame": 0,
-          "chance": 38,
-          "tag": "racha",
+          "chance": 0,
+          "out": "Lesión — Duda para la jornada 17",
           "recent": 3,
-          "window": 6,
-          "note": "en racha: 3 goles en sus últimos 5 partidos"
+          "window": 6
         }
       ],
       "absences": [
         {
           "team": "Almería",
-          "player": "Nico Melamed",
-          "reason": "Lesión: Edema óseo en la rodilla — Baja para la jornada 16"
-        },
-        {
-          "team": "Almería",
           "player": "Rodrigo Ely",
-          "reason": "Lesión: Artritis inflamatoria de alto grado en el tobillo derecho — Baja para la jornada 16"
+          "reason": "Lesión: Artritis inflamatoria de alto grado en el tobillo derecho — Baja para la jornada 17"
         },
         {
           "team": "Almería",
           "player": "Jorge Pulido",
-          "reason": "Lesión: Molestias en el tobillo — Duda para la jornada 16"
+          "reason": "Lesión: Sobrecarga en los isquiotibiales — Duda para la jornada 17"
+        },
+        {
+          "team": "Almería",
+          "player": "Nico Melamed",
+          "reason": "Lesión: Edema óseo en la rodilla — Duda para la jornada 17"
         },
         {
           "team": "Granada",
           "player": "Pau Casadesús",
-          "reason": "Lesión: Lesión muscular — Baja para la jornada 16"
+          "reason": "Lesión: Lesión muscular — Baja para la jornada 17"
         }
       ],
       "news": [
@@ -508,15 +508,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 53,
-        "px": 23,
-        "p2": 24
+        "p1": 54,
+        "px": 24,
+        "p2": 22
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "X",
         "prob": 0.27,
-        "value": 1.173913043478261
+        "value": 1.1250000000000002
       }
     },
     {
@@ -526,13 +526,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 16,
-        "px": 21,
-        "p2": 63
+        "p1": 20,
+        "px": 25,
+        "p2": 55
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 63,
+      "confidence": 55,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -544,16 +544,16 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 16,
-        "px": 21,
-        "p2": 63
+        "p1": 20,
+        "px": 25,
+        "p2": 55
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MALLORCA (63%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MALLORCA (55%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 23,
-        "px": 17,
-        "p2": 60
+        "p1": 20,
+        "px": 15,
+        "p2": 65
       },
       "publicSrc": "lae"
     },
@@ -561,6 +561,44 @@
       "n": 9,
       "home": "SESTAO RIVER",
       "away": "VILLARREAL",
+      "covered": false,
+      "priced": true,
+      "probs": {
+        "p1": 9,
+        "px": 15,
+        "p2": 76
+      },
+      "pick": "2",
+      "advice": "fijo",
+      "confidence": 76,
+      "xgHome": 0,
+      "xgAway": 0,
+      "likelyScore": "—",
+      "over25": 0,
+      "btts": 0,
+      "formHome": [],
+      "formAway": [],
+      "scorers": [],
+      "absences": [],
+      "news": [],
+      "marketProbs": {
+        "p1": 9,
+        "px": 15,
+        "p2": 76
+      },
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VILLARREAL (76%).",
+      "source": "cuotas",
+      "publicPct": {
+        "p1": 17,
+        "px": 12,
+        "p2": 71
+      },
+      "publicSrc": "lae"
+    },
+    {
+      "n": 10,
+      "home": "ATL.PASO",
+      "away": "SEVILLA",
       "covered": false,
       "priced": true,
       "probs": {
@@ -586,50 +624,12 @@
         "px": 15,
         "p2": 75
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VILLARREAL (75%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito SEVILLA (75%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 19,
-        "px": 15,
-        "p2": 66
-      },
-      "publicSrc": "lae"
-    },
-    {
-      "n": 10,
-      "home": "ATL.PASO",
-      "away": "SEVILLA",
-      "covered": false,
-      "priced": true,
-      "probs": {
-        "p1": 11,
-        "px": 16,
+        "p1": 15,
+        "px": 12,
         "p2": 73
-      },
-      "pick": "2",
-      "advice": "fijo",
-      "confidence": 73,
-      "xgHome": 0,
-      "xgAway": 0,
-      "likelyScore": "—",
-      "over25": 0,
-      "btts": 0,
-      "formHome": [],
-      "formAway": [],
-      "scorers": [],
-      "absences": [],
-      "news": [],
-      "marketProbs": {
-        "p1": 11,
-        "px": 16,
-        "p2": 73
-      },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito SEVILLA (73%).",
-      "source": "cuotas",
-      "publicPct": {
-        "p1": 19,
-        "px": 14,
-        "p2": 67
       },
       "publicSrc": "lae"
     },
@@ -665,9 +665,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito OSASUNA (65%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 20,
-        "px": 18,
-        "p2": 62
+        "p1": 17,
+        "px": 16,
+        "p2": 67
       },
       "publicSrc": "lae"
     },
@@ -705,14 +705,14 @@
       "source": "cuotas",
       "publicPct": {
         "p1": 41,
-        "px": 26,
-        "p2": 33
+        "px": 25,
+        "p2": 34
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "X",
         "prob": 0.29,
-        "value": 1.1153846153846152
+        "value": 1.16
       },
       "valuePick": true
     },
@@ -720,6 +720,44 @@
       "n": 13,
       "home": "CD.CORIA",
       "away": "MÁLAGA",
+      "covered": false,
+      "priced": true,
+      "probs": {
+        "p1": 23,
+        "px": 25,
+        "p2": 52
+      },
+      "pick": "2",
+      "advice": "fijo",
+      "confidence": 52,
+      "xgHome": 0,
+      "xgAway": 0,
+      "likelyScore": "—",
+      "over25": 0,
+      "btts": 0,
+      "formHome": [],
+      "formAway": [],
+      "scorers": [],
+      "absences": [],
+      "news": [],
+      "marketProbs": {
+        "p1": 23,
+        "px": 25,
+        "p2": 52
+      },
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MÁLAGA (52%).",
+      "source": "cuotas",
+      "publicPct": {
+        "p1": 19,
+        "px": 17,
+        "p2": 64
+      },
+      "publicSrc": "lae"
+    },
+    {
+      "n": 14,
+      "home": "JAÉN",
+      "away": "VALENCIA",
       "covered": false,
       "priced": true,
       "probs": {
@@ -745,50 +783,12 @@
         "px": 24,
         "p2": 55
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MÁLAGA (55%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VALENCIA (55%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 22,
-        "px": 18,
-        "p2": 60
-      },
-      "publicSrc": "lae"
-    },
-    {
-      "n": 14,
-      "home": "JAÉN",
-      "away": "VALENCIA",
-      "covered": false,
-      "priced": true,
-      "probs": {
-        "p1": 16,
-        "px": 21,
-        "p2": 63
-      },
-      "pick": "2",
-      "advice": "fijo",
-      "confidence": 63,
-      "xgHome": 0,
-      "xgAway": 0,
-      "likelyScore": "—",
-      "over25": 0,
-      "btts": 0,
-      "formHome": [],
-      "formAway": [],
-      "scorers": [],
-      "absences": [],
-      "news": [],
-      "marketProbs": {
-        "p1": 16,
-        "px": 21,
-        "p2": 63
-      },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VALENCIA (63%).",
-      "source": "cuotas",
-      "publicPct": {
-        "p1": 23,
-        "px": 15,
-        "p2": 62
+        "p1": 18,
+        "px": 14,
+        "p2": 68
       },
       "publicSrc": "lae"
     }
@@ -802,10 +802,10 @@
     "priced": true,
     "dist": {
       "h": [
-        0.11,
-        0.242,
+        0.111,
+        0.244,
         0.268,
-        0.38
+        0.377
       ],
       "a": [
         0.414,
@@ -834,8 +834,8 @@
       "2",
       "2"
     ],
-    "expectedHits": 8.1,
-    "pAll": 0.031887,
+    "expectedHits": 8,
+    "pAll": 0.024664,
     "surprises": []
   },
   "ticketValue": {
@@ -855,8 +855,8 @@
       "2",
       "2"
     ],
-    "expectedHits": 7.8,
-    "pAll": 0.011632,
+    "expectedHits": 7.6,
+    "pAll": 0.008997,
     "surprises": [
       3,
       6,
@@ -868,17 +868,17 @@
     "xs": 0,
     "twos": 11
   },
-  "expectedHits": 8.1,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (3 con estadísticas propias, 14 con cuotas) y se reparten los signos en 3 unos, 0 equis y 11 doses. Lo más claro: SESTAO RIVER-VILLARREAL (2, 75%) y ATL.PASO-SEVILLA (2, 73%). Lo más abierto: MIRANDÉS-LEGANÉS (36%) y R.ZARAGOZA-BURGOS (37%).",
-  "confidence": 58,
+  "expectedHits": 8,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (3 con estadísticas propias, 14 con cuotas) y se reparten los signos en 3 unos, 0 equis y 11 doses. Lo más claro: SESTAO RIVER-VILLARREAL (2, 76%) y ATL.PASO-SEVILLA (2, 75%). Lo más abierto: MIRANDÉS-LEGANÉS (36%) y R.ZARAGOZA-BURGOS (37%).",
+  "confidence": 57,
   "columns": 16,
-  "generatedAt": "2026-11-30T22:28:51.863Z",
+  "generatedAt": "2026-12-01T15:59:23.108Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 14,
       "laliga2": 16
     },
-    "results": 312
+    "results": 313
   },
   "aiUsed": null,
   "notes": [
