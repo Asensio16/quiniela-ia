@@ -10,27 +10,21 @@
       "league": "laliga",
       "probs": {
         "p1": 41,
-        "px": 26,
-        "p2": 33
+        "px": 24,
+        "p2": 35
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 40,
-        "px": 25,
+        "p1": 41,
+        "px": 24,
         "p2": 35
       },
-      "marketProbs": {
-        "p1": 41,
-        "px": 26,
-        "p2": 33
-      },
-      "alt": "2",
-      "advice": "doble",
+      "advice": "fijo",
       "confidence": 41,
-      "xgHome": 1.71,
-      "xgAway": 1.58,
+      "xgHome": 1.74,
+      "xgAway": 1.59,
       "likelyScore": "1-1",
-      "over25": 64,
+      "over25": 65,
       "btts": 66,
       "formHome": [
         "G",
@@ -55,10 +49,11 @@
           "team": "Racing",
           "goals": 12,
           "perGame": 0.86,
-          "chance": 0,
-          "out": "Lesión — Disponible para la jornada 15",
+          "chance": 65,
+          "tag": "racha",
           "recent": 5,
-          "window": 6
+          "window": 6,
+          "note": "en racha: 5 goles en sus últimos 5 partidos"
         },
         {
           "player": "Pablo García",
@@ -117,27 +112,21 @@
           "title": "Zabiri da el susto en el entrenamiento del Racing"
         },
         {
-          "src": "Marca",
-          "title": "Reus FC Reddis - Racing: resumen, resultado y goles"
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Racing - Deportivo"
         },
         {
-          "src": "Marca",
-          "title": "Portugalete - Deportivo hora"
+          "src": "FutbolFantasy",
+          "title": "El buen Racing se aleja de su fondo de armario"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 52,
-        "px": 26,
-        "p2": 22
+        "p1": 49,
+        "px": 14,
+        "p2": 37
       },
-      "publicSrc": "quinielista",
-      "surprise": {
-        "sign": "2",
-        "prob": 0.33,
-        "value": 1.5214384508990317
-      },
-      "valuePick": true
+      "publicSrc": "estimado"
     },
     {
       "n": 2,
@@ -147,28 +136,23 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 53,
-        "px": 25,
-        "p2": 22
+        "p1": 48,
+        "px": 28,
+        "p2": 24
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 49,
+        "p1": 48,
         "px": 28,
-        "p2": 23
-      },
-      "marketProbs": {
-        "p1": 53,
-        "px": 25,
-        "p2": 22
+        "p2": 24
       },
       "advice": "fijo",
-      "confidence": 53,
+      "confidence": 48,
       "xgHome": 1.5,
-      "xgAway": 0.95,
+      "xgAway": 1,
       "likelyScore": "1-1",
-      "over25": 45,
-      "btts": 49,
+      "over25": 46,
+      "btts": 50,
       "formHome": [
         "G",
         "P",
@@ -223,7 +207,7 @@
           "team": "Levante",
           "goals": 5,
           "perGame": 0.38,
-          "chance": 23,
+          "chance": 24,
           "tag": "sequia",
           "recent": 0,
           "window": 6,
@@ -234,8 +218,7 @@
           "team": "Levante",
           "goals": 4,
           "perGame": 0.29,
-          "chance": 0,
-          "out": "Lesión — Duda para la jornada 15",
+          "chance": 20,
           "recent": 1,
           "window": 6
         }
@@ -257,32 +240,38 @@
           "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta junio"
         },
         {
-          "team": "Levante",
-          "player": "Iván Romero",
-          "reason": "Lesión: Molestias musculares — Duda para la jornada 15"
+          "team": "Rayo",
+          "player": "Luiz Felipe",
+          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta agosto"
         }
       ],
       "news": [
         {
+          "src": "Marca",
+          "title": "La eliminación del Rayo por partes: un saco de goles, la 'lotería' de los penaltis y una solución en familia"
+        },
+        {
           "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Rayo - Levante"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Levante descansa pendiente de Iván Romero, Ratkov y Sotelo"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Rayo - Levante"
+          "title": "El Levante recupera a Iván Romero, Ratkov y Sotelo antes de visitar al Rayo"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 69,
-        "px": 23,
-        "p2": 8
+        "p1": 60,
+        "px": 18,
+        "p2": 22
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "estimado",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.28,
+        "value": 1.5929584105875814
+      },
+      "valuePick": true
     },
     {
       "n": 3,
@@ -292,25 +281,20 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 56,
-        "px": 22,
-        "p2": 22
+        "p1": 67,
+        "px": 19,
+        "p2": 14
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 66,
+        "p1": 67,
         "px": 19,
-        "p2": 15
-      },
-      "marketProbs": {
-        "p1": 55,
-        "px": 22,
-        "p2": 23
+        "p2": 14
       },
       "advice": "fijo",
-      "confidence": 56,
-      "xgHome": 2.44,
-      "xgAway": 1.11,
+      "confidence": 67,
+      "xgHome": 2.48,
+      "xgAway": 1.1,
       "likelyScore": "2-1",
       "over25": 69,
       "btts": 62,
@@ -324,13 +308,13 @@
       "formAway": [
         "P",
         "P",
-        "G",
         "P",
-        "G"
+        "G",
+        "P"
       ],
       "posHome": 10,
       "posAway": 6,
-      "reasoning": "Villarreal (10º) parte como favorito: se esperan 2.4 goles suyos por 1.1 del rival; viene de 3G-0E-2P en sus últimos 5. Baja: Ander Barrenetxea (Real Sociedad).",
+      "reasoning": "Villarreal (10º) parte como favorito: se esperan 2.5 goles suyos por 1.1 del rival; viene de 3G-0E-2P en sus últimos 5. Baja: Ander Barrenetxea (Real Sociedad).",
       "scorers": [
         {
           "player": "Georges Mikautadze",
@@ -348,7 +332,7 @@
           "team": "Villarreal",
           "goals": 3,
           "perGame": 0.23,
-          "chance": 29,
+          "chance": 30,
           "tag": "sequia",
           "recent": 0,
           "window": 6,
@@ -359,7 +343,7 @@
           "team": "Villarreal",
           "goals": 2,
           "perGame": 0,
-          "chance": 50,
+          "chance": 51,
           "tag": "racha",
           "recent": 2,
           "window": 6,
@@ -369,7 +353,7 @@
           "player": "Luka Sucic",
           "team": "Real Sociedad",
           "goals": 5,
-          "perGame": 0.38,
+          "perGame": 0.36,
           "chance": 20,
           "recent": 2,
           "window": 6
@@ -380,8 +364,8 @@
           "goals": 4,
           "perGame": 0.33,
           "chance": 0,
-          "out": "Lesión — Disponible para la jornada 23",
-          "recent": 2,
+          "out": "Lesión — Disponible para la jornada 15",
+          "recent": 1,
           "window": 6
         }
       ],
@@ -394,40 +378,40 @@
         {
           "team": "Real Sociedad",
           "player": "Yangel Herrera",
-          "reason": "Lesión: Lesión en el sóleo — Baja confirmada para la jornada 23"
+          "reason": "Lesión: Lesión en el sóleo — Baja confirmada para la jornada 15"
         },
         {
           "team": "Real Sociedad",
           "player": "Orri Steinn Óskarsson",
-          "reason": "Lesión: Molestias en la ciática — Disponible para la jornada 23"
+          "reason": "Lesión: Molestias en la ciática — Disponible para la jornada 15"
         },
         {
-          "team": "Villarreal",
-          "player": "Alassane Diatta",
-          "reason": "Lesión: Rotura en los isquiotibiales — Baja hasta abril"
+          "team": "Real Sociedad",
+          "player": "Héctor Fort",
+          "reason": "Lesión: Fatiga muscular — Disponible para la jornada 15"
         }
       ],
       "news": [
         {
+          "src": "Marca",
+          "title": "La prueba del algodón para el Villarreal en La Cerámica"
+        },
+        {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Villarreal"
+          "title": "Posibles alineaciones y previa fantasy del Villarreal - Real Sociedad"
         },
         {
           "src": "FutbolFantasy",
           "title": "Villarreal - Real Sociedad"
-        },
-        {
-          "src": "Marca",
-          "title": "Real Sociedad Real Madrid hora"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 64,
-        "px": 23,
-        "p2": 13
+        "p1": 82,
+        "px": 9,
+        "p2": 9
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "estimado"
     },
     {
       "n": 4,
@@ -437,34 +421,29 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 84,
-        "px": 10,
-        "p2": 6
+        "p1": 74,
+        "px": 17,
+        "p2": 9
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 77,
-        "px": 15,
-        "p2": 8
-      },
-      "marketProbs": {
-        "p1": 85,
-        "px": 10,
-        "p2": 5
+        "p1": 74,
+        "px": 17,
+        "p2": 9
       },
       "advice": "fijo",
-      "confidence": 84,
-      "xgHome": 2.76,
-      "xgAway": 0.81,
+      "confidence": 74,
+      "xgHome": 2.49,
+      "xgAway": 0.79,
       "likelyScore": "2-0",
-      "over25": 69,
-      "btts": 53,
+      "over25": 64,
+      "btts": 51,
       "formHome": [
         "G",
         "G",
         "G",
         "G",
-        "P"
+        "G"
       ],
       "formAway": [
         "P",
@@ -475,14 +454,14 @@
       ],
       "posHome": 1,
       "posAway": 15,
-      "reasoning": "Barcelona (1º) parte como favorito: se esperan 2.8 goles suyos por 0.8 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Xavi Espart (Barcelona).",
+      "reasoning": "Barcelona (1º) parte como favorito: se esperan 2.5 goles suyos por 0.8 del rival; viene de 5G-0E-0P en sus últimos 5. Baja: Lamine Yamal (Barcelona).",
       "scorers": [
         {
           "player": "Raphinha",
           "team": "Barcelona",
-          "goals": 18,
-          "perGame": 1.38,
-          "chance": 64,
+          "goals": 19,
+          "perGame": 1.36,
+          "chance": 61,
           "tag": "racha",
           "recent": 6,
           "window": 6,
@@ -491,20 +470,19 @@
         {
           "player": "Lamine Yamal",
           "team": "Barcelona",
-          "goals": 11,
-          "perGame": 0.79,
-          "chance": 46,
-          "tag": "racha",
-          "recent": 3,
-          "window": 6,
-          "note": "en racha: 3 goles en sus últimos 5 partidos"
+          "goals": 12,
+          "perGame": 0.8,
+          "chance": 0,
+          "out": "Lesión — Baja hasta finales de diciembre",
+          "recent": 4,
+          "window": 6
         },
         {
           "player": "Fermín López",
           "team": "Barcelona",
           "goals": 8,
           "perGame": 0,
-          "chance": 44,
+          "chance": 45,
           "tag": "racha",
           "recent": 4,
           "window": 6,
@@ -532,6 +510,11 @@
       "absences": [
         {
           "team": "Barcelona",
+          "player": "Lamine Yamal",
+          "reason": "Lesión: Lesión en el bíceps femoral — Baja hasta finales de diciembre"
+        },
+        {
+          "team": "Barcelona",
           "player": "Xavi Espart",
           "reason": "Lesión: Lesión de tobillo — Baja hasta mediados de diciembre"
         },
@@ -542,36 +525,31 @@
         },
         {
           "team": "Barcelona",
-          "player": "Marc Bernal",
-          "reason": "Lesión: Molestias sin determinar — Baja confirmada para la jornada 23"
-        },
-        {
-          "team": "Barcelona",
-          "player": "Hamza Abdelkarim",
-          "reason": "Lesión: Sobrecarga muscular — Baja confirmada para la jornada 23"
+          "player": "Andreas Christensen",
+          "reason": "Lesión: Molestias sin determinar — Duda para la jornada 15"
         }
       ],
       "news": [
         {
           "src": "Marca",
-          "title": "A qué hora es el Barcelona - Atlético: horario y dónde ver en TV y online el partido de LaLiga EA Sports"
+          "title": "Real Madrid - Barcelona hora"
         },
         {
           "src": "Marca",
-          "title": "Simeone, a Barcelona sin cuatro puntales"
+          "title": "Los elegidos después de las elecciones: Barcelona acoge... y el Barça acapara"
         },
         {
           "src": "Marca",
-          "title": "Tiempo de Revisión 'evita' a Bellingham y reconoce un penalti no pitado a favor del Barcelona"
+          "title": "Real Madrid - Barcelona hora"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 95,
-        "px": 4,
-        "p2": 1
+        "p1": 88,
+        "px": 7,
+        "p2": 5
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "estimado"
     },
     {
       "n": 5,
@@ -581,25 +559,20 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 45,
-        "px": 27,
-        "p2": 28
+        "p1": 42,
+        "px": 28,
+        "p2": 30
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 43,
+        "p1": 42,
         "px": 28,
-        "p2": 29
-      },
-      "marketProbs": {
-        "p1": 46,
-        "px": 27,
-        "p2": 27
+        "p2": 30
       },
       "advice": "fijo",
-      "confidence": 45,
+      "confidence": 42,
       "xgHome": 1.43,
-      "xgAway": 1.15,
+      "xgAway": 1.16,
       "likelyScore": "1-1",
       "over25": 48,
       "btts": 53,
@@ -635,7 +608,7 @@
           "team": "Elche",
           "goals": 6,
           "perGame": 0.43,
-          "chance": 33,
+          "chance": 34,
           "recent": 1,
           "window": 6
         },
@@ -671,25 +644,19 @@
           "reason": "Lesión: Lesión en el sóleo — Duda para la jornada 15"
         }
       ],
-      "news": [
-        {
-          "src": "FutbolFantasy",
-          "title": "El Elche retoma los entrenamientos pendiente de Thomas Lemar"
-        }
-      ],
-      "source": "modelo+cuotas",
+      "news": [],
+      "source": "modelo",
       "publicPct": {
-        "p1": 64,
-        "px": 27,
-        "p2": 9
+        "p1": 52,
+        "px": 18,
+        "p2": 30
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "estimado",
       "surprise": {
-        "sign": "2",
+        "sign": "X",
         "prob": 0.28,
-        "value": 3.0434782608695654
-      },
-      "valuePick": true
+        "value": 1.557070153201694
+      }
     },
     {
       "n": 6,
@@ -699,28 +666,23 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 20,
-        "px": 23,
-        "p2": 57
+        "p1": 19,
+        "px": 25,
+        "p2": 56
       },
       "pick": "2",
       "modelProbs": {
-        "p1": 20,
+        "p1": 19,
         "px": 25,
-        "p2": 55
-      },
-      "marketProbs": {
-        "p1": 20,
-        "px": 23,
-        "p2": 57
+        "p2": 56
       },
       "advice": "fijo",
-      "confidence": 57,
+      "confidence": 56,
       "xgHome": 0.97,
-      "xgAway": 1.77,
+      "xgAway": 1.8,
       "likelyScore": "1-1",
       "over25": 52,
-      "btts": 52,
+      "btts": 53,
       "formHome": [
         "G",
         "P",
@@ -729,15 +691,15 @@
         "G"
       ],
       "formAway": [
-        "P",
         "G",
+        "P",
         "G",
         "G",
         "G"
       ],
       "posHome": 7,
-      "posAway": 3,
-      "reasoning": "Real Madrid (3º) parte como favorito: se esperan 1.8 goles suyos por 1.0 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Gorka Guruzeta (Athletic).",
+      "posAway": 2,
+      "reasoning": "Real Madrid (2º) parte como favorito: se esperan 1.8 goles suyos por 1.0 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Gorka Guruzeta (Athletic).",
       "scorers": [
         {
           "player": "Álex Berenguer",
@@ -774,19 +736,19 @@
           "player": "Kylian Mbappé",
           "team": "Real Madrid",
           "goals": 14,
-          "perGame": 1,
-          "chance": 57,
+          "perGame": 0.93,
+          "chance": 53,
           "tag": "racha",
-          "recent": 5,
+          "recent": 3,
           "window": 6,
-          "note": "en racha: 5 goles en sus últimos 5 partidos"
+          "note": "en racha: 3 goles en sus últimos 5 partidos"
         },
         {
           "player": "Jude Bellingham",
           "team": "Real Madrid",
           "goals": 5,
           "perGame": 0.36,
-          "chance": 23,
+          "chance": 21,
           "recent": 2,
           "window": 6
         }
@@ -808,32 +770,32 @@
           "reason": "Lesión: Lesión en los isquiotibiales — Duda para la jornada 15"
         },
         {
-          "team": "Athletic",
-          "player": "Yuri Berchiche",
-          "reason": "Lesión: Molestias sin determinar — Disponible para la jornada 15"
+          "team": "Real Madrid",
+          "player": "Raúl Asencio",
+          "reason": "Lesión: Operado de la tibia — Baja hasta diciembre"
         }
       ],
       "news": [
         {
           "src": "Marca",
-          "title": "El Athletic hace bien los deberes"
+          "title": "El Athletic se prepara para recibir al Real Madrid sin Vivian"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Athletic descansa este miércoles pendiente de Yuri, Vivian y Sannadi"
+          "title": "Posibles alineaciones y previa fantasy del Athletic - Real Madrid"
         },
         {
-          "src": "Marca",
-          "title": "Real Sociedad Real Madrid hora"
+          "src": "FutbolFantasy",
+          "title": "Yuri vuelve al grupo y Vivian y Maroan siguen al margen en el Athletic"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 11,
-        "px": 9,
-        "p2": 80
+        "p1": 17,
+        "px": 15,
+        "p2": 68
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "estimado"
     },
     {
       "n": 7,
@@ -843,9 +805,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 39,
-        "px": 32,
-        "p2": 29
+        "p1": 38,
+        "px": 35,
+        "p2": 27
       },
       "pick": "1",
       "modelProbs": {
@@ -853,19 +815,14 @@
         "px": 35,
         "p2": 27
       },
-      "marketProbs": {
-        "p1": 39,
-        "px": 32,
-        "p2": 29
-      },
       "alt": "X",
       "advice": "doble",
-      "confidence": 39,
+      "confidence": 38,
       "xgHome": 0.99,
       "xgAway": 0.79,
       "likelyScore": "0-0",
       "over25": 27,
-      "btts": 35,
+      "btts": 36,
       "formHome": [
         "E",
         "P",
@@ -919,11 +876,6 @@
           "reason": "Lesión: Lesión en el sóleo — Baja confirmada para la jornada 15"
         },
         {
-          "team": "Getafe",
-          "player": "Mario Martín",
-          "reason": "Lesión: Contusión en el gluteo — Duda para la jornada 15"
-        },
-        {
           "team": "Valencia",
           "player": "Jesús Vázquez",
           "reason": "Lesión: Lesión en el aductor — Duda para la jornada 15"
@@ -937,24 +889,30 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Ángel Torres no descarta que el Getafe vaya a por Garnacho: \"No es un chaval fácil\""
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "El Getafe prepara la Copa con Abqar recuperado y pendiente de Mario Martín"
+          "title": "Anadolu Efes - Valencia Basket en directo | Última hora de Euroliga en vivo hoy"
         },
         {
           "src": "Marca",
-          "title": "La charla más auténtica de Di Stéfano en el Valencia: \"Pase el balón al que tenga más cerca, que vista de blanco... como nosotros\""
+          "title": "Anadolu Efes - Valencia Basket en directo | Última hora de Euroliga en vivo hoy"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Elliott quiere quedarse en el Valencia (M. Moretto)"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 30,
-        "px": 39,
-        "p2": 31
+        "p1": 47,
+        "px": 25,
+        "p2": 28
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "estimado",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.35,
+        "value": 1.379140441824278
+      },
+      "valuePick": true
     },
     {
       "n": 8,
@@ -964,33 +922,28 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 57,
-        "px": 23,
+        "p1": 55,
+        "px": 25,
         "p2": 20
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 53,
+        "p1": 55,
         "px": 25,
-        "p2": 22
-      },
-      "marketProbs": {
-        "p1": 58,
-        "px": 22,
         "p2": 20
       },
       "advice": "fijo",
-      "confidence": 57,
-      "xgHome": 1.75,
-      "xgAway": 1.06,
+      "confidence": 55,
+      "xgHome": 1.76,
+      "xgAway": 0.98,
       "likelyScore": "1-1",
-      "over25": 53,
-      "btts": 55,
+      "over25": 52,
+      "btts": 53,
       "formHome": [
+        "P",
         "G",
         "G",
         "P",
-        "G",
         "G"
       ],
       "formAway": [
@@ -1000,15 +953,15 @@
         "G",
         "E"
       ],
-      "posHome": 2,
+      "posHome": 3,
       "posAway": 4,
-      "reasoning": "Atlético (2º) parte como favorito: se esperan 1.8 goles suyos por 1.1 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Alexander Sorloth (Atlético).",
+      "reasoning": "Atlético (3º) parte como favorito: se esperan 1.8 goles suyos por 1.0 del rival; viene de 3G-0E-2P en sus últimos 5. Baja: Alexander Sorloth (Atlético).",
       "scorers": [
         {
           "player": "Álex Baena",
           "team": "Atlético",
           "goals": 6,
-          "perGame": 0.43,
+          "perGame": 0.4,
           "chance": 30,
           "recent": 1,
           "window": 6
@@ -1017,30 +970,20 @@
           "player": "Álex Grimaldo",
           "team": "Atlético",
           "goals": 6,
-          "perGame": 0.46,
-          "chance": 34,
+          "perGame": 0.43,
+          "chance": 33,
           "tag": "racha",
           "recent": 3,
           "window": 6,
           "note": "en racha: 3 goles en sus últimos 5 partidos"
         },
         {
-          "player": "Jonathan David",
-          "team": "Atlético",
-          "goals": 3,
-          "perGame": 0,
-          "chance": 17,
-          "tag": "sequia",
-          "recent": 0,
-          "window": 6,
-          "note": "sin marcar en sus últimos 6 partidos (lleva 3 en la temporada): puede romper la racha"
-        },
-        {
           "player": "Abde Ezzalzouli",
           "team": "Betis",
           "goals": 3,
           "perGame": 0.27,
-          "chance": 14,
+          "chance": 0,
+          "out": "Lesión — Disponible para la jornada 15",
           "recent": 0,
           "window": 6
         },
@@ -1049,7 +992,7 @@
           "team": "Betis",
           "goals": 3,
           "perGame": 0.3,
-          "chance": 14,
+          "chance": 13,
           "recent": 2,
           "window": 6
         }
@@ -1058,7 +1001,7 @@
         {
           "team": "Atlético",
           "player": "Alexander Sorloth",
-          "reason": "Lesión: Lesión de gemelo — Baja confirmada para la jornada 23"
+          "reason": "Lesión: Lesión de gemelo — Baja confirmada para la jornada 15"
         },
         {
           "team": "Atlético",
@@ -1068,7 +1011,7 @@
         {
           "team": "Atlético",
           "player": "Cristian Romero",
-          "reason": "Lesión: Lesión indeterminada — Baja confirmada para la jornada 23"
+          "reason": "Lesión: Lesión indeterminada — Duda para la jornada 15"
         },
         {
           "team": "Betis",
@@ -1079,24 +1022,24 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Barcelona - Atlético en directo: ¡gol de Jonathan David! | Última hora de LALIGA EA Sports en vivo hoy"
+        },
+        {
+          "src": "Marca",
+          "title": "Dónde ver hoy el Barcelona - Atlético: a qué hora es, horario, canal de TV del partido de LaLiga EA Sports"
+        },
+        {
+          "src": "Marca",
           "title": "De Jong es baja y entra Alejandro Balde en la lista de Flick para recibir al Atlético de Madrid"
-        },
-        {
-          "src": "Marca",
-          "title": "A qué hora es el Barcelona - Atlético: horario y dónde ver en TV y online el partido de LaLiga EA Sports"
-        },
-        {
-          "src": "Marca",
-          "title": "Barça-Atlético: Morbo... y 'media' Liga"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 74,
-        "px": 17,
-        "p2": 9
+        "p1": 69,
+        "px": 15,
+        "p2": 16
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "estimado"
     },
     {
       "n": 9,
@@ -1106,9 +1049,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 52,
-        "px": 27,
-        "p2": 21
+        "p1": 53,
+        "px": 29,
+        "p2": 18
       },
       "pick": "1",
       "modelProbs": {
@@ -1116,13 +1059,8 @@
         "px": 29,
         "p2": 18
       },
-      "marketProbs": {
-        "p1": 52,
-        "px": 27,
-        "p2": 21
-      },
       "advice": "fijo",
-      "confidence": 52,
+      "confidence": 53,
       "xgHome": 1.4,
       "xgAway": 0.69,
       "likelyScore": "1-0",
@@ -1187,24 +1125,24 @@
         },
         {
           "src": "Marca",
-          "title": "El Cádiz piensa en... Juan Carlos Cordero"
+          "title": "De José González a Raúl Martínez: los 10 debutantes más jóvenes de la historia del Cádiz"
         },
         {
           "src": "Marca",
-          "title": "El Córdoba remonta y baja de la nube al Cádiz de la mano de un excelso Ghailan"
+          "title": "El Cádiz piensa en... Juan Carlos Cordero"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 81,
-        "px": 14,
-        "p2": 5
+        "p1": 67,
+        "px": 18,
+        "p2": 15
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "estimado",
       "surprise": {
         "sign": "X",
-        "prob": 0.27,
-        "value": 1.9551049963794354
+        "prob": 0.29,
+        "value": 1.6118858479597913
       },
       "valuePick": true
     },
@@ -1216,9 +1154,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 54,
+        "p1": 49,
         "px": 25,
-        "p2": 21
+        "p2": 26
       },
       "pick": "1",
       "modelProbs": {
@@ -1226,13 +1164,8 @@
         "px": 25,
         "p2": 26
       },
-      "marketProbs": {
-        "p1": 55,
-        "px": 24,
-        "p2": 21
-      },
       "advice": "fijo",
-      "confidence": 54,
+      "confidence": 49,
       "xgHome": 1.81,
       "xgAway": 1.28,
       "likelyScore": "1-1",
@@ -1312,16 +1245,16 @@
         },
         {
           "src": "Marca",
-          "title": "El Almería continúa lanzado, doblega al Sporting y es más líder"
+          "title": "El Almería, a un paso de hacer historia en Segunda"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 48,
-        "px": 31,
-        "p2": 21
+        "p1": 61,
+        "px": 15,
+        "p2": 24
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "estimado"
     },
     {
       "n": 11,
@@ -1331,24 +1264,19 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 37,
+        "p1": 34,
         "px": 27,
-        "p2": 36
+        "p2": 39
       },
-      "pick": "1",
+      "pick": "2",
       "modelProbs": {
         "p1": 34,
         "px": 27,
         "p2": 39
       },
-      "marketProbs": {
-        "p1": 37,
-        "px": 27,
-        "p2": 36
-      },
-      "alt": "2",
+      "alt": "1",
       "advice": "doble",
-      "confidence": 37,
+      "confidence": 39,
       "xgHome": 1.32,
       "xgAway": 1.44,
       "likelyScore": "1-1",
@@ -1370,7 +1298,7 @@
       ],
       "posHome": 22,
       "posAway": 17,
-      "reasoning": "Las casas de apuestas ven más probable el 1 (37%) y pesan más que nuestras estadísticas. Albacete (17º) parte como favorito: se esperan 1.4 goles suyos por 1.3 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Antonio Puertas (Albacete).",
+      "reasoning": "Albacete (17º) parte como favorito: se esperan 1.4 goles suyos por 1.3 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Antonio Puertas (Albacete).",
       "scorers": [],
       "absences": [
         {
@@ -1397,28 +1325,28 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Los árbitros llevan al presidente del Ceuta ante Disciplina por sus amenazas tras el duelo de Granada"
+        },
+        {
+          "src": "Marca",
+          "title": "Sancionan ocho partidos al presidente del Ceuta por insultar y amenazar a un árbitro de Tercera"
+        },
+        {
+          "src": "Marca",
           "title": "Ocho derrotas y un abismo: el Ceuta firma la página más negra desde su refundación"
-        },
-        {
-          "src": "Marca",
-          "title": "\"La realidad es que Ceuta molesta. Seguiremos luchando contra todos. Pero tranquilos, todo el mundo va a pagarlo\""
-        },
-        {
-          "src": "Marca",
-          "title": "El Granada tira de oficio para tumbar a combativo Ceuta"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 17,
-        "px": 23,
-        "p2": 60
+        "p1": 39,
+        "px": 17,
+        "p2": 44
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "estimado",
       "surprise": {
         "sign": "X",
         "prob": 0.27,
-        "value": 1.2064343163538875
+        "value": 1.5648039836829575
       }
     },
     {
@@ -1429,9 +1357,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 51,
-        "px": 24,
-        "p2": 25
+        "p1": 37,
+        "px": 27,
+        "p2": 36
       },
       "pick": "1",
       "modelProbs": {
@@ -1439,13 +1367,9 @@
         "px": 27,
         "p2": 36
       },
-      "marketProbs": {
-        "p1": 54,
-        "px": 23,
-        "p2": 23
-      },
-      "advice": "fijo",
-      "confidence": 51,
+      "alt": "2",
+      "advice": "doble",
+      "confidence": 37,
       "xgHome": 1.41,
       "xgAway": 1.37,
       "likelyScore": "1-1",
@@ -1467,7 +1391,7 @@
       ],
       "posHome": 7,
       "posAway": 8,
-      "reasoning": "Las casas de apuestas ven más favorito a Córdoba (51%) que nuestras estadísticas. Partido muy igualado: se esperan 1.4-1.4 goles y hay pocas diferencias entre los dos equipos. Baja: Franck Fomeyem (Córdoba).",
+      "reasoning": "Partido muy igualado: se esperan 1.4-1.4 goles y hay pocas diferencias entre los dos equipos. Baja: Franck Fomeyem (Córdoba).",
       "scorers": [
         {
           "player": "Adnane Ghailan",
@@ -1528,7 +1452,7 @@
       "news": [
         {
           "src": "Marca",
-          "title": "El Córdoba vive su momento dulce... sin los puntales que recupera"
+          "title": "El Córdoba vive su momento más dulce... sin los puntales que recupera"
         },
         {
           "src": "Marca",
@@ -1539,13 +1463,18 @@
           "title": "El Córdoba remonta y baja de la nube al Cádiz de la mano de un excelso Ghailan"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 48,
-        "px": 28,
-        "p2": 24
+        "p1": 44,
+        "px": 17,
+        "p2": 39
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "estimado",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.27,
+        "value": 1.568960839769367
+      }
     },
     {
       "n": 13,
@@ -1555,24 +1484,19 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 38,
-        "px": 30,
-        "p2": 32
+        "p1": 30,
+        "px": 36,
+        "p2": 34
       },
-      "pick": "1",
+      "pick": "X",
       "modelProbs": {
         "p1": 30,
         "px": 36,
         "p2": 34
       },
-      "marketProbs": {
-        "p1": 40,
-        "px": 29,
-        "p2": 31
-      },
       "alt": "2",
       "advice": "doble",
-      "confidence": 38,
+      "confidence": 36,
       "xgHome": 0.84,
       "xgAway": 0.9,
       "likelyScore": "0-0",
@@ -1594,7 +1518,7 @@
       ],
       "posHome": 13,
       "posAway": 5,
-      "reasoning": "Las casas de apuestas ven más probable el 1 (38%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 0.8-0.9 goles y hay pocas diferencias entre los dos equipos. Baja: Imanol García (Eibar).",
+      "reasoning": "Partido muy igualado: se esperan 0.8-0.9 goles y hay pocas diferencias entre los dos equipos. Baja: Imanol García (Eibar).",
       "scorers": [
         {
           "player": "Jon Guruzeta",
@@ -1633,20 +1557,20 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Andoni Azkargorta, la visión del análisis en el Eibar"
+          "title": "Azkargorta, la visión del análisis en el Eibar"
         },
         {
           "src": "Marca",
           "title": "El Eibar recupera su mejor cara"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 25,
-        "px": 32,
-        "p2": 43
+        "p1": 35,
+        "px": 27,
+        "p2": 38
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "estimado"
     },
     {
       "n": 14,
@@ -1656,8 +1580,8 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 42,
-        "px": 29,
+        "p1": 43,
+        "px": 28,
         "p2": 29
       },
       "pick": "1",
@@ -1666,13 +1590,8 @@
         "px": 28,
         "p2": 29
       },
-      "marketProbs": {
-        "p1": 41,
-        "px": 29,
-        "p2": 30
-      },
       "advice": "fijo",
-      "confidence": 42,
+      "confidence": 43,
       "xgHome": 1.41,
       "xgAway": 1.12,
       "likelyScore": "1-1",
@@ -1733,55 +1652,41 @@
       "news": [
         {
           "src": "Marca",
+          "title": "El Sporting se refugia en la Copa"
+        },
+        {
+          "src": "Marca",
           "title": "El Almería continúa lanzado, doblega al Sporting y es más líder"
         },
         {
           "src": "Marca",
-          "title": "Pacheta sigue triturando registros en un Granada que se ilusiona con razón"
-        },
-        {
-          "src": "Marca",
-          "title": "El Granada tira de oficio para tumbar a combativo Ceuta"
+          "title": "Los árbitros llevan al presidente del Ceuta ante Disciplina por sus amenazas tras el duelo de Granada"
         }
       ],
-      "source": "modelo+cuotas",
+      "source": "modelo",
       "publicPct": {
-        "p1": 36,
-        "px": 25,
-        "p2": 39
+        "p1": 53,
+        "px": 18,
+        "p2": 29
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "estimado",
       "surprise": {
         "sign": "X",
-        "prob": 0.29,
-        "value": 1.157684630738523
+        "prob": 0.28,
+        "value": 1.5618764050886411
       }
     }
   ],
   "pleno15": {
     "home": "SEVILLA",
     "away": "MÁLAGA",
-    "homeGoals": "M",
-    "awayGoals": "0",
+    "homeGoals": "1",
+    "awayGoals": "1",
     "covered": true,
     "priced": true,
-    "dist": {
-      "h": [
-        0.119,
-        0.253,
-        0.27,
-        0.359
-      ],
-      "a": [
-        0.429,
-        0.363,
-        0.154,
-        0.054
-      ]
-    },
-    "reasoning": "Lo más probable según las cuotas: SEVILLA marca más de 2 (36%) y MÁLAGA marca 0 (43%)."
+    "reasoning": "Marcador más probable según el modelo (1.78-0.98 goles esperados)."
   },
-  "signs": "1 1 1 1 1 2 1 1 1 1 1 1 1 1",
+  "signs": "1 1 1 1 1 2 1 1 1 1 2 1 X 1",
   "ticketSafe": {
     "signs": [
       "1",
@@ -1794,69 +1699,68 @@
       "1",
       "1",
       "1",
+      "2",
       "1",
-      "1",
-      "1",
+      "X",
       "1"
     ],
-    "expectedHits": 7.1,
-    "pAll": 0.004929,
+    "expectedHits": 6.8,
+    "pAll": 0.002782,
     "surprises": []
   },
   "ticketValue": {
     "signs": [
-      "2",
-      "1",
-      "1",
-      "1",
-      "2",
-      "2",
-      "1",
       "1",
       "X",
       "1",
       "1",
       "1",
+      "2",
+      "X",
       "1",
+      "X",
+      "1",
+      "2",
+      "1",
+      "X",
       "1"
     ],
-    "expectedHits": 6.6,
-    "pAll": 0.001282,
+    "expectedHits": 6.3,
+    "pAll": 0.000818,
     "surprises": [
-      1,
-      5,
+      2,
+      7,
       9
     ]
   },
   "distribution": {
-    "ones": 13,
-    "xs": 0,
-    "twos": 1
+    "ones": 11,
+    "xs": 1,
+    "twos": 2
   },
-  "expectedHits": 7.1,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 13 unos, 0 equis y 1 doses. Lo más claro: BARCELONA-CELTA (1, 84%) y ATH.CLUB-R.MADRID (2, 57%). Lo más abierto: CEUTA-ALBACETE (37%) y SABADELL-EIBAR (38%).",
-  "confidence": 50,
+  "expectedHits": 6.8,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias) y se reparten los signos en 11 unos, 1 equis y 2 doses. Lo más claro: BARCELONA-CELTA (1, 74%) y VILLARREAL-R.SOCIEDAD (1, 67%). Lo más abierto: SABADELL-EIBAR (36%) y CÓRDOBA-LAS PALMAS (37%).",
+  "confidence": 48,
   "columns": 16,
-  "generatedAt": "2026-12-02T15:05:36.214Z",
+  "generatedAt": "2026-12-03T17:16:03.247Z",
   "dataAsOf": {
     "lastRound": {
-      "laliga": 14,
+      "laliga": 23,
       "laliga2": 16
     },
-    "results": 313
+    "results": 315
   },
   "aiUsed": null,
   "notes": [
-    "Las sorpresas 💎 usan lo que están jugando los quinielistas (el dato oficial de Loterías aún no ha salido).",
+    "Aún no hay cuotas publicadas para esta jornada: el pronóstico usa solo el modelo propio.",
+    "Las sorpresas 💎 usan una estimación de lo que juega la gente (aún no hay porcentajes publicados).",
     "Sin clave de IA: textos automáticos del modelo."
   ],
   "source": "SELAE y porcentajes (eduardolosilla.es) · cuotas de casas de apuestas · futbolfantasy.com · modelo estadístico propio",
   "num": 27,
-  "closing": 1796472000000,
-  "escrutada": 25,
   "market": {
-    "odds": 14,
-    "publicSrc": "quinielista"
+    "odds": 0,
+    "publicSrc": "estimado"
   },
   "record": {
     "entries": [
