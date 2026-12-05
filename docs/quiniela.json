@@ -9,8 +9,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 40,
-        "px": 26,
+        "p1": 41,
+        "px": 25,
         "p2": 34
       },
       "pick": "1",
@@ -26,11 +26,11 @@
       },
       "alt": "2",
       "advice": "doble",
-      "confidence": 40,
-      "xgHome": 1.74,
+      "confidence": 41,
+      "xgHome": 1.73,
       "xgAway": 1.59,
       "likelyScore": "1-1",
-      "over25": 65,
+      "over25": 64,
       "btts": 66,
       "formHome": [
         "G",
@@ -109,10 +109,14 @@
         {
           "team": "Racing",
           "player": "Andrés Martín",
-          "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta principios de diciembre"
+          "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta finales de diciembre"
         }
       ],
       "news": [
+        {
+          "src": "Marca",
+          "title": "Racing - Deportivo| El Sardinero huele el sueño europeo: previa, análisis, pronóstico y predicción"
+        },
         {
           "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Racing - Deportivo"
@@ -120,10 +124,6 @@
         {
           "src": "FutbolFantasy",
           "title": "Antonio Hidalgo habla de Yeremay, el momento del Deportivo y el peligro ofensivo del Racing"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "El Deportivo cierra en Zamudio la preparación del partido ante el Racing sin Bright Ede ni Noé Carrillo"
         }
       ],
       "source": "modelo+cuotas",
@@ -213,7 +213,7 @@
           "team": "Rayo",
           "goals": 3,
           "perGame": 0,
-          "chance": 65,
+          "chance": 64,
           "tag": "racha",
           "recent": 3,
           "window": 6,
@@ -264,12 +264,12 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Rayo - Levante"
+          "src": "Marca",
+          "title": "Rayo - Levante | Toca olvidar el desastre copero: previa, análisis, pronóstico y predicción"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Rayo"
+          "src": "Marca",
+          "title": "Rayo - Levante | Toca olvidar el desastre copero: previa, análisis, pronóstico y predicción"
         },
         {
           "src": "FutbolFantasy",
@@ -329,7 +329,7 @@
         "P"
       ],
       "posHome": 10,
-      "posAway": 7,
+      "posAway": 6,
       "reasoning": "Villarreal (10º) parte como favorito: se esperan 2.5 goles suyos por 1.2 del rival; viene de 3G-0E-2P en sus últimos 5. Baja: Ander Barrenetxea (Real Sociedad).",
       "scorers": [
         {
@@ -453,7 +453,7 @@
       },
       "advice": "fijo",
       "confidence": 81,
-      "xgHome": 2.52,
+      "xgHome": 2.51,
       "xgAway": 0.79,
       "likelyScore": "2-0",
       "over25": 64,
@@ -536,7 +536,7 @@
         {
           "team": "Barcelona",
           "player": "Xavi Espart",
-          "reason": "Lesión: Lesión de tobillo — Baja hasta mediados de diciembre"
+          "reason": "Lesión: Lesión de tobillo — Baja hasta finales de diciembre"
         },
         {
           "team": "Barcelona",
@@ -591,8 +591,8 @@
       },
       "marketProbs": {
         "p1": 47,
-        "px": 28,
-        "p2": 25
+        "px": 27,
+        "p2": 26
       },
       "advice": "fijo",
       "confidence": 46,
@@ -676,10 +676,6 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Osasuna vuelve al trabajo con Aitor Fernández, Rockson y Abel Bretones en la enfermería"
-        },
-        {
-          "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Osasuna - Elche"
         }
       ],
@@ -705,9 +701,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 19,
+        "p1": 18,
         "px": 21,
-        "p2": 60
+        "p2": 61
       },
       "pick": "2",
       "modelProbs": {
@@ -721,7 +717,7 @@
         "p2": 61
       },
       "advice": "fijo",
-      "confidence": 60,
+      "confidence": 61,
       "xgHome": 0.97,
       "xgAway": 1.8,
       "likelyScore": "1-1",
@@ -741,7 +737,7 @@
         "G",
         "G"
       ],
-      "posHome": 8,
+      "posHome": 7,
       "posAway": 2,
       "reasoning": "Real Madrid (2º) parte como favorito: se esperan 1.8 goles suyos por 1.0 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Dani Vivian (Athletic).",
       "scorers": [
@@ -849,8 +845,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 39,
-        "px": 32,
+        "p1": 38,
+        "px": 33,
         "p2": 29
       },
       "pick": "1",
@@ -866,12 +862,12 @@
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 39,
+      "confidence": 38,
       "xgHome": 0.99,
       "xgAway": 0.79,
       "likelyScore": "0-0",
-      "over25": 27,
-      "btts": 36,
+      "over25": 26,
+      "btts": 35,
       "formHome": [
         "E",
         "P",
@@ -951,7 +947,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Valencia"
+          "title": "El Valencia declara transferible a Foulquier"
         }
       ],
       "source": "modelo+cuotas",
@@ -990,7 +986,7 @@
       "xgHome": 1.76,
       "xgAway": 1.06,
       "likelyScore": "1-1",
-      "over25": 54,
+      "over25": 53,
       "btts": 55,
       "formHome": [
         "P",
@@ -1753,10 +1749,10 @@
     "priced": true,
     "dist": {
       "h": [
-        0.117,
-        0.251,
+        0.118,
+        0.252,
         0.269,
-        0.362
+        0.361
       ],
       "a": [
         0.43,
@@ -1786,7 +1782,7 @@
       "1"
     ],
     "expectedHits": 7,
-    "pAll": 0.004584,
+    "pAll": 0.004655,
     "surprises": []
   },
   "ticketValue": {
@@ -1807,7 +1803,7 @@
       "1"
     ],
     "expectedHits": 6.7,
-    "pAll": 0.001817,
+    "pAll": 0.0018,
     "surprises": [
       1,
       5,
@@ -1820,10 +1816,10 @@
     "twos": 2
   },
   "expectedHits": 7,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 12 unos, 0 equis y 2 doses. Lo más claro: BARCELONA-CELTA (1, 81%) y ATH.CLUB-R.MADRID (2, 60%). Lo más abierto: SABADELL-EIBAR (35%) y GETAFE-VALENCIA (39%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 12 unos, 0 equis y 2 doses. Lo más claro: BARCELONA-CELTA (1, 81%) y ATH.CLUB-R.MADRID (2, 61%). Lo más abierto: SABADELL-EIBAR (35%) y GETAFE-VALENCIA (38%).",
   "confidence": 50,
   "columns": 16,
-  "generatedAt": "2026-12-04T20:44:43.815Z",
+  "generatedAt": "2026-12-05T02:53:23.168Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
