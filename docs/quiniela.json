@@ -10,8 +10,8 @@
       "league": "laliga",
       "probs": {
         "p1": 41,
-        "px": 25,
-        "p2": 34
+        "px": 26,
+        "p2": 33
       },
       "pick": "1",
       "modelProbs": {
@@ -20,9 +20,9 @@
         "p2": 35
       },
       "marketProbs": {
-        "p1": 40,
+        "p1": 41,
         "px": 26,
-        "p2": 34
+        "p2": 33
       },
       "alt": "2",
       "advice": "doble",
@@ -115,15 +115,15 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Dónde ver hoy el Racing de Santander - Deportivo de A Coruña de LaLiga EA Sports: a qué hora es y canal de TV"
+        },
+        {
+          "src": "Marca",
+          "title": "Racing de Santander - Deportivo en directo | Última hora de LALIGA EA Sports en vivo hoy"
+        },
+        {
+          "src": "Marca",
           "title": "Racing - Deportivo| El Sardinero huele el sueño europeo: previa, análisis, pronóstico y predicción"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Racing - Deportivo"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Antonio Hidalgo habla de Yeremay, el momento del Deportivo y el peligro ofensivo del Racing"
         }
       ],
       "source": "modelo+cuotas",
@@ -135,8 +135,8 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "2",
-        "prob": 0.34,
-        "value": 1.7
+        "prob": 0.33,
+        "value": 1.65
       },
       "valuePick": true
     },
@@ -148,9 +148,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 53,
+        "p1": 52,
         "px": 25,
-        "p2": 22
+        "p2": 23
       },
       "pick": "1",
       "modelProbs": {
@@ -164,7 +164,7 @@
         "p2": 22
       },
       "advice": "fijo",
-      "confidence": 53,
+      "confidence": 52,
       "xgHome": 1.5,
       "xgAway": 1,
       "likelyScore": "1-1",
@@ -268,19 +268,19 @@
           "title": "Rayo - Levante | Toca olvidar el desastre copero: previa, análisis, pronóstico y predicción"
         },
         {
-          "src": "Marca",
-          "title": "Rayo - Levante | Toca olvidar el desastre copero: previa, análisis, pronóstico y predicción"
-        },
-        {
           "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Rayo - Levante"
+        },
+        {
+          "src": "Marca",
+          "title": "Rayo - Levante | Toca olvidar el desastre copero: previa, análisis, pronóstico y predicción"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 66,
-        "px": 22,
-        "p2": 12
+        "p1": 68,
+        "px": 21,
+        "p2": 11
       },
       "publicSrc": "lae"
     },
@@ -292,9 +292,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 53,
-        "px": 22,
-        "p2": 25
+        "p1": 50,
+        "px": 23,
+        "p2": 27
       },
       "pick": "1",
       "modelProbs": {
@@ -303,12 +303,12 @@
         "p2": 16
       },
       "marketProbs": {
-        "p1": 51,
-        "px": 23,
-        "p2": 26
+        "p1": 47,
+        "px": 24,
+        "p2": 29
       },
       "advice": "fijo",
-      "confidence": 53,
+      "confidence": 50,
       "xgHome": 2.48,
       "xgAway": 1.18,
       "likelyScore": "2-1",
@@ -422,11 +422,16 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 61,
-        "px": 23,
+        "p1": 62,
+        "px": 22,
         "p2": 16
       },
-      "publicSrc": "lae"
+      "publicSrc": "lae",
+      "surprise": {
+        "sign": "2",
+        "prob": 0.27,
+        "value": 1.6875
+      }
     },
     {
       "n": 4,
@@ -436,8 +441,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 81,
-        "px": 12,
+        "p1": 80,
+        "px": 13,
         "p2": 7
       },
       "pick": "1",
@@ -447,12 +452,12 @@
         "p2": 9
       },
       "marketProbs": {
-        "p1": 82,
-        "px": 11,
+        "p1": 81,
+        "px": 12,
         "p2": 7
       },
       "advice": "fijo",
-      "confidence": 81,
+      "confidence": 80,
       "xgHome": 2.51,
       "xgAway": 0.79,
       "likelyScore": "2-0",
@@ -556,18 +561,18 @@
         },
         {
           "src": "Marca",
-          "title": "Barcelona - Celta de Vigo: horario, dónde ver en TV y canal del partido de LaLiga EA Sports"
+          "title": "Barcelona vs Celta de Vigo: El descanso justo"
         },
         {
           "src": "Marca",
-          "title": "Alineaciones probables del Barcelona -Celta de Vigo, correspondiente a la jornada 15 de LaLiga EA Sports"
+          "title": "Barcelona - Celta de Vigo: horario, dónde ver en TV y canal del partido de LaLiga EA Sports"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 88,
-        "px": 7,
-        "p2": 5
+        "p1": 91,
+        "px": 5,
+        "p2": 4
       },
       "publicSrc": "lae"
     },
@@ -665,18 +670,22 @@
         },
         {
           "team": "Osasuna",
-          "player": "Abel Bretones",
-          "reason": "Lesión: Lesión en el sóleo — Duda para la jornada 15"
+          "player": "Moi Gómez",
+          "reason": "Lesión: Molestias sin determinar — Baja confirmada para la jornada 15"
         }
       ],
       "news": [
+        {
+          "src": "FutbolFantasy",
+          "title": "Osasuna cita a 22 ante el Elche con la baja de última hora de Moi Gómez"
+        },
         {
           "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Osasuna - Elche"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Osasuna - Elche"
+          "title": "Convocatoria de Osasuna disponible"
         }
       ],
       "source": "modelo+cuotas",
@@ -831,9 +840,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 12,
-        "px": 14,
-        "p2": 74
+        "p1": 10,
+        "px": 13,
+        "p2": 77
       },
       "publicSrc": "lae"
     },
@@ -845,9 +854,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 38,
+        "p1": 37,
         "px": 33,
-        "p2": 29
+        "p2": 30
       },
       "pick": "1",
       "modelProbs": {
@@ -856,13 +865,13 @@
         "p2": 27
       },
       "marketProbs": {
-        "p1": 39,
+        "p1": 37,
         "px": 32,
-        "p2": 29
+        "p2": 31
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 38,
+      "confidence": 37,
       "xgHome": 0.99,
       "xgAway": 0.79,
       "likelyScore": "0-0",
@@ -943,18 +952,18 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Getafe - Valencia"
+          "title": "Sadiq completa la preparación del Getafe con el grupo y Jesús Vázquez sigue al margen"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Valencia declara transferible a Foulquier"
+          "title": "Posibles alineaciones y previa fantasy del Getafe - Valencia"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 33,
+        "p1": 31,
         "px": 38,
-        "p2": 29
+        "p2": 31
       },
       "publicSrc": "lae"
     },
@@ -1078,14 +1087,14 @@
         },
         {
           "src": "Marca",
-          "title": "Barcelona - Atlético en directo: ¡gol de Jonathan David! | Última hora de LALIGA EA Sports en vivo hoy"
+          "title": "RefCam Barcelona Atlético"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 69,
-        "px": 19,
-        "p2": 12
+        "p1": 71,
+        "px": 18,
+        "p2": 11
       },
       "publicSrc": "lae"
     },
@@ -1097,9 +1106,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 52,
-        "px": 27,
-        "p2": 21
+        "p1": 50,
+        "px": 28,
+        "p2": 22
       },
       "pick": "1",
       "modelProbs": {
@@ -1108,12 +1117,12 @@
         "p2": 18
       },
       "marketProbs": {
-        "p1": 52,
-        "px": 27,
-        "p2": 21
+        "p1": 49,
+        "px": 28,
+        "p2": 23
       },
       "advice": "fijo",
-      "confidence": 52,
+      "confidence": 50,
       "xgHome": 1.4,
       "xgAway": 0.69,
       "likelyScore": "1-0",
@@ -1157,11 +1166,6 @@
         },
         {
           "team": "Burgos",
-          "player": "Grego Sierra",
-          "reason": "Lesión: Calambres en los isquiotibiales — Duda para la jornada 17"
-        },
-        {
-          "team": "Burgos",
           "player": "Brais Martínez",
           "reason": "Lesión: Fractura de nariz — Duda para la jornada 17"
         },
@@ -1169,6 +1173,11 @@
           "team": "Cádiz",
           "player": "Iuri Tabatadze",
           "reason": "Lesión: Rotura de ligamento cruzado y menisco — Baja hasta enero"
+        },
+        {
+          "team": "Cádiz",
+          "player": "José Andújar",
+          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja para la jornada 17"
         }
       ],
       "news": [
@@ -1182,20 +1191,20 @@
         },
         {
           "src": "Marca",
-          "title": "De José González a Raúl Martínez: los 10 debutantes más jóvenes de la historia del Cádiz"
+          "title": "Quique Pina deberá pagar cinco millones por invadir las competencias de Manuel Vizcaíno en el Cádiz"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 70,
-        "px": 19,
+        "p1": 71,
+        "px": 18,
         "p2": 11
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "X",
-        "prob": 0.27,
-        "value": 1.4210526315789473
+        "prob": 0.28,
+        "value": 1.5555555555555558
       }
     },
     {
@@ -1307,9 +1316,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 43,
-        "px": 31,
-        "p2": 26
+        "p1": 45,
+        "px": 30,
+        "p2": 25
       },
       "publicSrc": "lae"
     },
@@ -1360,9 +1369,14 @@
       ],
       "posHome": 22,
       "posAway": 17,
-      "reasoning": "Albacete (17º) parte como favorito: se esperan 1.4 goles suyos por 1.3 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Antonio Puertas (Albacete).",
+      "reasoning": "Albacete (17º) parte como favorito: se esperan 1.4 goles suyos por 1.3 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Javi Moreno (Albacete).",
       "scorers": [],
       "absences": [
+        {
+          "team": "Albacete",
+          "player": "Javi Moreno",
+          "reason": "Lesión: Lesión de rodilla — Baja para la jornada 17"
+        },
         {
           "team": "Albacete",
           "player": "Antonio Puertas",
@@ -1370,18 +1384,13 @@
         },
         {
           "team": "Albacete",
-          "player": "Samuel Obeng",
-          "reason": "Lesión: Rotura de ligamento cruzado y menisco — Baja para la jornada 17"
-        },
-        {
-          "team": "Albacete",
-          "player": "Javi Moreno",
-          "reason": "Lesión: Lesión de rodilla — Duda para la jornada 17"
-        },
-        {
-          "team": "Albacete",
           "player": "Higinio Marín",
-          "reason": "Lesión: Lesión en el aductor — Duda para la jornada 17"
+          "reason": "Lesión: Lesión en el aductor — Baja para la jornada 17"
+        },
+        {
+          "team": "Albacete",
+          "player": "Víctor San Bartolomé",
+          "reason": "Lesión: Esguince de tobillo — Baja para la jornada 17"
         }
       ],
       "news": [
@@ -1400,15 +1409,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 21,
+        "p1": 20,
         "px": 25,
-        "p2": 54
+        "p2": 55
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "1",
         "prob": 0.33,
-        "value": 1.5714285714285716
+        "value": 1.65
       },
       "valuePick": true
     },
@@ -1532,9 +1541,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 46,
-        "px": 30,
-        "p2": 24
+        "p1": 49,
+        "px": 28,
+        "p2": 23
       },
       "publicSrc": "lae"
     },
@@ -1558,8 +1567,8 @@
       },
       "marketProbs": {
         "p1": 36,
-        "px": 29,
-        "p2": 35
+        "px": 30,
+        "p2": 34
       },
       "alt": "2",
       "advice": "doble",
@@ -1733,9 +1742,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 35,
-        "px": 28,
-        "p2": 37
+        "p1": 34,
+        "px": 27,
+        "p2": 39
       },
       "publicSrc": "lae"
     }
@@ -1749,13 +1758,13 @@
     "priced": true,
     "dist": {
       "h": [
-        0.118,
-        0.252,
+        0.117,
+        0.251,
         0.269,
-        0.361
+        0.363
       ],
       "a": [
-        0.43,
+        0.431,
         0.363,
         0.153,
         0.054
@@ -1782,7 +1791,7 @@
       "1"
     ],
     "expectedHits": 7,
-    "pAll": 0.004655,
+    "pAll": 0.003984,
     "surprises": []
   },
   "ticketValue": {
@@ -1802,8 +1811,8 @@
       "1",
       "1"
     ],
-    "expectedHits": 6.7,
-    "pAll": 0.0018,
+    "expectedHits": 6.6,
+    "pAll": 0.001495,
     "surprises": [
       1,
       5,
@@ -1816,10 +1825,10 @@
     "twos": 2
   },
   "expectedHits": 7,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 12 unos, 0 equis y 2 doses. Lo más claro: BARCELONA-CELTA (1, 81%) y ATH.CLUB-R.MADRID (2, 61%). Lo más abierto: SABADELL-EIBAR (35%) y GETAFE-VALENCIA (38%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 12 unos, 0 equis y 2 doses. Lo más claro: BARCELONA-CELTA (1, 80%) y ATH.CLUB-R.MADRID (2, 61%). Lo más abierto: SABADELL-EIBAR (35%) y GETAFE-VALENCIA (37%).",
   "confidence": 50,
   "columns": 16,
-  "generatedAt": "2026-12-05T02:53:23.168Z",
+  "generatedAt": "2026-12-05T11:50:49.486Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
