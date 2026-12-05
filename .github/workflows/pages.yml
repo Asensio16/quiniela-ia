@@ -2,7 +2,7 @@ name: Actualizar Quiniela IA
 
 on:
   schedule:
-    - cron: "17 */3 * * *" # cada 3 horas
+    - cron: "17 * * * *" # cada hora (GitHub a veces se salta alguna)
   workflow_dispatch: # botón "Run workflow" para actualizar a mano
 
 permissions:
