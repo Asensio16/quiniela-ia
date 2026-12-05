@@ -46,13 +46,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 48,
+        "p1": 47,
         "px": 23,
-        "p2": 29
+        "p2": 30
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 48,
+      "confidence": 47,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -64,16 +64,16 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 48,
+        "p1": 47,
         "px": 23,
-        "p2": 29
+        "p2": 30
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MAN.UNITED (48%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MAN.UNITED (47%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 59,
+        "p1": 58,
         "px": 13,
-        "p2": 28
+        "p2": 29
       },
       "publicSrc": "estimado"
     },
@@ -122,8 +122,8 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 26,
-        "px": 23,
+        "p1": 25,
+        "px": 24,
         "p2": 51
       },
       "pick": "2",
@@ -140,16 +140,16 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 26,
-        "px": 23,
+        "p1": 25,
+        "px": 24,
         "p2": 51
       },
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito PSG (51%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 26,
+        "p1": 25,
         "px": 14,
-        "p2": 60
+        "p2": 61
       },
       "publicSrc": "estimado"
     },
@@ -160,13 +160,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 54,
-        "px": 22,
+        "p1": 53,
+        "px": 23,
         "p2": 24
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 54,
+      "confidence": 53,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -178,15 +178,15 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 54,
-        "px": 22,
+        "p1": 53,
+        "px": 23,
         "p2": 24
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito NAPOLI (54%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito NAPOLI (53%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 67,
-        "px": 12,
+        "p1": 66,
+        "px": 13,
         "p2": 21
       },
       "publicSrc": "estimado"
@@ -237,14 +237,14 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 37,
-        "px": 26,
+        "p1": 38,
+        "px": 25,
         "p2": 37
       },
-      "pick": "2",
-      "alt": "1",
+      "pick": "1",
+      "alt": "2",
       "advice": "doble",
-      "confidence": 37,
+      "confidence": 38,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -256,24 +256,18 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 37,
-        "px": 26,
+        "p1": 38,
+        "px": 25,
         "p2": 37
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito INTER (37%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito B.DORTMUND (38%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 44,
-        "px": 16,
+        "p1": 45,
+        "px": 15,
         "p2": 40
       },
-      "publicSrc": "estimado",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.26,
-        "value": 1.5996200347276535
-      },
-      "valuePick": true
+      "publicSrc": "estimado"
     },
     {
       "n": 8,
@@ -283,12 +277,12 @@
       "priced": true,
       "probs": {
         "p1": 28,
-        "px": 23,
-        "p2": 49
+        "px": 24,
+        "p2": 48
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 49,
+      "confidence": 48,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -301,15 +295,15 @@
       "news": [],
       "marketProbs": {
         "p1": 28,
-        "px": 23,
-        "p2": 49
+        "px": 24,
+        "p2": 48
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito AT.MADRID (49%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito AT.MADRID (48%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 29,
+        "p1": 30,
         "px": 14,
-        "p2": 57
+        "p2": 56
       },
       "publicSrc": "estimado"
     },
@@ -358,14 +352,14 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 43,
+        "p1": 42,
         "px": 25,
-        "p2": 32
+        "p2": 33
       },
       "pick": "1",
       "alt": "2",
       "advice": "doble",
-      "confidence": 43,
+      "confidence": 42,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -377,16 +371,16 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 43,
+        "p1": 42,
         "px": 25,
-        "p2": 32
+        "p2": 33
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito LENS (43%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito LENS (42%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 52,
+        "p1": 51,
         "px": 15,
-        "p2": 33
+        "p2": 34
       },
       "publicSrc": "estimado"
     },
@@ -559,13 +553,13 @@
     "priced": true,
     "dist": {
       "h": [
-        0.206,
-        0.325,
+        0.207,
+        0.326,
         0.257,
-        0.212
+        0.211
       ],
       "a": [
-        0.32,
+        0.319,
         0.365,
         0.208,
         0.108
@@ -573,7 +567,7 @@
     },
     "reasoning": "Lo más probable según las cuotas: BARCELONA marca 1 (33%) y MAN.CITY marca 1 (36%)."
   },
-  "signs": "1 1 1 2 1 2 2 2 1 1 1 1 1 1",
+  "signs": "1 1 1 2 1 2 1 2 1 1 1 1 1 1",
   "ticketSafe": {
     "signs": [
       "1",
@@ -582,7 +576,7 @@
       "2",
       "1",
       "2",
-      "2",
+      "1",
       "2",
       "1",
       "1",
@@ -591,8 +585,8 @@
       "1",
       "1"
     ],
-    "expectedHits": 7.6,
-    "pAll": 0.011454,
+    "expectedHits": 7.5,
+    "pAll": 0.010817,
     "surprises": []
   },
   "ticketValue": {
@@ -603,7 +597,7 @@
       "2",
       "1",
       "2",
-      "X",
+      "1",
       "2",
       "1",
       "1",
@@ -612,29 +606,28 @@
       "1",
       "1"
     ],
-    "expectedHits": 7.3,
-    "pAll": 0.005634,
+    "expectedHits": 7.4,
+    "pAll": 0.007572,
     "surprises": [
-      7,
       12
     ]
   },
   "distribution": {
-    "ones": 10,
+    "ones": 11,
     "xs": 0,
-    "twos": 4
+    "twos": 3
   },
-  "expectedHits": 7.6,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: GETAFE-INTER ESCALDES (1, 79%) y R.SOCIEDAD-SC.U.TORREENSE (1, 77%). Lo más abierto: B.DORTMUND-INTER (37%) y BETIS-COMO 1907 (39%).",
+  "expectedHits": 7.5,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 11 unos, 0 equis y 3 doses. Lo más claro: GETAFE-INTER ESCALDES (1, 79%) y R.SOCIEDAD-SC.U.TORREENSE (1, 77%). Lo más abierto: B.DORTMUND-INTER (38%) y BETIS-COMO 1907 (39%).",
   "confidence": 54,
   "columns": 16,
-  "generatedAt": "2026-12-05T16:10:35.722Z",
+  "generatedAt": "2026-12-05T22:43:35.323Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
       "laliga2": 17
     },
-    "results": 319
+    "results": 323
   },
   "aiUsed": null,
   "notes": [
