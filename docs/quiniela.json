@@ -33,9 +33,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VILLARREAL (76%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 95,
+        "p1": 97,
         "px": 1,
-        "p2": 4
+        "p2": 2
       },
       "publicSrc": "quinielista"
     },
@@ -46,13 +46,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 48,
+        "p1": 47,
         "px": 23,
-        "p2": 29
+        "p2": 30
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 48,
+      "confidence": 47,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -64,22 +64,22 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 48,
+        "p1": 47,
         "px": 23,
-        "p2": 29
+        "p2": 30
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MAN.UNITED (48%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MAN.UNITED (47%).",
       "source": "cuotas",
       "publicPct": {
         "p1": 59,
-        "px": 21,
-        "p2": 20
+        "px": 20,
+        "p2": 21
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "2",
-        "prob": 0.29,
-        "value": 1.4271653543307086
+        "prob": 0.3,
+        "value": 1.4071294559099436
       }
     },
     {
@@ -114,9 +114,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ROMA (56%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 66,
+        "p1": 69,
         "px": 18,
-        "p2": 16
+        "p2": 13
       },
       "publicSrc": "quinielista"
     },
@@ -128,12 +128,12 @@
       "priced": true,
       "probs": {
         "p1": 26,
-        "px": 23,
-        "p2": 51
+        "px": 24,
+        "p2": 50
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 51,
+      "confidence": 50,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -146,21 +146,21 @@
       "news": [],
       "marketProbs": {
         "p1": 26,
-        "px": 23,
-        "p2": 51
+        "px": 24,
+        "p2": 50
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito PSG (51%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito PSG (50%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 14,
-        "px": 18,
-        "p2": 68
+        "p1": 15,
+        "px": 16,
+        "p2": 69
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "1",
         "prob": 0.26,
-        "value": 1.847903340440654
+        "value": 1.7555705604321403
       }
     },
     {
@@ -195,9 +195,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito NAPOLI (54%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 61,
-        "px": 19,
-        "p2": 20
+        "p1": 67,
+        "px": 16,
+        "p2": 17
       },
       "publicSrc": "quinielista"
     },
@@ -234,9 +234,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito COMO 1907 (39%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 40,
-        "px": 26,
-        "p2": 34
+        "p1": 42,
+        "px": 25,
+        "p2": 33
       },
       "publicSrc": "quinielista"
     },
@@ -274,14 +274,14 @@
       "source": "cuotas",
       "publicPct": {
         "p1": 42,
-        "px": 30,
-        "p2": 28
+        "px": 29,
+        "p2": 29
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "2",
         "prob": 0.37,
-        "value": 1.3333333333333333
+        "value": 1.2856150104239055
       },
       "valuePick": true
     },
@@ -293,12 +293,12 @@
       "priced": true,
       "probs": {
         "p1": 28,
-        "px": 23,
-        "p2": 49
+        "px": 24,
+        "p2": 48
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 49,
+      "confidence": 48,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -311,21 +311,21 @@
       "news": [],
       "marketProbs": {
         "p1": 28,
-        "px": 23,
-        "p2": 49
+        "px": 24,
+        "p2": 48
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito AT.MADRID (49%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito AT.MADRID (48%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 12,
-        "px": 15,
-        "p2": 73
+        "p1": 14,
+        "px": 14,
+        "p2": 72
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "1",
         "prob": 0.28,
-        "value": 2.397260273972603
+        "value": 1.9457956914523977
       },
       "valuePick": true
     },
@@ -361,9 +361,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito LIVERPOOL (64%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 88,
-        "px": 8,
-        "p2": 4
+        "p1": 85,
+        "px": 10,
+        "p2": 5
       },
       "publicSrc": "quinielista"
     },
@@ -400,9 +400,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito LENS (41%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 29,
-        "px": 24,
-        "p2": 47
+        "p1": 34,
+        "px": 25,
+        "p2": 41
       },
       "publicSrc": "quinielista"
     },
@@ -439,8 +439,8 @@
       "source": "cuotas",
       "publicPct": {
         "p1": 41,
-        "px": 22,
-        "p2": 37
+        "px": 23,
+        "p2": 36
       },
       "publicSrc": "quinielista"
     },
@@ -478,14 +478,14 @@
       "source": "cuotas",
       "publicPct": {
         "p1": 66,
-        "px": 17,
-        "p2": 17
+        "px": 18,
+        "p2": 16
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "2",
         "prob": 0.32,
-        "value": 1.8401380103507763
+        "value": 2.0434227330779056
       },
       "valuePick": true
     },
@@ -496,13 +496,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 79,
-        "px": 14,
+        "p1": 77,
+        "px": 16,
         "p2": 7
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 79,
+      "confidence": 77,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -514,16 +514,16 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 79,
-        "px": 14,
+        "p1": 77,
+        "px": 16,
         "p2": 7
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito R.SOCIEDAD (79%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito R.SOCIEDAD (77%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 87,
-        "px": 6,
-        "p2": 7
+        "p1": 91,
+        "px": 4,
+        "p2": 5
       },
       "publicSrc": "quinielista"
     },
@@ -559,9 +559,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito GETAFE (79%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 86,
-        "px": 6,
-        "p2": 8
+        "p1": 84,
+        "px": 9,
+        "p2": 7
       },
       "publicSrc": "quinielista"
     }
@@ -578,13 +578,13 @@
         0.22,
         0.333,
         0.252,
-        0.194
+        0.195
       ],
       "a": [
-        0.305,
+        0.306,
         0.362,
-        0.215,
-        0.118
+        0.214,
+        0.117
       ]
     },
     "reasoning": "Lo más probable según las cuotas: BARCELONA marca 1 (33%) y MAN.CITY marca 1 (36%)."
@@ -607,8 +607,8 @@
       "1",
       "1"
     ],
-    "expectedHits": 7.6,
-    "pAll": 0.011508,
+    "expectedHits": 7.5,
+    "pAll": 0.010548,
     "surprises": []
   },
   "ticketValue": {
@@ -628,8 +628,8 @@
       "1",
       "1"
     ],
-    "expectedHits": 7.3,
-    "pAll": 0.005122,
+    "expectedHits": 7.2,
+    "pAll": 0.004793,
     "surprises": [
       7,
       8,
@@ -641,17 +641,17 @@
     "xs": 0,
     "twos": 3
   },
-  "expectedHits": 7.6,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 11 unos, 0 equis y 3 doses. Lo más claro: R.SOCIEDAD-SC.U.TORREENSE (1, 79%) y GETAFE-INTER ESCALDES (1, 79%). Lo más abierto: B.DORTMUND-INTER (38%) y BETIS-COMO 1907 (39%).",
+  "expectedHits": 7.5,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 11 unos, 0 equis y 3 doses. Lo más claro: GETAFE-INTER ESCALDES (1, 79%) y R.SOCIEDAD-SC.U.TORREENSE (1, 77%). Lo más abierto: B.DORTMUND-INTER (38%) y BETIS-COMO 1907 (39%).",
   "confidence": 54,
   "columns": 16,
-  "generatedAt": "2026-12-06T21:53:40.480Z",
+  "generatedAt": "2026-12-07T03:31:33.913Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
       "laliga2": 17
     },
-    "results": 329
+    "results": 333
   },
   "aiUsed": null,
   "notes": [
