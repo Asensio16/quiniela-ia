@@ -137,7 +137,7 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Levante - Alavés"
+          "title": "El Levante se entrena en el Ciutat con Oriol Rey, Toljan y Manu Sánchez al margen"
         },
         {
           "src": "FutbolFantasy",
@@ -150,9 +150,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 25,
-        "px": 35,
-        "p2": 40
+        "p1": 28,
+        "px": 34,
+        "p2": 38
       },
       "publicSrc": "quinielista"
     },
@@ -164,9 +164,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 57,
+        "p1": 58,
         "px": 23,
-        "p2": 20
+        "p2": 19
       },
       "pick": "1",
       "modelProbs": {
@@ -180,7 +180,7 @@
         "p2": 20
       },
       "advice": "fijo",
-      "confidence": 57,
+      "confidence": 58,
       "xgHome": 1.8,
       "xgAway": 0.89,
       "likelyScore": "1-1",
@@ -270,14 +270,14 @@
           "reason": "Lesión: Fractura de tibia — Baja hasta enero"
         },
         {
-          "team": "Rayo",
-          "player": "Mujaid Sadick",
-          "reason": "Lesión: Gastroenteritis — Disponible para la jornada 16"
-        },
-        {
           "team": "Villarreal",
           "player": "Alassane Diatta",
           "reason": "Lesión: Rotura en los isquiotibiales — Baja hasta abril"
+        },
+        {
+          "team": "Villarreal",
+          "player": "Nathan-Dylan Saliba",
+          "reason": "Lesión: Operado del tobillo — baja hasta finales de febrero"
         }
       ],
       "news": [
@@ -286,19 +286,19 @@
           "title": "Actualizada posible alineación de Villarreal"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "La Champions se pone tontorrona para el Villarreal"
+          "src": "Marca",
+          "title": "Rayo Vallecano - Athletic: a qué hora es y dónde ver en TV el partido suspendido de LaLiga hoy"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Champions League: Villarreal 4-2 Sabah. Estadísticas y puntos fantasy"
+          "src": "Marca",
+          "title": "Rayo-Athletic | Un puente que vuelve en un salto a octubre: previa, análisis, pronóstico y predicción"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 83,
-        "px": 15,
-        "p2": 2
+        "p1": 76,
+        "px": 19,
+        "p2": 5
       },
       "publicSrc": "quinielista"
     },
@@ -321,8 +321,8 @@
         "p2": 80
       },
       "marketProbs": {
-        "p1": 7,
-        "px": 10,
+        "p1": 6,
+        "px": 11,
         "p2": 83
       },
       "advice": "fijo",
@@ -442,9 +442,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 1,
-        "px": 1,
-        "p2": 98
+        "p1": 2,
+        "px": 4,
+        "p2": 94
       },
       "publicSrc": "quinielista"
     },
@@ -456,8 +456,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 68,
-        "px": 18,
+        "p1": 69,
+        "px": 17,
         "p2": 14
       },
       "pick": "1",
@@ -472,7 +472,7 @@
         "p2": 14
       },
       "advice": "fijo",
-      "confidence": 68,
+      "confidence": 69,
       "xgHome": 2.74,
       "xgAway": 1.12,
       "likelyScore": "2-1",
@@ -566,7 +566,7 @@
         {
           "team": "Racing",
           "player": "Pablo Ramón",
-          "reason": "Lesión: Lesión en los isquiotibiales — Baja confirmada para la jornada 16"
+          "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta principios de enero"
         }
       ],
       "news": [
@@ -576,18 +576,18 @@
         },
         {
           "src": "Marca",
-          "title": "Isco, fascinado por una noche de \"puro Betis\" en el Metropolitano"
+          "title": "Está claro que los del Burgos y Cádiz vieron el Atlético-Betis"
         },
         {
-          "src": "Marca",
-          "title": "Un triunfo para la historia del Betis"
+          "src": "FutbolFantasy",
+          "title": "Cerezo habla de la necesidad de ganar al PSV, defiende a Simeone y analiza la derrota contra el Betis"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 96,
-        "px": 3,
-        "p2": 1
+        "p1": 83,
+        "px": 11,
+        "p2": 6
       },
       "publicSrc": "quinielista"
     },
@@ -599,8 +599,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 70,
-        "px": 19,
+        "p1": 71,
+        "px": 18,
         "p2": 11
       },
       "pick": "1",
@@ -615,7 +615,7 @@
         "p2": 10
       },
       "advice": "fijo",
-      "confidence": 70,
+      "confidence": 71,
       "xgHome": 2.03,
       "xgAway": 0.85,
       "likelyScore": "2-0",
@@ -716,22 +716,22 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Atlético - Betis: resumen, resultado y goles del partido de LaLiga EA Sports"
-        },
-        {
-          "src": "Marca",
-          "title": "PSV - Atlético: Obligado a ganar"
-        },
-        {
-          "src": "Marca",
           "title": "Está claro que los del Burgos y Cádiz vieron el Atlético-Betis"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "El Atlético descarta la salida de Mendoza al Espanyol"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "El Atlético le cierra la puerta a Rodrigo Mendoza tras la petición del Espanyol"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 91,
+        "p1": 89,
         "px": 8,
-        "p2": 1
+        "p2": 3
       },
       "publicSrc": "quinielista"
     },
@@ -841,8 +841,8 @@
         },
         {
           "team": "Deportivo",
-          "player": "Noé Carrillo",
-          "reason": "Lesión: Lesión en el sóleo — Baja confirmada para la jornada 16"
+          "player": "Bright Ede",
+          "reason": "Lesión: Lesión en el bíceps femoral — Baja confirmada para la jornada 16"
         }
       ],
       "news": [
@@ -861,15 +861,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 13,
-        "px": 41,
-        "p2": 46
+        "p1": 28,
+        "px": 35,
+        "p2": 37
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "1",
         "prob": 0.32,
-        "value": 2.4224072672218018
+        "value": 1.1404133998574486
       },
       "valuePick": true
     },
@@ -898,11 +898,11 @@
       },
       "advice": "fijo",
       "confidence": 58,
-      "xgHome": 1.43,
+      "xgHome": 1.45,
       "xgAway": 0.87,
       "likelyScore": "1-1",
-      "over25": 40,
-      "btts": 45,
+      "over25": 41,
+      "btts": 46,
       "formHome": [
         "P",
         "P",
@@ -926,7 +926,7 @@
           "team": "Real Sociedad",
           "goals": 6,
           "perGame": 0.4,
-          "chance": 31,
+          "chance": 32,
           "tag": "racha",
           "recent": 2,
           "window": 6,
@@ -993,14 +993,14 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "La Real Sociedad descansa pendiente de la progresión de Odriozola"
+          "title": "Actualizada posible alineación de Real Sociedad"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 91,
-        "px": 7,
-        "p2": 2
+        "p1": 76,
+        "px": 19,
+        "p2": 5
       },
       "publicSrc": "quinielista"
     },
@@ -1098,21 +1098,16 @@
         },
         {
           "src": "Marca",
-          "title": "Los árbitros llevan al presidente del Ceuta ante Disciplina por sus amenazas tras el duelo de Granada"
+          "title": "El Girona se aferra a la lucha"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 47,
-        "px": 20,
-        "p2": 33
+        "p1": 41,
+        "px": 29,
+        "p2": 30
       },
-      "publicSrc": "quinielista",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.28,
-        "value": 1.4127144298688195
-      }
+      "publicSrc": "quinielista"
     },
     {
       "n": 9,
@@ -1133,9 +1128,9 @@
         "p2": 43
       },
       "marketProbs": {
-        "p1": 33,
+        "p1": 34,
         "px": 25,
-        "p2": 42
+        "p2": 41
       },
       "advice": "fijo",
       "confidence": 42,
@@ -1234,15 +1229,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 21,
-        "px": 32,
-        "p2": 47
+        "p1": 28,
+        "px": 30,
+        "p2": 42
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "1",
         "prob": 0.33,
-        "value": 1.6058394160583942
+        "value": 1.1947863866763215
       },
       "valuePick": true
     },
@@ -1332,9 +1327,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 57,
-        "px": 41,
-        "p2": 2
+        "p1": 60,
+        "px": 34,
+        "p2": 6
       },
       "publicSrc": "quinielista"
     },
@@ -1370,9 +1365,9 @@
       "reasoning": "Partido de fútbol femenino: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BARCELONA (F) (82%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 0,
-        "px": 1,
-        "p2": 99
+        "p1": 1,
+        "px": 4,
+        "p2": 95
       },
       "publicSrc": "quinielista"
     },
@@ -1408,9 +1403,9 @@
       "reasoning": "Partido de fútbol femenino: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito R.MADRID (F) (73%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 2,
-        "px": 3,
-        "p2": 95
+        "p1": 3,
+        "px": 13,
+        "p2": 84
       },
       "publicSrc": "quinielista"
     },
@@ -1421,13 +1416,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 34,
-        "px": 26,
-        "p2": 40
+        "p1": 28,
+        "px": 25,
+        "p2": 47
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 40,
+      "confidence": 47,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -1439,22 +1434,22 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 34,
-        "px": 26,
-        "p2": 40
+        "p1": 28,
+        "px": 25,
+        "p2": 47
       },
-      "reasoning": "Partido de fútbol femenino: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito AT.MADRID (F) (40%).",
+      "reasoning": "Partido de fútbol femenino: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito AT.MADRID (F) (47%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 8,
-        "px": 37,
-        "p2": 55
+        "p1": 17,
+        "px": 32,
+        "p2": 51
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "1",
-        "prob": 0.34,
-        "value": 4.116222760290557
+        "prob": 0.28,
+        "value": 1.6082711085583
       },
       "valuePick": true
     },
@@ -1491,16 +1486,11 @@
       "reasoning": "Partido de fútbol femenino: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito SEVILLA (F) (35%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 48,
-        "px": 24,
-        "p2": 28
+        "p1": 51,
+        "px": 29,
+        "p2": 20
       },
-      "publicSrc": "quinielista",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.3,
-        "value": 1.277139208173691
-      }
+      "publicSrc": "quinielista"
     }
   ],
   "pleno15": {
@@ -1515,13 +1505,13 @@
         0.038,
         0.124,
         0.203,
-        0.636
+        0.635
       ],
       "a": [
-        0.506,
-        0.345,
-        0.117,
-        0.032
+        0.509,
+        0.344,
+        0.116,
+        0.031
       ]
     },
     "reasoning": "Lo más probable según las cuotas: R.MADRID marca más de 2 (64%) y OSASUNA marca 0 (51%)."
@@ -1544,8 +1534,8 @@
       "2",
       "2"
     ],
-    "expectedHits": 7.8,
-    "pAll": 0.01486,
+    "expectedHits": 7.9,
+    "pAll": 0.018286,
     "surprises": []
   },
   "ticketValue": {
@@ -1565,8 +1555,8 @@
       "1",
       "2"
     ],
-    "expectedHits": 7.6,
-    "pAll": 0.007939,
+    "expectedHits": 7.5,
+    "pAll": 0.006847,
     "surprises": [
       6,
       9,
@@ -1578,11 +1568,11 @@
     "xs": 0,
     "twos": 8
   },
-  "expectedHits": 7.8,
+  "expectedHits": 7.9,
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (10 con estadísticas propias, 14 con cuotas) y se reparten los signos en 6 unos, 0 equis y 8 doses. Lo más claro: MÁLAGA-BARCELONA (2, 83%) y VALENCIA (F)-BARCELONA (F) (2, 82%). Lo más abierto: ESPANYOL (F)-SEVILLA (F) (35%) y LEVANTE-ALAVÉS (37%).",
   "confidence": 56,
   "columns": 16,
-  "generatedAt": "2026-12-09T02:38:52.471Z",
+  "generatedAt": "2026-12-09T16:48:32.500Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
