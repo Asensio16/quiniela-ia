@@ -15,9 +15,9 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 45,
+        "p1": 44,
         "px": 28,
-        "p2": 27
+        "p2": 28
       },
       "marketProbs": {
         "p1": 36,
@@ -27,7 +27,7 @@
       "alt": "2",
       "advice": "doble",
       "confidence": 37,
-      "xgHome": 1.49,
+      "xgHome": 1.48,
       "xgAway": 1.12,
       "likelyScore": "1-1",
       "over25": 48,
@@ -137,24 +137,20 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "El Levante se entrena en el Ciutat con Oriol Rey, Toljan y Manu Sánchez al margen"
+          "title": "Posibles alineaciones y previa fantasy del Levante - Alavés"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Levante descansa pendiente de Oriol Rey, Toljan y Manu Sánchez"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "El Levante respalda a Luís Castro y mantiene su plan de refuerzos para enero"
+          "title": "Posibles alineaciones y previa fantasy del Levante - Alavés"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 28,
-        "px": 34,
-        "p2": 38
+        "p1": 34,
+        "px": 31,
+        "p2": 35
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 2,
@@ -170,22 +166,22 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 58,
-        "px": 25,
-        "p2": 17
+        "p1": 60,
+        "px": 24,
+        "p2": 16
       },
       "marketProbs": {
-        "p1": 57,
+        "p1": 58,
         "px": 23,
-        "p2": 20
+        "p2": 19
       },
       "advice": "fijo",
       "confidence": 58,
-      "xgHome": 1.8,
+      "xgHome": 1.9,
       "xgAway": 0.89,
       "likelyScore": "1-1",
-      "over25": 50,
-      "btts": 50,
+      "over25": 53,
+      "btts": 51,
       "formHome": [
         "G",
         "G",
@@ -200,16 +196,16 @@
         "P",
         "G"
       ],
-      "posHome": 7,
-      "posAway": 11,
-      "reasoning": "Villarreal (7º) parte como favorito: se esperan 1.8 goles suyos por 0.9 del rival; viene de 3G-0E-2P en sus últimos 5. Baja: Luiz Felipe (Rayo).",
+      "posHome": 8,
+      "posAway": 13,
+      "reasoning": "Villarreal (8º) parte como favorito: se esperan 1.9 goles suyos por 0.9 del rival; viene de 3G-0E-2P en sus últimos 5. Baja: Luiz Felipe (Rayo).",
       "scorers": [
         {
           "player": "Georges Mikautadze",
           "team": "Villarreal",
           "goals": 6,
           "perGame": 0.4,
-          "chance": 40,
+          "chance": 42,
           "tag": "racha",
           "recent": 3,
           "window": 6,
@@ -220,7 +216,7 @@
           "team": "Villarreal",
           "goals": 3,
           "perGame": 0.21,
-          "chance": 20,
+          "chance": 21,
           "tag": "sequia",
           "recent": 0,
           "window": 6,
@@ -283,24 +279,24 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Villarreal"
+          "title": "Posibles alineaciones y previa fantasy del Villarreal - Rayo"
         },
         {
-          "src": "Marca",
-          "title": "Rayo Vallecano - Athletic: a qué hora es y dónde ver en TV el partido suspendido de LaLiga hoy"
+          "src": "FutbolFantasy",
+          "title": "El Villarreal descansa pendiente de Buchanan y Renato Veiga"
         },
         {
-          "src": "Marca",
-          "title": "Rayo-Athletic | Un puente que vuelve en un salto a octubre: previa, análisis, pronóstico y predicción"
+          "src": "FutbolFantasy",
+          "title": "Unai López ve la quinta amarilla y será baja ante el Villarreal"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 76,
-        "px": 19,
-        "p2": 5
+        "p1": 68,
+        "px": 20,
+        "p2": 12
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 3,
@@ -311,8 +307,8 @@
       "league": "laliga",
       "probs": {
         "p1": 6,
-        "px": 11,
-        "p2": 83
+        "px": 10,
+        "p2": 84
       },
       "pick": "2",
       "modelProbs": {
@@ -322,11 +318,11 @@
       },
       "marketProbs": {
         "p1": 6,
-        "px": 11,
-        "p2": 83
+        "px": 10,
+        "p2": 84
       },
       "advice": "fijo",
-      "confidence": 83,
+      "confidence": 84,
       "xgHome": 0.85,
       "xgAway": 3.04,
       "likelyScore": "0-3",
@@ -429,24 +425,24 @@
       "news": [
         {
           "src": "Marca",
+          "title": "El Málaga quiere a Javi Gracia y sondea ofrecimientos"
+        },
+        {
+          "src": "Marca",
           "title": "El Málaga baraja la destitución de Funes antes de la visita del Barça"
         },
         {
           "src": "Marca",
           "title": "Sevilla - Málaga: resumen, resultado y goles del partido de LaLiga EA Sports"
-        },
-        {
-          "src": "Marca",
-          "title": "El Málaga, hundido: \"Pedir disculpas a la afición, porque ha sido lamentable\""
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 2,
-        "px": 4,
-        "p2": 94
+        "p1": 10,
+        "px": 8,
+        "p2": 82
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 4,
@@ -462,21 +458,21 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 71,
-        "px": 17,
-        "p2": 12
+        "p1": 69,
+        "px": 18,
+        "p2": 13
       },
       "marketProbs": {
-        "p1": 68,
-        "px": 18,
+        "p1": 69,
+        "px": 17,
         "p2": 14
       },
       "advice": "fijo",
       "confidence": 69,
-      "xgHome": 2.74,
+      "xgHome": 2.64,
       "xgAway": 1.12,
       "likelyScore": "2-1",
-      "over25": 74,
+      "over25": 73,
       "btts": 63,
       "formHome": [
         "G",
@@ -494,14 +490,14 @@
       ],
       "posHome": 4,
       "posAway": 10,
-      "reasoning": "Betis (4º) parte como favorito: se esperan 2.7 goles suyos por 1.1 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Giovani Lo Celso (Betis).",
+      "reasoning": "Betis (4º) parte como favorito: se esperan 2.6 goles suyos por 1.1 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Giovani Lo Celso (Betis).",
       "scorers": [
         {
           "player": "Abde Ezzalzouli",
           "team": "Betis",
           "goals": 5,
           "perGame": 0.42,
-          "chance": 40,
+          "chance": 39,
           "recent": 1,
           "window": 6
         },
@@ -510,7 +506,7 @@
           "team": "Betis",
           "goals": 3,
           "perGame": 0.27,
-          "chance": 26,
+          "chance": 25,
           "recent": 1,
           "window": 6
         },
@@ -519,7 +515,7 @@
           "team": "Racing",
           "goals": 12,
           "perGame": 0.8,
-          "chance": 47,
+          "chance": 48,
           "tag": "racha",
           "recent": 4,
           "window": 6,
@@ -555,41 +551,41 @@
         },
         {
           "team": "Betis",
+          "player": "Natan",
+          "reason": "Lesión: Molestias sin determinar — Duda para la jornada 16"
+        },
+        {
+          "team": "Betis",
+          "player": "Antony",
+          "reason": "Lesión: Molestias en los isquiotibiales — Duda para la jornada 16"
+        },
+        {
+          "team": "Betis",
           "player": "Héctor Bellerín",
           "reason": "Lesión: Contusión — Disponible para la jornada 16"
-        },
-        {
-          "team": "Racing",
-          "player": "Álvaro Mantilla",
-          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta junio"
-        },
-        {
-          "team": "Racing",
-          "player": "Pablo Ramón",
-          "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta principios de enero"
         }
       ],
       "news": [
-        {
-          "src": "Marca",
-          "title": "La euforia de una noche inolvidable para el Betis"
-        },
         {
           "src": "Marca",
           "title": "Está claro que los del Burgos y Cádiz vieron el Atlético-Betis"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Cerezo habla de la necesidad de ganar al PSV, defiende a Simeone y analiza la derrota contra el Betis"
+          "title": "Actualizada posible alineación de Betis"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Betis - Racing"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 83,
-        "px": 11,
-        "p2": 6
+        "p1": 73,
+        "px": 16,
+        "p2": 11
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 5,
@@ -599,15 +595,15 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 71,
-        "px": 18,
+        "p1": 70,
+        "px": 19,
         "p2": 11
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 64,
-        "px": 22,
-        "p2": 14
+        "p1": 62,
+        "px": 23,
+        "p2": 15
       },
       "marketProbs": {
         "p1": 72,
@@ -615,12 +611,12 @@
         "p2": 10
       },
       "advice": "fijo",
-      "confidence": 71,
-      "xgHome": 2.03,
+      "confidence": 70,
+      "xgHome": 1.93,
       "xgAway": 0.85,
       "likelyScore": "2-0",
-      "over25": 55,
-      "btts": 51,
+      "over25": 53,
+      "btts": 50,
       "formHome": [
         "P",
         "P",
@@ -637,14 +633,15 @@
       ],
       "posHome": 3,
       "posAway": 15,
-      "reasoning": "Atlético (3º) parte como favorito: se esperan 2.0 goles suyos por 0.9 del rival; viene de 2G-0E-3P en sus últimos 5. Baja: Alexander Sorloth (Atlético).",
+      "reasoning": "Las casas de apuestas ven más favorito a Atlético (70%) que nuestras estadísticas. Atlético (3º) parte como favorito: se esperan 1.9 goles suyos por 0.9 del rival; viene de 2G-0E-3P en sus últimos 5. Baja: Alexander Sorloth (Atlético).",
       "scorers": [
         {
           "player": "Álex Baena",
           "team": "Atlético",
           "goals": 7,
           "perGame": 0.44,
-          "chance": 33,
+          "chance": 0,
+          "out": "Lesión — Duda para la jornada 16",
           "recent": 2,
           "window": 6
         },
@@ -653,7 +650,7 @@
           "team": "Atlético",
           "goals": 7,
           "perGame": 0.47,
-          "chance": 37,
+          "chance": 36,
           "tag": "racha",
           "recent": 3,
           "window": 6,
@@ -664,7 +661,7 @@
           "team": "Atlético",
           "goals": 5,
           "perGame": 0,
-          "chance": 27,
+          "chance": 26,
           "tag": "racha",
           "recent": 2,
           "window": 6,
@@ -703,14 +700,14 @@
           "reason": "Lesión: Esguince de rodilla — Baja hasta mediados de enero"
         },
         {
-          "team": "Valencia",
-          "player": "Aliou Dieng",
-          "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta enero"
+          "team": "Atlético",
+          "player": "Álex Baena",
+          "reason": "Lesión: Molestias en el aductor — Duda para la jornada 16"
         },
         {
           "team": "Valencia",
-          "player": "Jesús Vázquez",
-          "reason": "Lesión: Lesión en el aductor — Duda para la jornada 16"
+          "player": "Aliou Dieng",
+          "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta enero"
         }
       ],
       "news": [
@@ -720,20 +717,20 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Atlético descarta la salida de Mendoza al Espanyol"
+          "title": "Actualizada posible alineación de Atlético"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Atlético le cierra la puerta a Rodrigo Mendoza tras la petición del Espanyol"
+          "title": "Atlético ofrece 10M por Andrey Fernandes (Globo)"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 89,
-        "px": 8,
-        "p2": 3
+        "p1": 78,
+        "px": 14,
+        "p2": 8
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 6,
@@ -743,29 +740,29 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 32,
+        "p1": 31,
         "px": 28,
-        "p2": 40
+        "p2": 41
       },
       "pick": "2",
       "modelProbs": {
-        "p1": 44,
+        "p1": 42,
         "px": 28,
-        "p2": 28
+        "p2": 30
       },
       "marketProbs": {
-        "p1": 30,
+        "p1": 29,
         "px": 28,
-        "p2": 42
+        "p2": 43
       },
       "alt": "1",
       "advice": "doble",
-      "confidence": 40,
+      "confidence": 41,
       "xgHome": 1.44,
-      "xgAway": 1.11,
+      "xgAway": 1.19,
       "likelyScore": "1-1",
-      "over25": 47,
-      "btts": 52,
+      "over25": 49,
+      "btts": 54,
       "formHome": [
         "G",
         "P",
@@ -780,9 +777,9 @@
         "E",
         "G"
       ],
-      "posHome": 13,
-      "posAway": 8,
-      "reasoning": "Las casas de apuestas ven más probable el 2 (40%) y pesan más que nuestras estadísticas. Deportivo (13º) parte como favorito: se esperan 1.4 goles suyos por 1.1 del rival; viene de 2G-1E-2P en sus últimos 5. Baja: Gorka Guruzeta (Athletic).",
+      "posHome": 12,
+      "posAway": 6,
+      "reasoning": "Las casas de apuestas ven más probable el 2 (41%) y pesan más que nuestras estadísticas. Deportivo (12º) parte como favorito: se esperan 1.4 goles suyos por 1.2 del rival; viene de 2G-1E-2P en sus últimos 5. Baja: Gorka Guruzeta (Athletic).",
       "scorers": [
         {
           "player": "Pierre-Emerick Aubameyang",
@@ -809,7 +806,7 @@
           "team": "Athletic",
           "goals": 5,
           "perGame": 0.33,
-          "chance": 24,
+          "chance": 21,
           "recent": 2,
           "window": 6
         },
@@ -818,7 +815,7 @@
           "team": "Athletic",
           "goals": 3,
           "perGame": 0.2,
-          "chance": 15,
+          "chance": 13,
           "recent": 1,
           "window": 6
         }
@@ -848,7 +845,7 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Lendoiro estará ausente en el 120 aniversario del Deportivo"
+          "title": "Juanito acaba su etapa como director deportivo del Córdoba"
         },
         {
           "src": "Marca",
@@ -856,22 +853,16 @@
         },
         {
           "src": "Marca",
-          "title": "Juanito acaba su etapa como director deportivo del Córdoba"
+          "title": "Máster Periodismo Deportivo MARCA"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 28,
-        "px": 35,
-        "p2": 37
+        "p1": 29,
+        "px": 33,
+        "p2": 38
       },
-      "publicSrc": "quinielista",
-      "surprise": {
-        "sign": "1",
-        "prob": 0.32,
-        "value": 1.1404133998574486
-      },
-      "valuePick": true
+      "publicSrc": "lae"
     },
     {
       "n": 7,
@@ -881,9 +872,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 58,
+        "p1": 59,
         "px": 24,
-        "p2": 18
+        "p2": 17
       },
       "pick": "1",
       "modelProbs": {
@@ -897,12 +888,12 @@
         "p2": 17
       },
       "advice": "fijo",
-      "confidence": 58,
-      "xgHome": 1.45,
+      "confidence": 59,
+      "xgHome": 1.44,
       "xgAway": 0.87,
       "likelyScore": "1-1",
       "over25": 41,
-      "btts": 46,
+      "btts": 45,
       "formHome": [
         "P",
         "P",
@@ -917,9 +908,9 @@
         "P",
         "G"
       ],
-      "posHome": 6,
+      "posHome": 7,
       "posAway": 17,
-      "reasoning": "Las casas de apuestas ven más favorito a Real Sociedad (58%) que nuestras estadísticas. Real Sociedad (6º) parte como favorito: se esperan 1.4 goles suyos por 0.9 del rival; viene de 1G-0E-4P en sus últimos 5. Baja: Daniel Carvajal (Getafe).",
+      "reasoning": "Las casas de apuestas ven más favorito a Real Sociedad (59%) que nuestras estadísticas. Real Sociedad (7º) parte como favorito: se esperan 1.4 goles suyos por 0.9 del rival; viene de 1G-0E-4P en sus últimos 5. Baja: Daniel Carvajal (Getafe).",
       "scorers": [
         {
           "player": "Luka Sucic",
@@ -988,21 +979,21 @@
           "title": "Germán Valera, en la agenda de Atleti y Real Sociedad"
         },
         {
-          "src": "Marca",
-          "title": "Real Sociedad B 2-0 Leganés"
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Real Sociedad - Torreense"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Real Sociedad"
+          "title": "Posibles alineaciones y previa fantasy del Getafe - Inter Escaldes"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 76,
+        "p1": 70,
         "px": 19,
-        "p2": 5
+        "p2": 11
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 8,
@@ -1012,26 +1003,26 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 33,
+        "p1": 34,
         "px": 28,
-        "p2": 39
+        "p2": 38
       },
       "pick": "2",
       "modelProbs": {
         "p1": 32,
-        "px": 29,
-        "p2": 39
+        "px": 28,
+        "p2": 40
       },
       "marketProbs": {
-        "p1": 33,
+        "p1": 34,
         "px": 28,
-        "p2": 39
+        "p2": 38
       },
       "alt": "1",
       "advice": "doble",
-      "confidence": 39,
-      "xgHome": 1.22,
-      "xgAway": 1.36,
+      "confidence": 38,
+      "xgHome": 1.2,
+      "xgAway": 1.38,
       "likelyScore": "1-1",
       "over25": 48,
       "btts": 53,
@@ -1040,7 +1031,7 @@
         "G",
         "E",
         "G",
-        "G"
+        "P"
       ],
       "formAway": [
         "G",
@@ -1051,14 +1042,14 @@
       ],
       "posHome": 3,
       "posAway": 4,
-      "reasoning": "Girona (4º) parte como favorito: se esperan 1.4 goles suyos por 1.2 del rival; viene de 3G-0E-2P en sus últimos 5. Baja: Mauro Furtado (Girona).",
+      "reasoning": "Girona (4º) parte como favorito: se esperan 1.4 goles suyos por 1.2 del rival; viene de 3G-0E-2P en sus últimos 5. Baja: Donny van de Beek (Girona).",
       "scorers": [
         {
           "player": "Vladyslav Vanat",
           "team": "Girona",
           "goals": 2,
           "perGame": 0,
-          "chance": 32,
+          "chance": 33,
           "tag": "racha",
           "recent": 2,
           "window": 6,
@@ -1068,6 +1059,11 @@
       "absences": [
         {
           "team": "Girona",
+          "player": "Donny van de Beek",
+          "reason": "Lesión: Lesión en el tendón isquiotibial de la pierna derecha — Baja hasta enero"
+        },
+        {
+          "team": "Girona",
           "player": "Mauro Furtado",
           "reason": "Lesión: Lesión del ligamento cruzado posterior, ligamento lateral externo e inserción de los isquiotibiales de la rodilla izquierda — Baja para la jornada 18"
         },
@@ -1075,11 +1071,6 @@
           "team": "Girona",
           "player": "Pol Arnau",
           "reason": "Lesión: Lesión indeterminada — Baja para la jornada 18"
-        },
-        {
-          "team": "Girona",
-          "player": "Donny van de Beek",
-          "reason": "Lesión: Molestias sin determinar — Duda para la jornada 18"
         },
         {
           "team": "Girona",
@@ -1104,10 +1095,10 @@
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 41,
-        "px": 29,
-        "p2": 30
+        "px": 33,
+        "p2": 26
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 9,
@@ -1117,25 +1108,25 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 33,
-        "px": 25,
-        "p2": 42
-      },
-      "pick": "2",
-      "modelProbs": {
-        "p1": 31,
-        "px": 26,
-        "p2": 43
-      },
-      "marketProbs": {
         "p1": 34,
         "px": 25,
         "p2": 41
       },
+      "pick": "2",
+      "modelProbs": {
+        "p1": 30,
+        "px": 26,
+        "p2": 44
+      },
+      "marketProbs": {
+        "p1": 35,
+        "px": 25,
+        "p2": 40
+      },
       "advice": "fijo",
-      "confidence": 42,
-      "xgHome": 1.35,
-      "xgAway": 1.63,
+      "confidence": 41,
+      "xgHome": 1.34,
+      "xgAway": 1.64,
       "likelyScore": "1-1",
       "over25": 57,
       "btts": 60,
@@ -1151,11 +1142,11 @@
         "E",
         "G",
         "G",
-        "E"
+        "G"
       ],
       "posHome": 6,
-      "posAway": 2,
-      "reasoning": "Castellón (2º) parte como favorito: se esperan 1.6 goles suyos por 1.4 del rival; viene de 3G-2E-0P en sus últimos 5. Baja: Fabrizio Brignani (Castellón).",
+      "posAway": 1,
+      "reasoning": "Castellón (1º) parte como favorito: se esperan 1.6 goles suyos por 1.3 del rival; viene de 4G-1E-0P en sus últimos 5. Baja: Fabrizio Brignani (Castellón).",
       "scorers": [
         {
           "player": "Diego Percan",
@@ -1200,27 +1191,27 @@
         {
           "team": "Castellón",
           "player": "Fran Castillo",
-          "reason": "Lesión: Lesión en el bíceps femoral — Duda para la jornada 13"
-        },
-        {
-          "team": "Castellón",
-          "player": "Pablo Santiago",
-          "reason": "Lesión: Contusión — Duda para la jornada 13"
+          "reason": "Lesión: Lesión en el bíceps femoral — Baja para la jornada 13"
         },
         {
           "team": "Castellón",
           "player": "Rodrigo Rêgo",
-          "reason": "Lesión: Molestias sin determinar — Duda para la jornada 13"
+          "reason": "Lesión: Molestias sin determinar — Baja para la jornada 13"
+        },
+        {
+          "team": "Córdoba",
+          "player": "Franck Fomeyem",
+          "reason": "Lesión: Operado del tobillo — Baja para la jornada 18"
         }
       ],
       "news": [
         {
           "src": "Marca",
-          "title": "Córdoba: días de gloria para soñar"
+          "title": "Juanito acaba su etapa como director deportivo del Córdoba"
         },
         {
           "src": "Marca",
-          "title": "Juanito acaba su etapa como director deportivo del Córdoba"
+          "title": "Córdoba: días de gloria para soñar"
         },
         {
           "src": "Marca",
@@ -1229,15 +1220,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 28,
+        "p1": 29,
         "px": 30,
-        "p2": 42
+        "p2": 41
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
         "sign": "1",
-        "prob": 0.33,
-        "value": 1.1947863866763215
+        "prob": 0.34,
+        "value": 1.1724137931034484
       },
       "valuePick": true
     },
@@ -1249,34 +1240,34 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 56,
-        "px": 26,
+        "p1": 55,
+        "px": 27,
         "p2": 18
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 42,
-        "px": 35,
+        "p1": 41,
+        "px": 36,
         "p2": 23
       },
       "marketProbs": {
-        "p1": 58,
+        "p1": 57,
         "px": 25,
-        "p2": 17
+        "p2": 18
       },
       "advice": "fijo",
-      "confidence": 56,
-      "xgHome": 1.03,
+      "confidence": 55,
+      "xgHome": 0.99,
       "xgAway": 0.68,
       "likelyScore": "0-0",
-      "over25": 25,
-      "btts": 33,
+      "over25": 23,
+      "btts": 32,
       "formHome": [
         "G",
         "E",
         "E",
         "E",
-        "G"
+        "P"
       ],
       "formAway": [
         "G",
@@ -1285,15 +1276,15 @@
         "P",
         "G"
       ],
-      "posHome": 8,
+      "posHome": 7,
       "posAway": 5,
-      "reasoning": "Las casas de apuestas ven más favorito a Mallorca (56%) que nuestras estadísticas. Mallorca (8º) parte como favorito: se esperan 1.0 goles suyos por 0.7 del rival; viene de 2G-3E-0P en sus últimos 5. Baja: Grego Sierra (Burgos).",
+      "reasoning": "Las casas de apuestas ven más favorito a Mallorca (55%) que nuestras estadísticas. Mallorca (7º) parte como favorito: se esperan 1.0 goles suyos por 0.7 del rival; viene de 1G-3E-1P en sus últimos 5. Baja: Grego Sierra (Burgos).",
       "scorers": [],
       "absences": [
         {
           "team": "Burgos",
           "player": "Grego Sierra",
-          "reason": "Lesión: Lesión indeterminada — Duda para la jornada 18"
+          "reason": "Lesión: Lesión indeterminada — Baja para la jornada 18"
         },
         {
           "team": "Burgos",
@@ -1314,24 +1305,24 @@
       "news": [
         {
           "src": "Marca",
+          "title": "El Mallorca se pega un tiro en el pie en Andorra"
+        },
+        {
+          "src": "Marca",
           "title": "Celta Fortuna 0-1 Mallorca"
         },
         {
           "src": "Marca",
           "title": "El Mallorca gana fuera 78 días después"
-        },
-        {
-          "src": "Marca",
-          "title": "Está claro que los del Burgos y Cádiz vieron el Atlético-Betis"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 60,
-        "px": 34,
-        "p2": 6
+        "p1": 57,
+        "px": 27,
+        "p2": 16
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 11,
@@ -1365,11 +1356,11 @@
       "reasoning": "Partido de fútbol femenino: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BARCELONA (F) (82%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 1,
-        "px": 4,
-        "p2": 95
+        "p1": 10,
+        "px": 9,
+        "p2": 81
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 12,
@@ -1403,11 +1394,11 @@
       "reasoning": "Partido de fútbol femenino: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito R.MADRID (F) (73%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 3,
-        "px": 13,
-        "p2": 84
+        "p1": 11,
+        "px": 11,
+        "p2": 78
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 13,
@@ -1441,15 +1432,15 @@
       "reasoning": "Partido de fútbol femenino: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito AT.MADRID (F) (47%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 17,
-        "px": 32,
-        "p2": 51
+        "p1": 21,
+        "px": 25,
+        "p2": 54
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
         "sign": "1",
         "prob": 0.28,
-        "value": 1.6082711085583
+        "value": 1.3333333333333335
       },
       "valuePick": true
     },
@@ -1486,11 +1477,17 @@
       "reasoning": "Partido de fútbol femenino: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito SEVILLA (F) (35%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 51,
-        "px": 29,
-        "p2": 20
+        "p1": 57,
+        "px": 26,
+        "p2": 17
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.3,
+        "value": 1.1538461538461537
+      },
+      "valuePick": true
     }
   ],
   "pleno15": {
@@ -1502,19 +1499,19 @@
     "priced": true,
     "dist": {
       "h": [
-        0.038,
-        0.124,
-        0.203,
-        0.635
+        0.036,
+        0.119,
+        0.198,
+        0.648
       ],
       "a": [
-        0.509,
-        0.344,
-        0.116,
-        0.031
+        0.515,
+        0.342,
+        0.114,
+        0.03
       ]
     },
-    "reasoning": "Lo más probable según las cuotas: R.MADRID marca más de 2 (64%) y OSASUNA marca 0 (51%)."
+    "reasoning": "Lo más probable según las cuotas: R.MADRID marca más de 2 (65%) y OSASUNA marca 0 (51%)."
   },
   "signs": "1 1 2 1 1 2 1 2 2 1 2 2 2 2",
   "ticketSafe": {
@@ -1535,7 +1532,7 @@
       "2"
     ],
     "expectedHits": 7.9,
-    "pAll": 0.018286,
+    "pAll": 0.017772,
     "surprises": []
   },
   "ticketValue": {
@@ -1545,7 +1542,7 @@
       "2",
       "1",
       "1",
-      "1",
+      "2",
       "1",
       "2",
       "1",
@@ -1553,14 +1550,14 @@
       "2",
       "2",
       "1",
-      "2"
+      "X"
     ],
-    "expectedHits": 7.5,
-    "pAll": 0.006847,
+    "expectedHits": 7.6,
+    "pAll": 0.007525,
     "surprises": [
-      6,
       9,
-      13
+      13,
+      14
     ]
   },
   "distribution": {
@@ -1569,20 +1566,20 @@
     "twos": 8
   },
   "expectedHits": 7.9,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (10 con estadísticas propias, 14 con cuotas) y se reparten los signos en 6 unos, 0 equis y 8 doses. Lo más claro: MÁLAGA-BARCELONA (2, 83%) y VALENCIA (F)-BARCELONA (F) (2, 82%). Lo más abierto: ESPANYOL (F)-SEVILLA (F) (35%) y LEVANTE-ALAVÉS (37%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (10 con estadísticas propias, 14 con cuotas) y se reparten los signos en 6 unos, 0 equis y 8 doses. Lo más claro: MÁLAGA-BARCELONA (2, 84%) y VALENCIA (F)-BARCELONA (F) (2, 82%). Lo más abierto: ESPANYOL (F)-SEVILLA (F) (35%) y LEVANTE-ALAVÉS (37%).",
   "confidence": 56,
   "columns": 16,
-  "generatedAt": "2026-12-09T16:48:32.500Z",
+  "generatedAt": "2026-12-10T06:54:01.884Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
       "laliga2": 17
     },
-    "results": 336
+    "results": 339
   },
   "aiUsed": null,
   "notes": [
-    "Las sorpresas 💎 usan lo que están jugando los quinielistas (el dato oficial de Loterías aún no ha salido).",
+    "Las sorpresas 💎 usan el porcentaje real de apuestas de cada signo (dato oficial de Loterías).",
     "Sin clave de IA: textos automáticos del modelo."
   ],
   "source": "SELAE y porcentajes (eduardolosilla.es) · cuotas de casas de apuestas · futbolfantasy.com · modelo estadístico propio",
@@ -1591,7 +1588,7 @@
   "escrutada": 27,
   "market": {
     "odds": 14,
-    "publicSrc": "quinielista"
+    "publicSrc": "lae"
   },
   "record": {
     "entries": [
