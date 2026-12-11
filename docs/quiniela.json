@@ -166,21 +166,21 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 60,
+        "p1": 59,
         "px": 24,
-        "p2": 16
+        "p2": 17
       },
       "marketProbs": {
-        "p1": 58,
+        "p1": 57,
         "px": 23,
-        "p2": 19
+        "p2": 20
       },
       "advice": "fijo",
       "confidence": 58,
-      "xgHome": 1.9,
+      "xgHome": 1.87,
       "xgAway": 0.89,
       "likelyScore": "1-1",
-      "over25": 53,
+      "over25": 52,
       "btts": 51,
       "formHome": [
         "G",
@@ -272,22 +272,22 @@
         },
         {
           "team": "Villarreal",
-          "player": "Nathan-Dylan Saliba",
-          "reason": "Lesión: Operado del tobillo — baja hasta finales de febrero"
+          "player": "Tajon Buchanan",
+          "reason": "Lesión: Lesión en el bíceps femoral de la pierna derecha — Baja hasta principios de enero"
         }
       ],
       "news": [
         {
+          "src": "Marca",
+          "title": "El Villarreal se queda sin su 'soldado' Buchanan"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Villarreal"
+        },
+        {
           "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Villarreal - Rayo"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "El Villarreal descansa pendiente de Buchanan y Renato Veiga"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Unai López ve la quinta amarilla y será baja ante el Villarreal"
         }
       ],
       "source": "modelo+cuotas",
@@ -306,9 +306,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 6,
+        "p1": 5,
         "px": 10,
-        "p2": 84
+        "p2": 85
       },
       "pick": "2",
       "modelProbs": {
@@ -317,12 +317,12 @@
         "p2": 80
       },
       "marketProbs": {
-        "p1": 6,
-        "px": 10,
-        "p2": 84
+        "p1": 5,
+        "px": 9,
+        "p2": 86
       },
       "advice": "fijo",
-      "confidence": 84,
+      "confidence": 85,
       "xgHome": 0.85,
       "xgAway": 3.04,
       "likelyScore": "0-3",
@@ -404,7 +404,7 @@
         {
           "team": "Barcelona",
           "player": "Pedri González",
-          "reason": "Lesión: Molestias en los isquiotibiales — Baja confirmada para la jornada 16"
+          "reason": "Lesión: Lesión en el aductor — Baja confirmada para la jornada 16"
         },
         {
           "team": "Barcelona",
@@ -425,15 +425,15 @@
       "news": [
         {
           "src": "Marca",
-          "title": "El Málaga quiere a Javi Gracia y sondea ofrecimientos"
+          "title": "Funes se despide: \"Cuando me pregunten lo diré, yo soy del Málaga CF\""
         },
         {
           "src": "Marca",
-          "title": "El Málaga baraja la destitución de Funes antes de la visita del Barça"
+          "title": "Javi Gracia rechaza la propuesta del Málaga"
         },
         {
           "src": "Marca",
-          "title": "Sevilla - Málaga: resumen, resultado y goles del partido de LaLiga EA Sports"
+          "title": "El Málaga y Funes: casi tres días de 'finiquito gate'"
         }
       ],
       "source": "modelo+cuotas",
@@ -452,24 +452,24 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 69,
-        "px": 17,
+        "p1": 68,
+        "px": 18,
         "p2": 14
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 69,
-        "px": 18,
+        "p1": 70,
+        "px": 17,
         "p2": 13
       },
       "marketProbs": {
-        "p1": 69,
-        "px": 17,
+        "p1": 68,
+        "px": 18,
         "p2": 14
       },
       "advice": "fijo",
-      "confidence": 69,
-      "xgHome": 2.64,
+      "confidence": 68,
+      "xgHome": 2.68,
       "xgAway": 1.12,
       "likelyScore": "2-1",
       "over25": 73,
@@ -490,7 +490,7 @@
       ],
       "posHome": 4,
       "posAway": 10,
-      "reasoning": "Betis (4º) parte como favorito: se esperan 2.6 goles suyos por 1.1 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Giovani Lo Celso (Betis).",
+      "reasoning": "Betis (4º) parte como favorito: se esperan 2.7 goles suyos por 1.1 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Giovani Lo Celso (Betis).",
       "scorers": [
         {
           "player": "Abde Ezzalzouli",
@@ -506,7 +506,7 @@
           "team": "Betis",
           "goals": 3,
           "perGame": 0.27,
-          "chance": 25,
+          "chance": 26,
           "recent": 1,
           "window": 6
         },
@@ -561,22 +561,22 @@
         },
         {
           "team": "Betis",
-          "player": "Héctor Bellerín",
-          "reason": "Lesión: Contusión — Disponible para la jornada 16"
+          "player": "Dani Ceballos",
+          "reason": "Lesión: Molestias sin determinar — Duda para la jornada 16"
         }
       ],
       "news": [
         {
           "src": "Marca",
+          "title": "El Betis presupuesta unos ingresos récord de 239,56 millones y volver a los beneficios"
+        },
+        {
+          "src": "Marca",
+          "title": "El Betis presentará 15,2 millones de pérdidas pese a elevar su facturación hasta los 163 millones"
+        },
+        {
+          "src": "Marca",
           "title": "Está claro que los del Burgos y Cádiz vieron el Atlético-Betis"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Betis"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Betis - Racing"
         }
       ],
       "source": "modelo+cuotas",
@@ -713,15 +713,15 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Atlético de Madrid y Sevilla se suben al barco del Athletic frente al Real Madrid: \"#StopAcosoArbitralYa\""
+        },
+        {
+          "src": "Marca",
           "title": "Está claro que los del Burgos y Cádiz vieron el Atlético-Betis"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Atlético"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Atlético ofrece 10M por Andrey Fernandes (Globo)"
+          "title": "Posibles alineaciones y previa fantasy del Atlético - Valencia"
         }
       ],
       "source": "modelo+cuotas",
@@ -755,8 +755,7 @@
         "px": 28,
         "p2": 43
       },
-      "alt": "1",
-      "advice": "doble",
+      "advice": "fijo",
       "confidence": 41,
       "xgHome": 1.44,
       "xgAway": 1.19,
@@ -804,9 +803,9 @@
         {
           "player": "Álex Berenguer",
           "team": "Athletic",
-          "goals": 5,
-          "perGame": 0.33,
-          "chance": 21,
+          "goals": 6,
+          "perGame": 0.4,
+          "chance": 25,
           "recent": 2,
           "window": 6
         },
@@ -845,11 +844,11 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Juanito acaba su etapa como director deportivo del Córdoba"
+          "title": "Máster Periodismo Deportivo MARCA"
         },
         {
           "src": "Marca",
-          "title": "Máster Periodismo Deportivo MARCA"
+          "title": "Juanito acaba su etapa como director deportivo del Córdoba"
         },
         {
           "src": "Marca",
@@ -883,9 +882,9 @@
         "p2": 22
       },
       "marketProbs": {
-        "p1": 60,
+        "p1": 61,
         "px": 23,
-        "p2": 17
+        "p2": 16
       },
       "advice": "fijo",
       "confidence": 59,
@@ -976,15 +975,15 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Germán Valera, en la agenda de Atleti y Real Sociedad"
+          "title": "Real Sociedad - Torreense"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Real Sociedad - Torreense"
+          "src": "Marca",
+          "title": "Real Sociedad - Torreense"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Getafe - Inter Escaldes"
+          "src": "Marca",
+          "title": "Peláez cierra filas con el míster Raúl antes de recibir a la Real Sociedad B"
         }
       ],
       "source": "modelo+cuotas",
@@ -1003,8 +1002,8 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 34,
-        "px": 28,
+        "p1": 33,
+        "px": 29,
         "p2": 38
       },
       "pick": "2",
@@ -1015,8 +1014,8 @@
       },
       "marketProbs": {
         "p1": 34,
-        "px": 28,
-        "p2": 38
+        "px": 29,
+        "p2": 37
       },
       "alt": "1",
       "advice": "doble",
@@ -1108,9 +1107,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 34,
+        "p1": 35,
         "px": 25,
-        "p2": 41
+        "p2": 40
       },
       "pick": "2",
       "modelProbs": {
@@ -1119,12 +1118,13 @@
         "p2": 44
       },
       "marketProbs": {
-        "p1": 35,
+        "p1": 36,
         "px": 25,
-        "p2": 40
+        "p2": 39
       },
-      "advice": "fijo",
-      "confidence": 41,
+      "alt": "1",
+      "advice": "doble",
+      "confidence": 40,
       "xgHome": 1.34,
       "xgAway": 1.64,
       "likelyScore": "1-1",
@@ -1207,15 +1207,15 @@
       "news": [
         {
           "src": "Marca",
+          "title": "La racha del Córdoba se mete en el podio de sus mejores momentos en Segunda"
+        },
+        {
+          "src": "Marca",
           "title": "Juanito acaba su etapa como director deportivo del Córdoba"
         },
         {
           "src": "Marca",
           "title": "Córdoba: días de gloria para soñar"
-        },
-        {
-          "src": "Marca",
-          "title": "Una gran segunda parte permite al Córdoba ganar a la UD y meterse en zona de 'playoff'"
         }
       ],
       "source": "modelo+cuotas",
@@ -1227,8 +1227,8 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "1",
-        "prob": 0.34,
-        "value": 1.1724137931034484
+        "prob": 0.35,
+        "value": 1.206896551724138
       },
       "valuePick": true
     },
@@ -1240,9 +1240,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 55,
-        "px": 27,
-        "p2": 18
+        "p1": 53,
+        "px": 28,
+        "p2": 19
       },
       "pick": "1",
       "modelProbs": {
@@ -1251,12 +1251,12 @@
         "p2": 23
       },
       "marketProbs": {
-        "p1": 57,
-        "px": 25,
+        "p1": 56,
+        "px": 26,
         "p2": 18
       },
       "advice": "fijo",
-      "confidence": 55,
+      "confidence": 53,
       "xgHome": 0.99,
       "xgAway": 0.68,
       "likelyScore": "0-0",
@@ -1278,7 +1278,7 @@
       ],
       "posHome": 7,
       "posAway": 5,
-      "reasoning": "Las casas de apuestas ven más favorito a Mallorca (55%) que nuestras estadísticas. Mallorca (7º) parte como favorito: se esperan 1.0 goles suyos por 0.7 del rival; viene de 1G-3E-1P en sus últimos 5. Baja: Grego Sierra (Burgos).",
+      "reasoning": "Las casas de apuestas ven más favorito a Mallorca (53%) que nuestras estadísticas. Mallorca (7º) parte como favorito: se esperan 1.0 goles suyos por 0.7 del rival; viene de 1G-3E-1P en sus últimos 5. Baja: Grego Sierra (Burgos).",
       "scorers": [],
       "absences": [
         {
@@ -1305,15 +1305,7 @@
       "news": [
         {
           "src": "Marca",
-          "title": "El Mallorca se pega un tiro en el pie en Andorra"
-        },
-        {
-          "src": "Marca",
-          "title": "Celta Fortuna 0-1 Mallorca"
-        },
-        {
-          "src": "Marca",
-          "title": "El Mallorca gana fuera 78 días después"
+          "title": "Está claro que los del Burgos y Cádiz vieron el Atlético-Betis"
         }
       ],
       "source": "modelo+cuotas",
@@ -1499,19 +1491,19 @@
     "priced": true,
     "dist": {
       "h": [
-        0.036,
-        0.119,
-        0.198,
-        0.648
+        0.034,
+        0.114,
+        0.194,
+        0.659
       ],
       "a": [
-        0.515,
-        0.342,
-        0.114,
-        0.03
+        0.52,
+        0.34,
+        0.111,
+        0.029
       ]
     },
-    "reasoning": "Lo más probable según las cuotas: R.MADRID marca más de 2 (65%) y OSASUNA marca 0 (51%)."
+    "reasoning": "Lo más probable según las cuotas: R.MADRID marca más de 2 (66%) y OSASUNA marca 0 (52%)."
   },
   "signs": "1 1 2 1 1 2 1 2 2 1 2 2 2 2",
   "ticketSafe": {
@@ -1532,7 +1524,7 @@
       "2"
     ],
     "expectedHits": 7.9,
-    "pAll": 0.017772,
+    "pAll": 0.016661,
     "surprises": []
   },
   "ticketValue": {
@@ -1553,7 +1545,7 @@
       "X"
     ],
     "expectedHits": 7.6,
-    "pAll": 0.007525,
+    "pAll": 0.007444,
     "surprises": [
       9,
       13,
@@ -1566,10 +1558,10 @@
     "twos": 8
   },
   "expectedHits": 7.9,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (10 con estadísticas propias, 14 con cuotas) y se reparten los signos en 6 unos, 0 equis y 8 doses. Lo más claro: MÁLAGA-BARCELONA (2, 84%) y VALENCIA (F)-BARCELONA (F) (2, 82%). Lo más abierto: ESPANYOL (F)-SEVILLA (F) (35%) y LEVANTE-ALAVÉS (37%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (10 con estadísticas propias, 14 con cuotas) y se reparten los signos en 6 unos, 0 equis y 8 doses. Lo más claro: MÁLAGA-BARCELONA (2, 85%) y VALENCIA (F)-BARCELONA (F) (2, 82%). Lo más abierto: ESPANYOL (F)-SEVILLA (F) (35%) y LEVANTE-ALAVÉS (37%).",
   "confidence": 56,
   "columns": 16,
-  "generatedAt": "2026-12-10T06:54:01.884Z",
+  "generatedAt": "2026-12-11T00:13:38.682Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
@@ -1585,7 +1577,7 @@
   "source": "SELAE y porcentajes (eduardolosilla.es) · cuotas de casas de apuestas · futbolfantasy.com · modelo estadístico propio",
   "num": 29,
   "closing": 1797076800000,
-  "escrutada": 27,
+  "escrutada": 28,
   "market": {
     "odds": 14,
     "publicSrc": "lae"
@@ -1996,6 +1988,64 @@
         "hitsSafe": 7,
         "hitsValue": 7,
         "score15": "M-1",
+        "plenoHit": false
+      },
+      {
+        "j": 28,
+        "savedAt": "2026-12-08T05:03:51.592Z",
+        "safe": [
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "value": [
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1",
+          "1",
+          "2",
+          "1",
+          "1"
+        ],
+        "pleno": "1-1",
+        "results": [
+          "1",
+          "X",
+          "X",
+          "X",
+          "1",
+          "X",
+          "1",
+          "X",
+          "2",
+          "1",
+          "2",
+          "X",
+          "1",
+          "1"
+        ],
+        "played": 14,
+        "hitsSafe": 6,
+        "hitsValue": 5,
+        "score15": "2-1",
         "plenoHit": false
       }
     ],
