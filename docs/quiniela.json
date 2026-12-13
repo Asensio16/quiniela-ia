@@ -33,9 +33,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VILLARREAL (77%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 0,
-        "px": 4,
-        "p2": 96
+        "p1": 5,
+        "px": 6,
+        "p2": 89
       },
       "publicSrc": "quinielista"
     },
@@ -72,10 +72,10 @@
       "source": "cuotas",
       "publicPct": {
         "p1": 3,
-        "px": 4,
-        "p2": 93
+        "px": 1,
+        "p2": 96
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 3,
@@ -109,9 +109,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito SEVILLA (77%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 4,
-        "px": 8,
-        "p2": 88
+        "p1": 5,
+        "px": 3,
+        "p2": 92
       },
       "publicSrc": "quinielista"
     },
@@ -192,20 +192,16 @@
         },
         {
           "src": "Marca",
-          "title": "Aranbarri no le teme al Castellón: \"Queremos llevar la iniciativa del juego\""
-        },
-        {
-          "src": "Marca",
           "title": "El Albacete también rasca en Almería"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 77,
-        "px": 12,
-        "p2": 11
+        "p1": 75,
+        "px": 10,
+        "p2": 15
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 5,
@@ -239,11 +235,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito AT.MADRID (75%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 5,
-        "px": 7,
-        "p2": 88
+        "p1": 1,
+        "px": 1,
+        "p2": 98
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 6,
@@ -277,9 +273,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito OSASUNA (64%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 17,
-        "px": 4,
-        "p2": 79
+        "p1": 11,
+        "px": 8,
+        "p2": 81
       },
       "publicSrc": "quinielista"
     },
@@ -315,9 +311,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VALENCIA (53%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 0,
-        "px": 4,
-        "p2": 96
+        "p1": 14,
+        "px": 10,
+        "p2": 76
       },
       "publicSrc": "quinielista"
     },
@@ -354,16 +350,17 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito DEPORTIVO (42%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 50,
-        "px": 8,
-        "p2": 42
+        "p1": 26,
+        "px": 17,
+        "p2": 57
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "X",
         "prob": 0.3,
-        "value": 3.601440576230492
-      }
+        "value": 1.7996400719856027
+      },
+      "valuePick": true
     },
     {
       "n": 9,
@@ -467,19 +464,23 @@
         {
           "src": "Marca",
           "title": "El Cádiz elige a Juanito para su Dirección Deportiva"
+        },
+        {
+          "src": "Marca",
+          "title": "Eibar - Sporting en directo | Última hora de LALIGA Hypermotion en vivo hoy"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 63,
-        "px": 4,
-        "p2": 33
+        "p1": 47,
+        "px": 22,
+        "p2": 31
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "X",
         "prob": 0.3,
-        "value": 7.194244604316546
+        "value": 1.374885426214482
       },
       "valuePick": true
     },
@@ -516,15 +517,15 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ATH.CLUB (44%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 33,
-        "px": 0,
-        "p2": 67
+        "p1": 26,
+        "px": 16,
+        "p2": 58
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "X",
         "prob": 0.26,
-        "value": 13
+        "value": 1.573849878934625
       },
       "valuePick": true
     },
@@ -560,11 +561,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito R.MADRID (79%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 3,
-        "px": 6,
+        "p1": 4,
+        "px": 5,
         "p2": 91
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 12,
@@ -599,17 +600,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BRIGHTON (46%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 42,
-        "px": 0,
-        "p2": 58
+        "p1": 27,
+        "px": 25,
+        "p2": 48
       },
-      "publicSrc": "quinielista",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.27,
-        "value": 13.5
-      },
-      "valuePick": true
+      "publicSrc": "quinielista"
     },
     {
       "n": 13,
@@ -618,13 +613,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 79,
+        "p1": 80,
         "px": 14,
-        "p2": 7
+        "p2": 6
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 79,
+      "confidence": 80,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -636,18 +631,18 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 79,
+        "p1": 80,
         "px": 14,
-        "p2": 7
+        "p2": 6
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ATALANTA (79%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ATALANTA (80%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 92,
-        "px": 5,
-        "p2": 3
+        "p1": 87,
+        "px": 8,
+        "p2": 5
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 14,
@@ -656,13 +651,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 53,
-        "px": 26,
+        "p1": 54,
+        "px": 25,
         "p2": 21
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 53,
+      "confidence": 54,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -674,23 +669,18 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 53,
-        "px": 26,
+        "p1": 54,
+        "px": 25,
         "p2": 21
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito GENT (53%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito GENT (54%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 96,
-        "px": 4,
-        "p2": 0
+        "p1": 59,
+        "px": 26,
+        "p2": 15
       },
-      "publicSrc": "quinielista",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.26,
-        "value": 6.235011990407674
-      }
+      "publicSrc": "quinielista"
     }
   ],
   "pleno15": {
@@ -702,16 +692,16 @@
     "priced": true,
     "dist": {
       "h": [
-        0.173,
-        0.304,
-        0.266,
-        0.257
+        0.169,
+        0.301,
+        0.267,
+        0.263
       ],
       "a": [
-        0.376,
+        0.381,
         0.368,
-        0.18,
-        0.076
+        0.177,
+        0.074
       ]
     },
     "reasoning": "Lo más probable según las cuotas: AJAX marca 1 (30%) y GETAFE marca 0 (38%)."
@@ -735,7 +725,7 @@
       "1"
     ],
     "expectedHits": 8.8,
-    "pAll": 0.093848,
+    "pAll": 0.096829,
     "surprises": []
   },
   "ticketValue": {
@@ -747,20 +737,20 @@
       "2",
       "2",
       "2",
+      "X",
+      "X",
+      "X",
       "2",
-      "X",
-      "X",
       "2",
-      "X",
       "1",
       "1"
     ],
-    "expectedHits": 8.3,
-    "pAll": 0.022709,
+    "expectedHits": 8.4,
+    "pAll": 0.028514,
     "surprises": [
+      8,
       9,
-      10,
-      12
+      10
     ]
   },
   "distribution": {
@@ -769,10 +759,10 @@
     "twos": 10
   },
   "expectedHits": 8.8,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (2 con estadísticas propias, 14 con cuotas) y se reparten los signos en 4 unos, 0 equis y 10 doses. Lo más claro: R.ZARAGOZA-BARCELONA (2, 83%) y AVILA-R.MADRID (2, 79%). Lo más abierto: MIRANDÉS-DEPORTIVO (42%) y CÁDIZ-SPORTING (43%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (2 con estadísticas propias, 14 con cuotas) y se reparten los signos en 4 unos, 0 equis y 10 doses. Lo más claro: R.ZARAGOZA-BARCELONA (2, 83%) y ATALANTA-MJALLBY (1, 80%). Lo más abierto: MIRANDÉS-DEPORTIVO (42%) y CÁDIZ-SPORTING (43%).",
   "confidence": 63,
   "columns": 16,
-  "generatedAt": "2026-12-13T00:10:19.671Z",
+  "generatedAt": "2026-12-13T13:30:08.778Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
