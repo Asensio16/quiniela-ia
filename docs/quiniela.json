@@ -8,13 +8,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 7,
-        "px": 16,
-        "p2": 77
+        "p1": 16,
+        "px": 21,
+        "p2": 63
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 77,
+      "confidence": 63,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -26,16 +26,16 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 7,
-        "px": 16,
-        "p2": 77
+        "p1": 16,
+        "px": 21,
+        "p2": 63
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VILLARREAL (77%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VILLARREAL (63%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 5,
-        "px": 6,
-        "p2": 89
+        "p1": 6,
+        "px": 4,
+        "p2": 90
       },
       "publicSrc": "quinielista"
     },
@@ -46,13 +46,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 6,
-        "px": 11,
-        "p2": 83
+        "p1": 5,
+        "px": 9,
+        "p2": 86
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 83,
+      "confidence": 86,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -64,16 +64,16 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 6,
-        "px": 11,
-        "p2": 83
+        "p1": 5,
+        "px": 9,
+        "p2": 86
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BARCELONA (83%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BARCELONA (86%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 3,
-        "px": 1,
-        "p2": 96
+        "p1": 1,
+        "px": 5,
+        "p2": 94
       },
       "publicSrc": "quinielista"
     },
@@ -84,13 +84,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 7,
-        "px": 16,
-        "p2": 77
+        "p1": 16,
+        "px": 21,
+        "p2": 63
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 77,
+      "confidence": 63,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -102,16 +102,16 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 7,
-        "px": 16,
-        "p2": 77
+        "p1": 16,
+        "px": 21,
+        "p2": 63
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito SEVILLA (77%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito SEVILLA (63%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 5,
-        "px": 3,
-        "p2": 92
+        "p1": 6,
+        "px": 11,
+        "p2": 83
       },
       "publicSrc": "quinielista"
     },
@@ -129,9 +129,9 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 61,
+        "p1": 62,
         "px": 23,
-        "p2": 16
+        "p2": 15
       },
       "marketProbs": {
         "p1": 62,
@@ -140,15 +140,15 @@
       },
       "advice": "fijo",
       "confidence": 62,
-      "xgHome": 1.9,
+      "xgHome": 1.94,
       "xgAway": 0.87,
       "likelyScore": "2-0",
-      "over25": 52,
-      "btts": 50,
+      "over25": 53,
+      "btts": 51,
       "formHome": [
         "G",
-        "E",
         "G",
+        "E",
         "G",
         "G"
       ],
@@ -162,7 +162,19 @@
       "posHome": 1,
       "posAway": 17,
       "reasoning": "Castellón (1º) parte como favorito: se esperan 1.9 goles suyos por 0.9 del rival; viene de 4G-1E-0P en sus últimos 5. Baja: Javi Moreno (Albacete).",
-      "scorers": [],
+      "scorers": [
+        {
+          "player": "Ousmane Camara",
+          "team": "Castellón",
+          "goals": 2,
+          "perGame": 0,
+          "chance": 33,
+          "tag": "racha",
+          "recent": 2,
+          "window": 6,
+          "note": "en racha: 2 goles en sus últimos 5 partidos"
+        }
+      ],
       "absences": [
         {
           "team": "Albacete",
@@ -188,6 +200,10 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Nueva demostración de poderío del Castellón que se consolida como líder intratable"
+        },
+        {
+          "src": "Marca",
           "title": "El Castellón iguala un récord de puntuación en Segunda división"
         },
         {
@@ -197,9 +213,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 75,
-        "px": 10,
-        "p2": 15
+        "p1": 69,
+        "px": 15,
+        "p2": 16
       },
       "publicSrc": "quinielista"
     },
@@ -236,8 +252,8 @@
       "source": "cuotas",
       "publicPct": {
         "p1": 1,
-        "px": 1,
-        "p2": 98
+        "px": 6,
+        "p2": 93
       },
       "publicSrc": "quinielista"
     },
@@ -273,9 +289,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito OSASUNA (64%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 11,
-        "px": 8,
-        "p2": 81
+        "p1": 12,
+        "px": 16,
+        "p2": 72
       },
       "publicSrc": "quinielista"
     },
@@ -311,9 +327,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VALENCIA (53%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 14,
-        "px": 10,
-        "p2": 76
+        "p1": 9,
+        "px": 9,
+        "p2": 82
       },
       "publicSrc": "quinielista"
     },
@@ -350,15 +366,15 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito DEPORTIVO (42%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 26,
-        "px": 17,
-        "p2": 57
+        "p1": 23,
+        "px": 29,
+        "p2": 48
       },
       "publicSrc": "quinielista",
       "surprise": {
-        "sign": "X",
-        "prob": 0.3,
-        "value": 1.7996400719856027
+        "sign": "1",
+        "prob": 0.28,
+        "value": 1.2313104661389624
       },
       "valuePick": true
     },
@@ -376,8 +392,8 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 35,
-        "px": 29,
+        "p1": 34,
+        "px": 30,
         "p2": 36
       },
       "marketProbs": {
@@ -388,10 +404,10 @@
       "alt": "X",
       "advice": "doble",
       "confidence": 43,
-      "xgHome": 1.21,
-      "xgAway": 1.25,
+      "xgHome": 1.19,
+      "xgAway": 1.24,
       "likelyScore": "1-1",
-      "over25": 45,
+      "over25": 44,
       "btts": 51,
       "formHome": [
         "E",
@@ -402,21 +418,21 @@
       ],
       "formAway": [
         "E",
-        "P",
-        "P",
         "E",
-        "P"
+        "P",
+        "P",
+        "E"
       ],
       "posHome": 21,
-      "posAway": 11,
-      "reasoning": "Las casas de apuestas ven más probable el 1 (43%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.2-1.3 goles y hay pocas diferencias entre los dos equipos. Baja: Iuri Tabatadze (Cádiz).",
+      "posAway": 12,
+      "reasoning": "Las casas de apuestas ven más probable el 1 (43%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.2-1.2 goles y hay pocas diferencias entre los dos equipos. Baja: Iuri Tabatadze (Cádiz).",
       "scorers": [
         {
           "player": "Borja Vázquez",
           "team": "Cádiz",
           "goals": 3,
           "perGame": 0,
-          "chance": 32,
+          "chance": 31,
           "tag": "racha",
           "recent": 3,
           "window": 6,
@@ -459,30 +475,24 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Juanito regresa a casa para reconstruir al Cádiz"
+        },
+        {
+          "src": "Marca",
           "title": "El Cádiz es su peor enemigo y el 'rey del empate' rescata otra igualada"
         },
         {
           "src": "Marca",
           "title": "El Cádiz elige a Juanito para su Dirección Deportiva"
-        },
-        {
-          "src": "Marca",
-          "title": "Eibar - Sporting en directo | Última hora de LALIGA Hypermotion en vivo hoy"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 47,
-        "px": 22,
-        "p2": 31
+        "p1": 43,
+        "px": 28,
+        "p2": 29
       },
-      "publicSrc": "quinielista",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.3,
-        "value": 1.374885426214482
-      },
-      "valuePick": true
+      "publicSrc": "quinielista"
     },
     {
       "n": 10,
@@ -517,15 +527,15 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ATH.CLUB (44%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 26,
-        "px": 16,
-        "p2": 58
+        "p1": 15,
+        "px": 19,
+        "p2": 66
       },
       "publicSrc": "quinielista",
       "surprise": {
-        "sign": "X",
-        "prob": 0.26,
-        "value": 1.573849878934625
+        "sign": "1",
+        "prob": 0.3,
+        "value": 1.949317738791423
       },
       "valuePick": true
     },
@@ -561,9 +571,9 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito R.MADRID (79%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 4,
-        "px": 5,
-        "p2": 91
+        "p1": 2,
+        "px": 2,
+        "p2": 96
       },
       "publicSrc": "quinielista"
     },
@@ -574,14 +584,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 27,
-        "px": 27,
-        "p2": 46
+        "p1": 23,
+        "px": 26,
+        "p2": 51
       },
       "pick": "2",
-      "alt": "1",
-      "advice": "doble",
-      "confidence": 46,
+      "advice": "fijo",
+      "confidence": 51,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -593,16 +602,16 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 27,
-        "px": 27,
-        "p2": 46
+        "p1": 23,
+        "px": 26,
+        "p2": 51
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BRIGHTON (46%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BRIGHTON (51%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 27,
-        "px": 25,
-        "p2": 48
+        "p1": 24,
+        "px": 30,
+        "p2": 46
       },
       "publicSrc": "quinielista"
     },
@@ -613,13 +622,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 80,
+        "p1": 79,
         "px": 14,
-        "p2": 6
+        "p2": 7
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 80,
+      "confidence": 79,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -631,16 +640,16 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 80,
+        "p1": 79,
         "px": 14,
-        "p2": 6
+        "p2": 7
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ATALANTA (80%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ATALANTA (79%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 87,
-        "px": 8,
-        "p2": 5
+        "p1": 91,
+        "px": 7,
+        "p2": 2
       },
       "publicSrc": "quinielista"
     },
@@ -651,13 +660,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 54,
-        "px": 25,
-        "p2": 21
+        "p1": 58,
+        "px": 22,
+        "p2": 20
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 54,
+      "confidence": 58,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -669,16 +678,16 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 54,
-        "px": 25,
-        "p2": 21
+        "p1": 58,
+        "px": 22,
+        "p2": 20
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito GENT (54%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito GENT (58%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 59,
-        "px": 26,
-        "p2": 15
+        "p1": 50,
+        "px": 30,
+        "p2": 20
       },
       "publicSrc": "quinielista"
     }
@@ -692,19 +701,19 @@
     "priced": true,
     "dist": {
       "h": [
-        0.169,
-        0.301,
-        0.267,
-        0.263
+        0.159,
+        0.292,
+        0.269,
+        0.28
       ],
       "a": [
-        0.381,
-        0.368,
-        0.177,
-        0.074
+        0.386,
+        0.367,
+        0.175,
+        0.072
       ]
     },
-    "reasoning": "Lo más probable según las cuotas: AJAX marca 1 (30%) y GETAFE marca 0 (38%)."
+    "reasoning": "Lo más probable según las cuotas: AJAX marca 1 (29%) y GETAFE marca 0 (39%)."
   },
   "signs": "2 2 2 1 2 2 2 2 1 2 2 2 1 1",
   "ticketSafe": {
@@ -724,8 +733,8 @@
       "1",
       "1"
     ],
-    "expectedHits": 8.8,
-    "pAll": 0.096829,
+    "expectedHits": 8.6,
+    "pAll": 0.078979,
     "surprises": []
   },
   "ticketValue": {
@@ -737,19 +746,18 @@
       "2",
       "2",
       "2",
-      "X",
-      "X",
-      "X",
+      "1",
+      "1",
+      "1",
       "2",
       "2",
       "1",
       "1"
     ],
-    "expectedHits": 8.4,
-    "pAll": 0.028514,
+    "expectedHits": 8.3,
+    "pAll": 0.0359,
     "surprises": [
       8,
-      9,
       10
     ]
   },
@@ -758,17 +766,17 @@
     "xs": 0,
     "twos": 10
   },
-  "expectedHits": 8.8,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (2 con estadísticas propias, 14 con cuotas) y se reparten los signos en 4 unos, 0 equis y 10 doses. Lo más claro: R.ZARAGOZA-BARCELONA (2, 83%) y ATALANTA-MJALLBY (1, 80%). Lo más abierto: MIRANDÉS-DEPORTIVO (42%) y CÁDIZ-SPORTING (43%).",
-  "confidence": 63,
-  "columns": 16,
-  "generatedAt": "2026-12-13T13:30:08.778Z",
+  "expectedHits": 8.6,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (2 con estadísticas propias, 14 con cuotas) y se reparten los signos en 4 unos, 0 equis y 10 doses. Lo más claro: R.ZARAGOZA-BARCELONA (2, 86%) y AVILA-R.MADRID (2, 79%). Lo más abierto: MIRANDÉS-DEPORTIVO (42%) y CÁDIZ-SPORTING (43%).",
+  "confidence": 62,
+  "columns": 8,
+  "generatedAt": "2026-12-14T05:06:49.765Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
       "laliga2": 18
     },
-    "results": 349
+    "results": 357
   },
   "aiUsed": null,
   "notes": [
@@ -778,7 +786,7 @@
   "source": "SELAE y porcentajes (eduardolosilla.es) · cuotas de casas de apuestas · futbolfantasy.com · modelo estadístico propio",
   "num": 30,
   "closing": 1797361200000,
-  "escrutada": 28,
+  "escrutada": 29,
   "market": {
     "odds": 14,
     "publicSrc": "quinielista"
@@ -1248,6 +1256,64 @@
         "hitsValue": 5,
         "score15": "2-1",
         "plenoHit": false
+      },
+      {
+        "j": 29,
+        "savedAt": "2026-12-12T07:45:35.333Z",
+        "safe": [
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2"
+        ],
+        "value": [
+          "1",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "1",
+          "2",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "2"
+        ],
+        "pleno": "M-0",
+        "results": [
+          "X",
+          "1",
+          "2",
+          "X",
+          "X",
+          "X",
+          "1",
+          "X",
+          "2",
+          "1",
+          "2",
+          "2",
+          "X",
+          "1"
+        ],
+        "played": 14,
+        "hitsSafe": 7,
+        "hitsValue": 6,
+        "score15": "M-0",
+        "plenoHit": true
       }
     ],
     "sim": {
