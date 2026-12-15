@@ -8,13 +8,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 16,
-        "px": 21,
-        "p2": 63
+        "p1": 14,
+        "px": 20,
+        "p2": 66
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 63,
+      "confidence": 66,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -26,18 +26,18 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 16,
-        "px": 21,
-        "p2": 63
+        "p1": 14,
+        "px": 20,
+        "p2": 66
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VILLARREAL (63%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VILLARREAL (66%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 6,
-        "px": 4,
-        "p2": 90
+        "p1": 18,
+        "px": 11,
+        "p2": 71
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 2,
@@ -46,13 +46,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 5,
-        "px": 9,
-        "p2": 86
+        "p1": 6,
+        "px": 16,
+        "p2": 78
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 86,
+      "confidence": 78,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -64,18 +64,18 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 5,
-        "px": 9,
-        "p2": 86
+        "p1": 6,
+        "px": 16,
+        "p2": 78
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BARCELONA (86%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BARCELONA (78%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 1,
-        "px": 5,
-        "p2": 94
+        "p1": 16,
+        "px": 12,
+        "p2": 72
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 3,
@@ -84,8 +84,8 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 16,
-        "px": 21,
+        "p1": 15,
+        "px": 22,
         "p2": 63
       },
       "pick": "2",
@@ -102,18 +102,18 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 16,
-        "px": 21,
+        "p1": 15,
+        "px": 22,
         "p2": 63
       },
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito SEVILLA (63%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 6,
-        "px": 11,
-        "p2": 83
+        "p1": 18,
+        "px": 17,
+        "p2": 65
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 4,
@@ -124,8 +124,8 @@
       "league": "laliga2",
       "probs": {
         "p1": 62,
-        "px": 23,
-        "p2": 15
+        "px": 22,
+        "p2": 16
       },
       "pick": "1",
       "modelProbs": {
@@ -134,9 +134,9 @@
         "p2": 15
       },
       "marketProbs": {
-        "p1": 62,
+        "p1": 63,
         "px": 22,
-        "p2": 16
+        "p2": 15
       },
       "advice": "fijo",
       "confidence": 62,
@@ -160,8 +160,8 @@
         "G"
       ],
       "posHome": 1,
-      "posAway": 17,
-      "reasoning": "Castellón (1º) parte como favorito: se esperan 1.9 goles suyos por 0.9 del rival; viene de 4G-1E-0P en sus últimos 5. Baja: Javi Moreno (Albacete).",
+      "posAway": 18,
+      "reasoning": "Castellón (1º) parte como favorito: se esperan 1.9 goles suyos por 0.9 del rival; viene de 4G-1E-0P en sus últimos 5. Baja: Antonio Puertas (Albacete).",
       "scorers": [
         {
           "player": "Ousmane Camara",
@@ -178,33 +178,33 @@
       "absences": [
         {
           "team": "Albacete",
-          "player": "Javi Moreno",
-          "reason": "Lesión: Lesión de rodilla — Baja para la jornada 18"
-        },
-        {
-          "team": "Albacete",
           "player": "Antonio Puertas",
-          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja para la jornada 18"
-        },
-        {
-          "team": "Albacete",
-          "player": "Víctor San Bartolomé",
-          "reason": "Lesión: Esguince de tobillo — Baja para la jornada 18"
+          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja para la jornada 19"
         },
         {
           "team": "Albacete",
           "player": "Fran Gámez",
-          "reason": "Lesión: Lesión en los isquiotibiales — Baja para la jornada 18"
+          "reason": "Lesión: Lesión en los isquiotibiales — Baja para la jornada 19"
+        },
+        {
+          "team": "Albacete",
+          "player": "Samuel Obeng",
+          "reason": "Lesión: Rotura de ligamento cruzado y menisco — Baja para la jornada 19"
+        },
+        {
+          "team": "Albacete",
+          "player": "Javi Moreno",
+          "reason": "Lesión: Lesión de rodilla — Duda para la jornada 19"
         }
       ],
       "news": [
         {
           "src": "Marca",
-          "title": "Nueva demostración de poderío del Castellón que se consolida como líder intratable"
+          "title": "El Castellón bate el récord de puntos y apunta hacia Primera"
         },
         {
           "src": "Marca",
-          "title": "El Castellón iguala un récord de puntuación en Segunda división"
+          "title": "Nueva demostración de poderío del Castellón que se consolida como líder intratable"
         },
         {
           "src": "Marca",
@@ -213,11 +213,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 69,
-        "px": 15,
-        "p2": 16
+        "p1": 60,
+        "px": 20,
+        "p2": 20
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 5,
@@ -226,13 +226,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 9,
+        "p1": 6,
         "px": 16,
-        "p2": 75
+        "p2": 78
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 75,
+      "confidence": 78,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -244,61 +244,23 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 9,
+        "p1": 6,
         "px": 16,
-        "p2": 75
+        "p2": 78
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito AT.MADRID (75%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito AT.MADRID (78%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 1,
-        "px": 6,
-        "p2": 93
+        "p1": 15,
+        "px": 11,
+        "p2": 74
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 6,
       "home": "R.MAJADAHONDA",
       "away": "OSASUNA",
-      "covered": false,
-      "priced": true,
-      "probs": {
-        "p1": 15,
-        "px": 21,
-        "p2": 64
-      },
-      "pick": "2",
-      "advice": "fijo",
-      "confidence": 64,
-      "xgHome": 0,
-      "xgAway": 0,
-      "likelyScore": "—",
-      "over25": 0,
-      "btts": 0,
-      "formHome": [],
-      "formAway": [],
-      "scorers": [],
-      "absences": [],
-      "news": [],
-      "marketProbs": {
-        "p1": 15,
-        "px": 21,
-        "p2": 64
-      },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito OSASUNA (64%).",
-      "source": "cuotas",
-      "publicPct": {
-        "p1": 12,
-        "px": 16,
-        "p2": 72
-      },
-      "publicSrc": "quinielista"
-    },
-    {
-      "n": 7,
-      "home": "SANT ANDREU",
-      "away": "VALENCIA",
       "covered": false,
       "priced": true,
       "probs": {
@@ -324,30 +286,29 @@
         "px": 25,
         "p2": 53
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VALENCIA (53%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito OSASUNA (53%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 9,
-        "px": 9,
-        "p2": 82
+        "p1": 21,
+        "px": 18,
+        "p2": 61
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
-      "n": 8,
-      "home": "MIRANDÉS",
-      "away": "DEPORTIVO",
+      "n": 7,
+      "home": "SANT ANDREU",
+      "away": "VALENCIA",
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 28,
-        "px": 30,
-        "p2": 42
+        "p1": 23,
+        "px": 26,
+        "p2": 51
       },
       "pick": "2",
-      "alt": "X",
-      "advice": "doble",
-      "confidence": 42,
+      "advice": "fijo",
+      "confidence": 51,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -359,24 +320,67 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 28,
-        "px": 30,
-        "p2": 42
+        "p1": 23,
+        "px": 26,
+        "p2": 51
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito DEPORTIVO (42%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito VALENCIA (51%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 23,
-        "px": 29,
-        "p2": 48
+        "p1": 22,
+        "px": 17,
+        "p2": 61
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
-        "sign": "1",
-        "prob": 0.28,
-        "value": 1.2313104661389624
+        "sign": "X",
+        "prob": 0.26,
+        "value": 1.5294117647058822
       },
       "valuePick": true
+    },
+    {
+      "n": 8,
+      "home": "MIRANDÉS",
+      "away": "DEPORTIVO",
+      "covered": false,
+      "priced": true,
+      "probs": {
+        "p1": 24,
+        "px": 26,
+        "p2": 50
+      },
+      "pick": "2",
+      "advice": "fijo",
+      "confidence": 50,
+      "xgHome": 0,
+      "xgAway": 0,
+      "likelyScore": "—",
+      "over25": 0,
+      "btts": 0,
+      "formHome": [],
+      "formAway": [],
+      "scorers": [],
+      "absences": [],
+      "news": [],
+      "marketProbs": {
+        "p1": 24,
+        "px": 26,
+        "p2": 50
+      },
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito DEPORTIVO (50%).",
+      "source": "cuotas",
+      "publicPct": {
+        "p1": 29,
+        "px": 23,
+        "p2": 48
+      },
+      "publicSrc": "lae",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.26,
+        "value": 1.1304347826086956
+      }
     },
     {
       "n": 9,
@@ -393,8 +397,8 @@
       "pick": "1",
       "modelProbs": {
         "p1": 34,
-        "px": 30,
-        "p2": 36
+        "px": 29,
+        "p2": 37
       },
       "marketProbs": {
         "p1": 45,
@@ -454,25 +458,29 @@
         {
           "team": "Cádiz",
           "player": "Iuri Tabatadze",
-          "reason": "Lesión: Rotura de ligamento cruzado y menisco — Baja para la jornada 18"
+          "reason": "Lesión: Rotura de ligamento cruzado y menisco — Baja para la jornada 19"
         },
         {
           "team": "Cádiz",
           "player": "José Andújar",
-          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja para la jornada 18"
+          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja para la jornada 19"
         },
         {
           "team": "Cádiz",
           "player": "Cristian Gutiérrez",
-          "reason": "Lesión: Molestias sin determinar — Duda para la jornada 18"
+          "reason": "Lesión: Molestias sin determinar — Duda para la jornada 19"
         },
         {
-          "team": "Cádiz",
-          "player": "Dilan Zárate",
-          "reason": "Lesión: Molestias en el cuádriceps — Disponible para la jornada 18"
+          "team": "Sporting",
+          "player": "Manu Rodríguez",
+          "reason": "Lesión: Luxación de hombro — Baja hasta principios de enero"
         }
       ],
       "news": [
+        {
+          "src": "Marca",
+          "title": "Juanito marca territorio en su regreso al Cádiz: \"No voy a hacer lo que me diga Cala\""
+        },
         {
           "src": "Marca",
           "title": "Juanito regresa a casa para reconstruir al Cádiz"
@@ -480,19 +488,21 @@
         {
           "src": "Marca",
           "title": "El Cádiz es su peor enemigo y el 'rey del empate' rescata otra igualada"
-        },
-        {
-          "src": "Marca",
-          "title": "El Cádiz elige a Juanito para su Dirección Deportiva"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 43,
-        "px": 28,
-        "p2": 29
+        "p1": 42,
+        "px": 26,
+        "p2": 32
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.3,
+        "value": 1.1538461538461537
+      },
+      "valuePick": true
     },
     {
       "n": 10,
@@ -527,15 +537,15 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ATH.CLUB (44%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 15,
+        "p1": 23,
         "px": 19,
-        "p2": 66
+        "p2": 58
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
-        "sign": "1",
-        "prob": 0.3,
-        "value": 1.949317738791423
+        "sign": "X",
+        "prob": 0.26,
+        "value": 1.368421052631579
       },
       "valuePick": true
     },
@@ -571,11 +581,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito R.MADRID (79%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 2,
-        "px": 2,
-        "p2": 96
+        "p1": 14,
+        "px": 11,
+        "p2": 75
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 12,
@@ -609,11 +619,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BRIGHTON (51%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 24,
-        "px": 30,
-        "p2": 46
+        "p1": 32,
+        "px": 28,
+        "p2": 40
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 13,
@@ -623,8 +633,8 @@
       "priced": true,
       "probs": {
         "p1": 79,
-        "px": 14,
-        "p2": 7
+        "px": 13,
+        "p2": 8
       },
       "pick": "1",
       "advice": "fijo",
@@ -641,17 +651,17 @@
       "news": [],
       "marketProbs": {
         "p1": 79,
-        "px": 14,
-        "p2": 7
+        "px": 13,
+        "p2": 8
       },
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ATALANTA (79%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 91,
-        "px": 7,
-        "p2": 2
+        "p1": 73,
+        "px": 15,
+        "p2": 12
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 14,
@@ -660,13 +670,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 58,
-        "px": 22,
-        "p2": 20
+        "p1": 56,
+        "px": 23,
+        "p2": 21
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 58,
+      "confidence": 56,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -678,42 +688,42 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 58,
-        "px": 22,
-        "p2": 20
+        "p1": 56,
+        "px": 23,
+        "p2": 21
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito GENT (58%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito GENT (56%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 50,
-        "px": 30,
-        "p2": 20
+        "p1": 47,
+        "px": 28,
+        "p2": 25
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     }
   ],
   "pleno15": {
     "home": "AJAX",
     "away": "GETAFE",
-    "homeGoals": "1",
+    "homeGoals": "M",
     "awayGoals": "0",
     "covered": false,
     "priced": true,
     "dist": {
       "h": [
-        0.159,
-        0.292,
+        0.117,
+        0.251,
         0.269,
-        0.28
+        0.362
       ],
       "a": [
-        0.386,
-        0.367,
-        0.175,
-        0.072
+        0.423,
+        0.364,
+        0.157,
+        0.057
       ]
     },
-    "reasoning": "Lo más probable según las cuotas: AJAX marca 1 (29%) y GETAFE marca 0 (39%)."
+    "reasoning": "Lo más probable según las cuotas: AJAX marca más de 2 (36%) y GETAFE marca 0 (42%)."
   },
   "signs": "2 2 2 1 2 2 2 2 1 2 2 2 1 1",
   "ticketSafe": {
@@ -733,8 +743,8 @@
       "1",
       "1"
     ],
-    "expectedHits": 8.6,
-    "pAll": 0.078979,
+    "expectedHits": 8.5,
+    "pAll": 0.071485,
     "surprises": []
   },
   "ticketValue": {
@@ -745,19 +755,20 @@
       "1",
       "2",
       "2",
+      "X",
       "2",
-      "1",
-      "1",
-      "1",
+      "X",
+      "X",
       "2",
       "2",
       "1",
       "1"
     ],
-    "expectedHits": 8.3,
-    "pAll": 0.0359,
+    "expectedHits": 8,
+    "pAll": 0.015024,
     "surprises": [
-      8,
+      7,
+      9,
       10
     ]
   },
@@ -766,21 +777,21 @@
     "xs": 0,
     "twos": 10
   },
-  "expectedHits": 8.6,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (2 con estadísticas propias, 14 con cuotas) y se reparten los signos en 4 unos, 0 equis y 10 doses. Lo más claro: R.ZARAGOZA-BARCELONA (2, 86%) y AVILA-R.MADRID (2, 79%). Lo más abierto: MIRANDÉS-DEPORTIVO (42%) y CÁDIZ-SPORTING (43%).",
-  "confidence": 62,
-  "columns": 8,
-  "generatedAt": "2026-12-14T05:06:49.765Z",
+  "expectedHits": 8.5,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (2 con estadísticas propias, 14 con cuotas) y se reparten los signos en 4 unos, 0 equis y 10 doses. Lo más claro: AVILA-R.MADRID (2, 79%) y ATALANTA-MJALLBY (1, 79%). Lo más abierto: CÁDIZ-SPORTING (43%) y GRANADA-ATH.CLUB (44%).",
+  "confidence": 61,
+  "columns": 4,
+  "generatedAt": "2026-12-15T05:17:06.467Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
       "laliga2": 18
     },
-    "results": 357
+    "results": 360
   },
   "aiUsed": null,
   "notes": [
-    "Las sorpresas 💎 usan lo que están jugando los quinielistas (el dato oficial de Loterías aún no ha salido).",
+    "Las sorpresas 💎 usan el porcentaje real de apuestas de cada signo (dato oficial de Loterías).",
     "Sin clave de IA: textos automáticos del modelo."
   ],
   "source": "SELAE y porcentajes (eduardolosilla.es) · cuotas de casas de apuestas · futbolfantasy.com · modelo estadístico propio",
@@ -789,7 +800,7 @@
   "escrutada": 29,
   "market": {
     "odds": 14,
-    "publicSrc": "quinielista"
+    "publicSrc": "lae"
   },
   "record": {
     "entries": [
