@@ -4,12 +4,29 @@ import type { Absence, Fixture, League, PlayerStat, Result } from "./types";
 const UA = "Mozilla/5.0 (compatible; QuinielaIA/2.0)";
 const FF = "https://www.futbolfantasy.com";
 
+/** Códigos que suelen ser bloqueos o cortes pasajeros: merece la pena reintentar. */
+const RETRYABLE = new Set([403, 408, 425, 429, 500, 502, 503, 504]);
+const RETRY_WAITS_MS = [5_000, 20_000, 60_000];
+
 export async function fetchText(url: string): Promise<string> {
-  const res = await fetch(url, {
-    headers: { "User-Agent": UA, Accept: "text/html,application/xhtml+xml", "Cache-Control": "no-cache" },
-  });
-  if (!res.ok) throw new Error(`HTTP ${res.status} en ${url}`);
-  return res.text();
+  for (let attempt = 0; ; attempt++) {
+    let status = 0;
+    try {
+      const res = await fetch(url, {
+        headers: { "User-Agent": UA, Accept: "text/html,application/xhtml+xml", "Cache-Control": "no-cache" },
+      });
+      if (res.ok) return await res.text();
+      status = res.status;
+    } catch (err) {
+      if (attempt >= RETRY_WAITS_MS.length) throw err; // fallo de red persistente
+    }
+    if (status && (!RETRYABLE.has(status) || attempt >= RETRY_WAITS_MS.length)) {
+      throw new Error(`HTTP ${status} en ${url}`);
+    }
+    const wait = RETRY_WAITS_MS[attempt];
+    console.warn(`Aviso: ${status ? `HTTP ${status}` : "error de red"} en ${url}; reintento en ${wait / 1000}s`);
+    await new Promise((r) => setTimeout(r, wait));
+  }
 }
 
 export function decodeEntities(t: string): string {
