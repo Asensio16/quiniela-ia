@@ -15,9 +15,9 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 54,
-        "px": 23,
-        "p2": 23
+        "p1": 56,
+        "px": 22,
+        "p2": 22
       },
       "marketProbs": {
         "p1": 62,
@@ -26,10 +26,10 @@
       },
       "advice": "fijo",
       "confidence": 61,
-      "xgHome": 2.04,
+      "xgHome": 2.13,
       "xgAway": 1.28,
       "likelyScore": "1-1",
-      "over25": 65,
+      "over25": 66,
       "btts": 64,
       "formHome": [
         "E",
@@ -47,17 +47,18 @@
       ],
       "posHome": 5,
       "posAway": 10,
-      "reasoning": "Sevilla (5º) parte como favorito: se esperan 2.0 goles suyos por 1.3 del rival; viene de 2G-3E-0P en sus últimos 5. Baja: Álvaro Mantilla (Racing).",
+      "reasoning": "Sevilla (5º) parte como favorito: se esperan 2.1 goles suyos por 1.3 del rival; viene de 2G-3E-0P en sus últimos 5. Baja: Álvaro Mantilla (Racing).",
       "scorers": [
         {
           "player": "Isaac Romero",
           "team": "Sevilla",
           "goals": 5,
           "perGame": 0.36,
-          "chance": 0,
-          "out": "Lesión — Duda para la jornada 17",
+          "chance": 35,
+          "tag": "racha",
           "recent": 2,
-          "window": 6
+          "window": 6,
+          "note": "en racha: 2 goles en sus últimos 5 partidos"
         },
         {
           "player": "Félix Correia",
@@ -73,7 +74,7 @@
           "team": "Sevilla",
           "goals": 3,
           "perGame": 0,
-          "chance": 47,
+          "chance": 49,
           "tag": "racha",
           "recent": 3,
           "window": 6,
@@ -84,7 +85,7 @@
           "team": "Sevilla",
           "goals": 3,
           "perGame": 0,
-          "chance": 35,
+          "chance": 36,
           "tag": "racha",
           "recent": 2,
           "window": 6,
@@ -164,29 +165,29 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 44,
+        "p1": 43,
         "px": 29,
-        "p2": 27
+        "p2": 28
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 43,
-        "px": 30,
-        "p2": 27
+        "p1": 40,
+        "px": 31,
+        "p2": 29
       },
       "marketProbs": {
         "p1": 44,
-        "px": 29,
-        "p2": 27
+        "px": 28,
+        "p2": 28
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 44,
-      "xgHome": 1.29,
+      "confidence": 43,
+      "xgHome": 1.19,
       "xgAway": 0.98,
       "likelyScore": "1-1",
-      "over25": 40,
-      "btts": 46,
+      "over25": 37,
+      "btts": 44,
       "formHome": [
         "E",
         "G",
@@ -203,14 +204,14 @@
       ],
       "posHome": 15,
       "posAway": 13,
-      "reasoning": "Valencia (15º) parte como favorito: se esperan 1.3 goles suyos por 1.0 del rival; viene de 2G-2E-1P en sus últimos 5. Baja: Gabriel Moscardo (Espanyol).",
+      "reasoning": "Valencia (15º) parte como favorito: se esperan 1.2 goles suyos por 1.0 del rival; viene de 2G-2E-1P en sus últimos 5. Baja: Gabriel Moscardo (Espanyol).",
       "scorers": [
         {
           "player": "Arnaut Danjuma",
           "team": "Valencia",
           "goals": 3,
           "perGame": 0.2,
-          "chance": 26,
+          "chance": 24,
           "tag": "racha",
           "recent": 3,
           "window": 6,
@@ -221,7 +222,7 @@
           "team": "Valencia",
           "goals": 3,
           "perGame": 0.33,
-          "chance": 23,
+          "chance": 21,
           "recent": 1,
           "window": 6
         },
@@ -250,20 +251,25 @@
           "team": "Valencia",
           "player": "Aliou Dieng",
           "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta enero"
+        },
+        {
+          "team": "Valencia",
+          "player": "Hugo Duro",
+          "reason": "Lesión: Molestias sin determinar — Baja por sanción"
         }
       ],
       "news": [
         {
           "src": "Marca",
-          "title": "Sant Andreu - Valencia horario"
+          "title": "El Valencia aprieta por Tammy Abraham"
+        },
+        {
+          "src": "Marca",
+          "title": "Pasó en Mestalla... un 17 de diciembre de 1980: otro título europeo del Valencia, el primero de un club español"
         },
         {
           "src": "Marca",
           "title": "Javi Guerra no viaja con el Valencia para jugar la Copa por la muerte de su abuelo Antonio"
-        },
-        {
-          "src": "Marca",
-          "title": "La Asociación de Futbolistas del Valencia cumple 30 años: \"Que el fútbol no sea el pan para hoy y el hambre para mañana\""
         }
       ],
       "source": "modelo+cuotas",
@@ -275,8 +281,8 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "2",
-        "prob": 0.27,
-        "value": 1.6875
+        "prob": 0.28,
+        "value": 1.7500000000000002
       },
       "valuePick": true
     },
@@ -383,16 +389,16 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "Rayo Majadahonda - Osasuna horario"
-        },
-        {
-          "src": "Marca",
-          "title": "Real Madrid - Osasuna: resumen, resultado y goles | Última hora de LALIGA EA Sports en vivo hoy"
+          "src": "FutbolFantasy",
+          "title": "Osasuna se recupera en el gimnasio con cuatro jugadores al margen"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Osasuna se desangra entre espinos"
+          "title": "Posibles alineaciones y previa fantasy del Osasuna - Villarreal"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Osasuna - Villarreal"
         }
       ],
       "source": "modelo+cuotas",
@@ -543,16 +549,16 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "Matarazzo explica los cambios de Dani Díaz y Pacheco y habla de Yangel Herrera, Pablo Marín y el Barcelona"
+          "src": "Marca",
+          "title": "Batalla de Slots Navideñas en Casino Barcelona: apoya a tu tragaperras favorita y llévate hasta 50 giros gratis"
+        },
+        {
+          "src": "Marca",
+          "title": "Batalla de Slots Navideñas en Casino Barcelona: apoya a tu tragaperras favorita y llévate hasta 50 giros gratis"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Matarazzo deja entrever su once liguero contra el Barcelona"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "El Barcelona descansó este miércoles pendiente de las pruebas a Pedri"
+          "title": "Actualizada posible alineación de Barcelona"
         }
       ],
       "source": "modelo+cuotas",
@@ -689,16 +695,16 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "Rayo Majadahonda - Osasuna horario"
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Rayo"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Rayo - Málaga"
+          "title": "El Málaga recupera a Larrubia, Recio y Murillo antes de visitar al Rayo"
         },
         {
-          "src": "Marca",
-          "title": "Rayo Majadahonda - Osasuna horario"
+          "src": "FutbolFantasy",
+          "title": "Al Rayo se le alarga el campo sin Unai López"
         }
       ],
       "source": "modelo+cuotas",
@@ -836,11 +842,11 @@
         },
         {
           "src": "Marca",
-          "title": "Asaltan la casa de Ionut Radu, portero del Celta de Vigo, y lo dejan maniatado junto a un amigo"
+          "title": "El Celta Fortuna quiere pasar la Navidad fuera de descenso"
         },
         {
           "src": "Marca",
-          "title": "Celta vs Espanyol: Giráldez topa con su 'coco' en horas bajas"
+          "title": "El Celta Fortuna irá al mercado invernal"
         }
       ],
       "source": "modelo+cuotas",
@@ -875,8 +881,8 @@
         "p2": 28
       },
       "marketProbs": {
-        "p1": 54,
-        "px": 25,
+        "p1": 53,
+        "px": 26,
         "p2": 21
       },
       "advice": "fijo",
@@ -975,11 +981,11 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Quique explica qué sintió Hugo Novoa y habla de Aleñá, Miguel Rodríguez, Xanet y la competencia en el Alavés"
+          "title": "El Alavés vuelve al trabajo pendiente de Hugo Novoa y Lucas Boyé"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Coudet, Francisco y Mendilibar, opciones para el Elche (TeleElx)"
+          "title": "Posibles alineaciones y previa fantasy del Alavés - Elche"
         }
       ],
       "source": "modelo+cuotas",
@@ -1125,7 +1131,7 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Mirandés - Deportivo horario"
+          "title": "Máster Periodismo Deportivo MARCA"
         },
         {
           "src": "Marca",
@@ -1133,7 +1139,7 @@
         },
         {
           "src": "Marca",
-          "title": "Mirandés - Deportivo horario"
+          "title": "Ávila - Real Madrid dónde ver"
         }
       ],
       "source": "modelo+cuotas",
@@ -1153,8 +1159,8 @@
       "league": "laliga2",
       "probs": {
         "p1": 33,
-        "px": 30,
-        "p2": 37
+        "px": 29,
+        "p2": 38
       },
       "pick": "2",
       "modelProbs": {
@@ -1169,7 +1175,7 @@
       },
       "alt": "1",
       "advice": "doble",
-      "confidence": 37,
+      "confidence": 38,
       "xgHome": 1.08,
       "xgAway": 1.04,
       "likelyScore": "1-1",
@@ -1191,7 +1197,7 @@
       ],
       "posHome": 6,
       "posAway": 4,
-      "reasoning": "Las casas de apuestas ven más probable el 2 (37%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.1-1.0 goles y hay pocas diferencias entre los dos equipos. Baja: David González (Burgos).",
+      "reasoning": "Las casas de apuestas ven más probable el 2 (38%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.1-1.0 goles y hay pocas diferencias entre los dos equipos. Baja: David González (Burgos).",
       "scorers": [],
       "absences": [
         {
@@ -1249,8 +1255,8 @@
       },
       "marketProbs": {
         "p1": 66,
-        "px": 21,
-        "p2": 13
+        "px": 20,
+        "p2": 14
       },
       "advice": "fijo",
       "confidence": 65,
@@ -1322,7 +1328,7 @@
         },
         {
           "src": "Marca",
-          "title": "Granada-Athletic | Todo un camino por hacer: previa y análisis"
+          "title": "Granada - Athletic dónde ver"
         }
       ],
       "source": "modelo+cuotas",
@@ -1517,10 +1523,6 @@
         {
           "src": "Marca",
           "title": "Serios contratiempos para Las Palmas antes de cerrar el año"
-        },
-        {
-          "src": "Marca",
-          "title": "Las Palmas 1 - 1 celta fortuna"
         }
       ],
       "source": "modelo+cuotas",
@@ -1616,11 +1618,15 @@
       "news": [
         {
           "src": "Marca",
-          "title": "El objetivo del Sporting sigue intacto para Riestra: \"Ascender, ascender y nada más pensar que en ascender\""
+          "title": "Cádiz - Sporting dónde ver"
         },
         {
           "src": "Marca",
-          "title": "El Leganés se queda sin Morata"
+          "title": "Cádiz - Sporting dónde ver"
+        },
+        {
+          "src": "Marca",
+          "title": "El objetivo del Sporting sigue intacto para Riestra: \"Ascender, ascender y nada más pensar que en ascender\""
         }
       ],
       "source": "modelo+cuotas",
@@ -1717,6 +1723,14 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Andorra - Tenerife dónde ver"
+        },
+        {
+          "src": "Marca",
+          "title": "Andorra - Tenerife dónde ver"
+        },
+        {
+          "src": "Marca",
           "title": "Andorra-Tenerife, el partido del que nadie quiere hablar"
         }
       ],
@@ -1743,16 +1757,16 @@
     "priced": true,
     "dist": {
       "h": [
-        0.223,
-        0.335,
-        0.251,
-        0.191
+        0.221,
+        0.333,
+        0.252,
+        0.194
       ],
       "a": [
-        0.329,
+        0.331,
         0.366,
-        0.203,
-        0.102
+        0.202,
+        0.101
       ]
     },
     "reasoning": "Lo más probable según las cuotas: ATH.CLUB marca 1 (33%) y BETIS marca 1 (37%)."
@@ -1776,7 +1790,7 @@
       "1"
     ],
     "expectedHits": 7.5,
-    "pAll": 0.010774,
+    "pAll": 0.010813,
     "surprises": []
   },
   "ticketValue": {
@@ -1797,7 +1811,7 @@
       "1"
     ],
     "expectedHits": 7,
-    "pAll": 0.002864,
+    "pAll": 0.003051,
     "surprises": [
       2,
       3,
@@ -1810,10 +1824,10 @@
     "twos": 5
   },
   "expectedHits": 7.5,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 85%) y DEPORTIVO-R.MADRID (2, 73%). Lo más abierto: BURGOS-GIRONA (37%) y OSASUNA-VILLARREAL (42%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 85%) y DEPORTIVO-R.MADRID (2, 73%). Lo más abierto: BURGOS-GIRONA (38%) y OSASUNA-VILLARREAL (42%).",
   "confidence": 54,
   "columns": 16,
-  "generatedAt": "2026-12-17T07:19:55.805Z",
+  "generatedAt": "2026-12-17T15:06:38.484Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
