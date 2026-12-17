@@ -9,9 +9,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 61,
+        "p1": 60,
         "px": 21,
-        "p2": 18
+        "p2": 19
       },
       "pick": "1",
       "modelProbs": {
@@ -20,12 +20,12 @@
         "p2": 22
       },
       "marketProbs": {
-        "p1": 62,
-        "px": 20,
+        "p1": 61,
+        "px": 21,
         "p2": 18
       },
       "advice": "fijo",
-      "confidence": 61,
+      "confidence": 60,
       "xgHome": 2.13,
       "xgAway": 1.28,
       "likelyScore": "1-1",
@@ -294,9 +294,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 31,
+        "p1": 30,
         "px": 27,
-        "p2": 42
+        "p2": 43
       },
       "pick": "2",
       "modelProbs": {
@@ -305,13 +305,13 @@
         "p2": 46
       },
       "marketProbs": {
-        "p1": 31,
+        "p1": 30,
         "px": 27,
-        "p2": 42
+        "p2": 43
       },
       "alt": "1",
       "advice": "doble",
-      "confidence": 42,
+      "confidence": 43,
       "xgHome": 1.15,
       "xgAway": 1.55,
       "likelyScore": "1-1",
@@ -394,11 +394,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Osasuna - Villarreal"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Osasuna - Villarreal"
+          "title": "Actualizada posible alineación de Villarreal"
         }
       ],
       "source": "modelo+cuotas",
@@ -410,8 +406,8 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "1",
-        "prob": 0.31,
-        "value": 1.4090909090909092
+        "prob": 0.3,
+        "value": 1.3636363636363635
       },
       "valuePick": true
     },
@@ -423,8 +419,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 85,
-        "px": 9,
+        "p1": 84,
+        "px": 10,
         "p2": 6
       },
       "pick": "1",
@@ -434,17 +430,17 @@
         "p2": 6
       },
       "marketProbs": {
-        "p1": 85,
-        "px": 9,
+        "p1": 84,
+        "px": 10,
         "p2": 6
       },
       "advice": "fijo",
-      "confidence": 85,
+      "confidence": 84,
       "xgHome": 3.53,
-      "xgAway": 0.99,
+      "xgAway": 1,
       "likelyScore": "3-0",
       "over25": 83,
-      "btts": 61,
+      "btts": 62,
       "formHome": [
         "G",
         "G",
@@ -549,16 +545,16 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "Batalla de Slots Navideñas en Casino Barcelona: apoya a tu tragaperras favorita y llévate hasta 50 giros gratis"
-        },
-        {
-          "src": "Marca",
-          "title": "Batalla de Slots Navideñas en Casino Barcelona: apoya a tu tragaperras favorita y llévate hasta 50 giros gratis"
+          "src": "FutbolFantasy",
+          "title": "Barcelona - Real Sociedad"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Barcelona"
+          "title": "Actualizada posible alineación de Real Sociedad"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Barcelona - Real Sociedad"
         }
       ],
       "source": "modelo+cuotas",
@@ -696,15 +692,15 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Rayo"
-        },
-        {
-          "src": "FutbolFantasy",
           "title": "El Málaga recupera a Larrubia, Recio y Murillo antes de visitar al Rayo"
         },
         {
           "src": "FutbolFantasy",
           "title": "Al Rayo se le alarga el campo sin Unai López"
+        },
+        {
+          "src": "Marca",
+          "title": "Corona espera que el Málaga cierre fichajes pronto"
         }
       ],
       "source": "modelo+cuotas",
@@ -887,7 +883,7 @@
       },
       "advice": "fijo",
       "confidence": 52,
-      "xgHome": 1.46,
+      "xgHome": 1.44,
       "xgAway": 1.11,
       "likelyScore": "1-1",
       "over25": 47,
@@ -908,7 +904,7 @@
       ],
       "posHome": 9,
       "posAway": 19,
-      "reasoning": "Las casas de apuestas ven más favorito a Alavés (52%) que nuestras estadísticas. Alavés (9º) parte como favorito: se esperan 1.5 goles suyos por 1.1 del rival; viene de 2G-3E-0P en sus últimos 5. Baja: Mikel Rodriguez (Alavés).",
+      "reasoning": "Las casas de apuestas ven más favorito a Alavés (52%) que nuestras estadísticas. Alavés (9º) parte como favorito: se esperan 1.4 goles suyos por 1.1 del rival; viene de 2G-3E-0P en sus últimos 5. Baja: Hugo Novoa (Alavés).",
       "scorers": [
         {
           "player": "Lucas Boyé",
@@ -955,13 +951,13 @@
       "absences": [
         {
           "team": "Alavés",
-          "player": "Mikel Rodriguez",
-          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta abril"
+          "player": "Hugo Novoa",
+          "reason": "Lesión: Rotura de ligamento lateral interno — Baja confirmada para la jornada 17"
         },
         {
           "team": "Alavés",
-          "player": "Hugo Novoa",
-          "reason": "Lesión: Lesión de rodilla — Duda para la jornada 17"
+          "player": "Mikel Rodriguez",
+          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta abril"
         },
         {
           "team": "Alavés",
@@ -976,8 +972,8 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "El Alavés de Quique se abona a las remontadas épicas"
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Alavés"
         },
         {
           "src": "FutbolFantasy",
@@ -985,7 +981,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Alavés - Elche"
+          "title": "El Fulham sigue a Germán Valera (Onda Cero Elche)"
         }
       ],
       "source": "modelo+cuotas",
@@ -1138,8 +1134,8 @@
           "title": "Máster Periodismo Deportivo MARCA"
         },
         {
-          "src": "Marca",
-          "title": "Ávila - Real Madrid dónde ver"
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Deportivo"
         }
       ],
       "source": "modelo+cuotas",
@@ -1412,6 +1408,10 @@
       "news": [
         {
           "src": "Marca",
+          "title": "El Ceuta pierde a dos de sus pilares"
+        },
+        {
+          "src": "Marca",
           "title": "El Eibar apuesta por su técnico: Jokin Aranbarri renueva una campaña más"
         },
         {
@@ -1522,6 +1522,10 @@
         },
         {
           "src": "Marca",
+          "title": "Las Palmas, finalmente, busca reforzar la portería en enero"
+        },
+        {
+          "src": "Marca",
           "title": "Serios contratiempos para Las Palmas antes de cerrar el año"
         }
       ],
@@ -1541,8 +1545,8 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 47,
-        "px": 29,
+        "p1": 48,
+        "px": 28,
         "p2": 24
       },
       "pick": "1",
@@ -1557,7 +1561,7 @@
         "p2": 24
       },
       "advice": "fijo",
-      "confidence": 47,
+      "confidence": 48,
       "xgHome": 1.43,
       "xgAway": 0.89,
       "likelyScore": "1-1",
@@ -1757,16 +1761,16 @@
     "priced": true,
     "dist": {
       "h": [
-        0.221,
-        0.333,
-        0.252,
-        0.194
+        0.216,
+        0.331,
+        0.254,
+        0.2
       ],
       "a": [
-        0.331,
+        0.335,
         0.366,
-        0.202,
-        0.101
+        0.2,
+        0.098
       ]
     },
     "reasoning": "Lo más probable según las cuotas: ATH.CLUB marca 1 (33%) y BETIS marca 1 (37%)."
@@ -1790,7 +1794,7 @@
       "1"
     ],
     "expectedHits": 7.5,
-    "pAll": 0.010813,
+    "pAll": 0.01099,
     "surprises": []
   },
   "ticketValue": {
@@ -1811,7 +1815,7 @@
       "1"
     ],
     "expectedHits": 7,
-    "pAll": 0.003051,
+    "pAll": 0.002931,
     "surprises": [
       2,
       3,
@@ -1824,10 +1828,10 @@
     "twos": 5
   },
   "expectedHits": 7.5,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 85%) y DEPORTIVO-R.MADRID (2, 73%). Lo más abierto: BURGOS-GIRONA (38%) y OSASUNA-VILLARREAL (42%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 84%) y DEPORTIVO-R.MADRID (2, 73%). Lo más abierto: BURGOS-GIRONA (38%) y VALENCIA-ESPANYOL (43%).",
   "confidence": 54,
   "columns": 16,
-  "generatedAt": "2026-12-17T15:06:38.484Z",
+  "generatedAt": "2026-12-17T19:45:27.527Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
