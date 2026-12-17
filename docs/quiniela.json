@@ -150,11 +150,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 68,
-        "px": 20,
-        "p2": 12
+        "p1": 65,
+        "px": 22,
+        "p2": 13
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 2,
@@ -268,15 +268,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 48,
-        "px": 36,
+        "p1": 51,
+        "px": 33,
         "p2": 16
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
         "sign": "2",
         "prob": 0.27,
-        "value": 1.7131979695431476
+        "value": 1.6875
       },
       "valuePick": true
     },
@@ -299,9 +299,9 @@
         "p2": 46
       },
       "marketProbs": {
-        "p1": 32,
+        "p1": 31,
         "px": 27,
-        "p2": 41
+        "p2": 42
       },
       "alt": "1",
       "advice": "doble",
@@ -391,21 +391,21 @@
           "title": "Real Madrid - Osasuna: resumen, resultado y goles | Última hora de LALIGA EA Sports en vivo hoy"
         },
         {
-          "src": "Marca",
-          "title": "Rayo Majadahonda - Osasuna horario"
+          "src": "FutbolFantasy",
+          "title": "Osasuna se desangra entre espinos"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 21,
-        "px": 33,
-        "p2": 46
+        "p1": 22,
+        "px": 31,
+        "p2": 47
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
         "sign": "1",
         "prob": 0.31,
-        "value": 1.4754878629224177
+        "value": 1.4090909090909092
       },
       "valuePick": true
     },
@@ -557,11 +557,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 90,
-        "px": 6,
-        "p2": 4
+        "p1": 85,
+        "px": 9,
+        "p2": 6
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 5,
@@ -571,9 +571,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 59,
+        "p1": 60,
         "px": 23,
-        "p2": 18
+        "p2": 17
       },
       "pick": "1",
       "modelProbs": {
@@ -582,12 +582,12 @@
         "p2": 16
       },
       "marketProbs": {
-        "p1": 59,
-        "px": 23,
+        "p1": 60,
+        "px": 22,
         "p2": 18
       },
       "advice": "fijo",
-      "confidence": 59,
+      "confidence": 60,
       "xgHome": 1.71,
       "xgAway": 0.77,
       "likelyScore": "1-0",
@@ -693,21 +693,21 @@
           "title": "Rayo Majadahonda - Osasuna horario"
         },
         {
-          "src": "Marca",
-          "title": "Rayo Majadahonda - Osasuna horario"
-        },
-        {
           "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Rayo - Málaga"
+        },
+        {
+          "src": "Marca",
+          "title": "Rayo Majadahonda - Osasuna horario"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 71,
-        "px": 18,
-        "p2": 11
+        "px": 16,
+        "p2": 13
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 6,
@@ -717,9 +717,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 26,
+        "p1": 25,
         "px": 27,
-        "p2": 47
+        "p2": 48
       },
       "pick": "2",
       "modelProbs": {
@@ -728,12 +728,12 @@
         "p2": 35
       },
       "marketProbs": {
-        "p1": 24,
+        "p1": 23,
         "px": 27,
-        "p2": 49
+        "p2": 50
       },
       "advice": "fijo",
-      "confidence": 47,
+      "confidence": 48,
       "xgHome": 1.19,
       "xgAway": 1.2,
       "likelyScore": "1-1",
@@ -755,7 +755,7 @@
       ],
       "posHome": 16,
       "posAway": 3,
-      "reasoning": "Las casas de apuestas ven más favorito a Atlético (47%) que nuestras estadísticas. Partido muy igualado: se esperan 1.2-1.2 goles y hay pocas diferencias entre los dos equipos. Baja: Álex Baena (Atlético).",
+      "reasoning": "Las casas de apuestas ven más favorito a Atlético (48%) que nuestras estadísticas. Partido muy igualado: se esperan 1.2-1.2 goles y hay pocas diferencias entre los dos equipos. Baja: Álex Baena (Atlético).",
       "scorers": [
         {
           "player": "Ferran Jutglà",
@@ -845,17 +845,16 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 8,
-        "px": 19,
-        "p2": 73
+        "p1": 13,
+        "px": 21,
+        "p2": 66
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
-        "sign": "1",
-        "prob": 0.26,
-        "value": 3.3942558746736293
-      },
-      "valuePick": true
+        "sign": "X",
+        "prob": 0.27,
+        "value": 1.2857142857142858
+      }
     },
     {
       "n": 7,
@@ -876,8 +875,8 @@
         "p2": 28
       },
       "marketProbs": {
-        "p1": 53,
-        "px": 26,
+        "p1": 54,
+        "px": 25,
         "p2": 21
       },
       "advice": "fijo",
@@ -985,16 +984,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 67,
-        "px": 21,
-        "p2": 12
+        "p1": 65,
+        "px": 24,
+        "p2": 11
       },
-      "publicSrc": "quinielista",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.26,
-        "value": 1.2404580152671754
-      }
+      "publicSrc": "lae"
     },
     {
       "n": 8,
@@ -1144,11 +1138,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 4,
-        "px": 8,
-        "p2": 88
+        "p1": 8,
+        "px": 10,
+        "p2": 82
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 9,
@@ -1159,8 +1153,8 @@
       "league": "laliga2",
       "probs": {
         "p1": 33,
-        "px": 29,
-        "p2": 38
+        "px": 30,
+        "p2": 37
       },
       "pick": "2",
       "modelProbs": {
@@ -1175,7 +1169,7 @@
       },
       "alt": "1",
       "advice": "doble",
-      "confidence": 38,
+      "confidence": 37,
       "xgHome": 1.08,
       "xgAway": 1.04,
       "likelyScore": "1-1",
@@ -1197,7 +1191,7 @@
       ],
       "posHome": 6,
       "posAway": 4,
-      "reasoning": "Las casas de apuestas ven más probable el 2 (38%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.1-1.0 goles y hay pocas diferencias entre los dos equipos. Baja: David González (Burgos).",
+      "reasoning": "Las casas de apuestas ven más probable el 2 (37%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.1-1.0 goles y hay pocas diferencias entre los dos equipos. Baja: David González (Burgos).",
       "scorers": [],
       "absences": [
         {
@@ -1233,7 +1227,7 @@
         "px": 35,
         "p2": 31
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 10,
@@ -1328,16 +1322,16 @@
         },
         {
           "src": "Marca",
-          "title": "Manu Lama y Gumbau, los pilares del Granada"
+          "title": "Granada-Athletic | Todo un camino por hacer: previa y análisis"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 79,
-        "px": 16,
-        "p2": 5
+        "p1": 67,
+        "px": 21,
+        "p2": 12
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 11,
@@ -1421,16 +1415,17 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 21,
-        "px": 29,
-        "p2": 50
+        "p1": 16,
+        "px": 23,
+        "p2": 61
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
         "sign": "1",
         "prob": 0.27,
-        "value": 1.3087736306349977
-      }
+        "value": 1.6875
+      },
+      "valuePick": true
     },
     {
       "n": 12,
@@ -1530,11 +1525,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 34,
-        "px": 38,
-        "p2": 28
+        "p1": 31,
+        "px": 35,
+        "p2": 34
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 13,
@@ -1626,19 +1621,15 @@
         {
           "src": "Marca",
           "title": "El Leganés se queda sin Morata"
-        },
-        {
-          "src": "Marca",
-          "title": "El Leganés tira la victoria ante el colista en el último suspiro"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 56,
-        "px": 29,
-        "p2": 15
+        "p1": 60,
+        "px": 27,
+        "p2": 13
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 14,
@@ -1723,18 +1714,23 @@
           "reason": "Lesión: Molestias musculares — Duda para la jornada 19"
         }
       ],
-      "news": [],
+      "news": [
+        {
+          "src": "Marca",
+          "title": "Andorra-Tenerife, el partido del que nadie quiere hablar"
+        }
+      ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 44,
+        "p1": 42,
         "px": 34,
-        "p2": 22
+        "p2": 24
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
         "sign": "2",
         "prob": 0.28,
-        "value": 1.2449977767896843
+        "value": 1.1666666666666667
       }
     }
   ],
@@ -1755,7 +1751,7 @@
       "a": [
         0.329,
         0.366,
-        0.204,
+        0.203,
         0.102
       ]
     },
@@ -1780,7 +1776,7 @@
       "1"
     ],
     "expectedHits": 7.5,
-    "pAll": 0.010654,
+    "pAll": 0.010774,
     "surprises": []
   },
   "ticketValue": {
@@ -1790,22 +1786,22 @@
       "1",
       "1",
       "1",
-      "1",
-      "1",
-      "2",
       "2",
       "1",
       "2",
+      "2",
+      "1",
+      "1",
       "1",
       "1",
       "1"
     ],
     "expectedHits": 7,
-    "pAll": 0.002669,
+    "pAll": 0.002864,
     "surprises": [
       2,
       3,
-      6
+      11
     ]
   },
   "distribution": {
@@ -1814,10 +1810,10 @@
     "twos": 5
   },
   "expectedHits": 7.5,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 85%) y DEPORTIVO-R.MADRID (2, 73%). Lo más abierto: BURGOS-GIRONA (38%) y OSASUNA-VILLARREAL (42%).",
-  "confidence": 53,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 85%) y DEPORTIVO-R.MADRID (2, 73%). Lo más abierto: BURGOS-GIRONA (37%) y OSASUNA-VILLARREAL (42%).",
+  "confidence": 54,
   "columns": 16,
-  "generatedAt": "2026-12-17T00:57:12.993Z",
+  "generatedAt": "2026-12-17T07:19:55.805Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
@@ -1827,7 +1823,7 @@
   },
   "aiUsed": null,
   "notes": [
-    "Las sorpresas 💎 usan lo que están jugando los quinielistas (el dato oficial de Loterías aún no ha salido).",
+    "Las sorpresas 💎 usan el porcentaje real de apuestas de cada signo (dato oficial de Loterías).",
     "Sin clave de IA: textos automáticos del modelo."
   ],
   "source": "SELAE y porcentajes (eduardolosilla.es) · cuotas de casas de apuestas · futbolfantasy.com · modelo estadístico propio",
@@ -1836,7 +1832,7 @@
   "escrutada": 29,
   "market": {
     "odds": 14,
-    "publicSrc": "quinielista"
+    "publicSrc": "lae"
   },
   "record": {
     "entries": [
