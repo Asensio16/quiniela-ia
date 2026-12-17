@@ -9,9 +9,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 60,
+        "p1": 61,
         "px": 21,
-        "p2": 19
+        "p2": 18
       },
       "pick": "1",
       "modelProbs": {
@@ -20,12 +20,12 @@
         "p2": 22
       },
       "marketProbs": {
-        "p1": 61,
+        "p1": 62,
         "px": 21,
-        "p2": 18
+        "p2": 17
       },
       "advice": "fijo",
-      "confidence": 60,
+      "confidence": 61,
       "xgHome": 2.13,
       "xgAway": 1.28,
       "likelyScore": "1-1",
@@ -165,9 +165,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 43,
+        "p1": 44,
         "px": 29,
-        "p2": 28
+        "p2": 27
       },
       "pick": "1",
       "modelProbs": {
@@ -177,12 +177,12 @@
       },
       "marketProbs": {
         "p1": 44,
-        "px": 28,
-        "p2": 28
+        "px": 29,
+        "p2": 27
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 43,
+      "confidence": 44,
       "xgHome": 1.19,
       "xgAway": 0.98,
       "likelyScore": "1-1",
@@ -281,8 +281,8 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "2",
-        "prob": 0.28,
-        "value": 1.7500000000000002
+        "prob": 0.27,
+        "value": 1.6875
       },
       "valuePick": true
     },
@@ -419,8 +419,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 84,
-        "px": 10,
+        "p1": 85,
+        "px": 9,
         "p2": 6
       },
       "pick": "1",
@@ -430,12 +430,12 @@
         "p2": 6
       },
       "marketProbs": {
-        "p1": 84,
-        "px": 10,
+        "p1": 85,
+        "px": 9,
         "p2": 6
       },
       "advice": "fijo",
-      "confidence": 84,
+      "confidence": 85,
       "xgHome": 3.53,
       "xgAway": 1,
       "likelyScore": "3-0",
@@ -573,9 +573,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 60,
+        "p1": 59,
         "px": 23,
-        "p2": 17
+        "p2": 18
       },
       "pick": "1",
       "modelProbs": {
@@ -584,12 +584,12 @@
         "p2": 16
       },
       "marketProbs": {
-        "p1": 60,
-        "px": 22,
+        "p1": 59,
+        "px": 23,
         "p2": 18
       },
       "advice": "fijo",
-      "confidence": 60,
+      "confidence": 59,
       "xgHome": 1.71,
       "xgAway": 0.77,
       "likelyScore": "1-0",
@@ -691,16 +691,16 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "El Málaga recupera a Larrubia, Recio y Murillo antes de visitar al Rayo"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Al Rayo se le alarga el campo sin Unai López"
+          "src": "Marca",
+          "title": "Corona espera que el Málaga cierre fichajes pronto"
         },
         {
           "src": "Marca",
-          "title": "Corona espera que el Málaga cierre fichajes pronto"
+          "title": "Oficial: Paco López, nuevo entrenador del Málaga"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "El Málaga cierra la cesión de Akieme (COPE Málaga)"
         }
       ],
       "source": "modelo+cuotas",
@@ -822,20 +822,16 @@
         },
         {
           "team": "Atlético",
-          "player": "Alexander Sorloth",
-          "reason": "Lesión: Lesión de gemelo — Duda para la jornada 17"
+          "player": "Morten Hjulmand",
+          "reason": "Lesión: Lesión muscular en el muslo — Baja hasta principios de enero"
         },
         {
           "team": "Atlético",
-          "player": "Julián Álvarez",
-          "reason": "Lesión: Contusión en el pie — Duda para la jornada 17"
+          "player": "Alexander Sorloth",
+          "reason": "Lesión: Lesión de gemelo — Duda para la jornada 17"
         }
       ],
       "news": [
-        {
-          "src": "Marca",
-          "title": "Espanyol - Celta: resumen, resultado y goles del partido de LALIGA EA Sports"
-        },
         {
           "src": "Marca",
           "title": "El Celta Fortuna quiere pasar la Navidad fuera de descenso"
@@ -843,6 +839,10 @@
         {
           "src": "Marca",
           "title": "El Celta Fortuna irá al mercado invernal"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "El Celta sigue a Arnau Ortiz para verano (AS)"
         }
       ],
       "source": "modelo+cuotas",
@@ -977,11 +977,11 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Alavés vuelve al trabajo pendiente de Hugo Novoa y Lucas Boyé"
+          "title": "El Fulham sigue a Germán Valera (Onda Cero Elche)"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Fulham sigue a Germán Valera (Onda Cero Elche)"
+          "title": "El Sevilla, a once cambios de repetir la alineación de Elche"
         }
       ],
       "source": "modelo+cuotas",
@@ -1000,9 +1000,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 11,
+        "p1": 10,
         "px": 16,
-        "p2": 73
+        "p2": 74
       },
       "pick": "2",
       "modelProbs": {
@@ -1012,11 +1012,11 @@
       },
       "marketProbs": {
         "p1": 9,
-        "px": 15,
-        "p2": 76
+        "px": 14,
+        "p2": 77
       },
       "advice": "fijo",
-      "confidence": 73,
+      "confidence": 74,
       "xgHome": 0.93,
       "xgAway": 1.82,
       "likelyScore": "1-1",
@@ -1038,7 +1038,7 @@
       ],
       "posHome": 11,
       "posAway": 2,
-      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (73%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 1.8 goles suyos por 0.9 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Noé Carrillo (Deportivo).",
+      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (74%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 1.8 goles suyos por 0.9 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Noé Carrillo (Deportivo).",
       "scorers": [
         {
           "player": "Pierre-Emerick Aubameyang",
@@ -1155,8 +1155,8 @@
       "league": "laliga2",
       "probs": {
         "p1": 33,
-        "px": 29,
-        "p2": 38
+        "px": 30,
+        "p2": 37
       },
       "pick": "2",
       "modelProbs": {
@@ -1171,7 +1171,7 @@
       },
       "alt": "1",
       "advice": "doble",
-      "confidence": 38,
+      "confidence": 37,
       "xgHome": 1.08,
       "xgAway": 1.04,
       "likelyScore": "1-1",
@@ -1193,7 +1193,7 @@
       ],
       "posHome": 6,
       "posAway": 4,
-      "reasoning": "Las casas de apuestas ven más probable el 2 (38%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.1-1.0 goles y hay pocas diferencias entre los dos equipos. Baja: David González (Burgos).",
+      "reasoning": "Las casas de apuestas ven más probable el 2 (37%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.1-1.0 goles y hay pocas diferencias entre los dos equipos. Baja: David González (Burgos).",
       "scorers": [],
       "absences": [
         {
@@ -1250,9 +1250,9 @@
         "p2": 17
       },
       "marketProbs": {
-        "p1": 66,
+        "p1": 67,
         "px": 20,
-        "p2": 14
+        "p2": 13
       },
       "advice": "fijo",
       "confidence": 65,
@@ -1397,12 +1397,12 @@
         {
           "team": "Eibar",
           "player": "Peru Nolaskoain",
-          "reason": "Lesión: Molestias en el gemelo — Duda para la jornada 19"
+          "reason": "Lesión: Molestias en el gemelo — Baja para la jornada 19"
         },
         {
           "team": "Eibar",
           "player": "Sergio Álvarez",
-          "reason": "Lesión: Molestias en el tríceps sural — Duda para la jornada 19"
+          "reason": "Lesión: Molestias en el tríceps sural — Baja para la jornada 19"
         }
       ],
       "news": [
@@ -1545,8 +1545,8 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 48,
-        "px": 28,
+        "p1": 47,
+        "px": 29,
         "p2": 24
       },
       "pick": "1",
@@ -1561,7 +1561,7 @@
         "p2": 24
       },
       "advice": "fijo",
-      "confidence": 48,
+      "confidence": 47,
       "xgHome": 1.43,
       "xgAway": 0.89,
       "likelyScore": "1-1",
@@ -1615,8 +1615,8 @@
         },
         {
           "team": "Sporting",
-          "player": "Manu Rodríguez",
-          "reason": "Lesión: Luxación de hombro — Baja hasta principios de enero"
+          "player": "Emanuel Gularte",
+          "reason": "Lesión: Molestias musculares — Baja para la jornada 19"
         }
       ],
       "news": [
@@ -1649,8 +1649,8 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 43,
-        "px": 29,
+        "p1": 42,
+        "px": 30,
         "p2": 28
       },
       "pick": "1",
@@ -1660,13 +1660,13 @@
         "p2": 30
       },
       "marketProbs": {
-        "p1": 43,
+        "p1": 42,
         "px": 30,
-        "p2": 27
+        "p2": 28
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 43,
+      "confidence": 42,
       "xgHome": 1.43,
       "xgAway": 1.19,
       "likelyScore": "1-1",
@@ -1695,11 +1695,10 @@
           "team": "Real Oviedo",
           "goals": 2,
           "perGame": 0,
-          "chance": 32,
-          "tag": "racha",
+          "chance": 0,
+          "out": "Lesión — Duda para la jornada 19",
           "recent": 2,
-          "window": 6,
-          "note": "en racha: 2 goles en sus últimos 5 partidos"
+          "window": 6
         }
       ],
       "absences": [
@@ -1721,7 +1720,7 @@
         {
           "team": "Real Oviedo",
           "player": "Estanis Pedrola",
-          "reason": "Lesión: Molestias musculares — Duda para la jornada 19"
+          "reason": "Lesión: Molestias musculares — Baja para la jornada 19"
         }
       ],
       "news": [
@@ -1735,7 +1734,7 @@
         },
         {
           "src": "Marca",
-          "title": "Andorra-Tenerife, el partido del que nadie quiere hablar"
+          "title": "De Vuyst detiene tres penaltis, clasifica al Tenerife y dedica el pase a Jesús de Miguel"
         }
       ],
       "source": "modelo+cuotas",
@@ -1767,10 +1766,10 @@
         0.2
       ],
       "a": [
-        0.335,
-        0.366,
-        0.2,
-        0.098
+        0.337,
+        0.367,
+        0.199,
+        0.097
       ]
     },
     "reasoning": "Lo más probable según las cuotas: ATH.CLUB marca 1 (33%) y BETIS marca 1 (37%)."
@@ -1794,7 +1793,7 @@
       "1"
     ],
     "expectedHits": 7.5,
-    "pAll": 0.01099,
+    "pAll": 0.010739,
     "surprises": []
   },
   "ticketValue": {
@@ -1815,7 +1814,7 @@
       "1"
     ],
     "expectedHits": 7,
-    "pAll": 0.002931,
+    "pAll": 0.002699,
     "surprises": [
       2,
       3,
@@ -1828,10 +1827,10 @@
     "twos": 5
   },
   "expectedHits": 7.5,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 84%) y DEPORTIVO-R.MADRID (2, 73%). Lo más abierto: BURGOS-GIRONA (38%) y VALENCIA-ESPANYOL (43%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 85%) y DEPORTIVO-R.MADRID (2, 74%). Lo más abierto: BURGOS-GIRONA (37%) y TENERIFE-R.OVIEDO (42%).",
   "confidence": 54,
   "columns": 16,
-  "generatedAt": "2026-12-17T19:45:27.527Z",
+  "generatedAt": "2026-12-17T23:39:02.031Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
@@ -1847,7 +1846,7 @@
   "source": "SELAE y porcentajes (eduardolosilla.es) · cuotas de casas de apuestas · futbolfantasy.com · modelo estadístico propio",
   "num": 31,
   "closing": 1797681600000,
-  "escrutada": 29,
+  "escrutada": 30,
   "market": {
     "odds": 14,
     "publicSrc": "lae"
@@ -2375,6 +2374,64 @@
         "hitsValue": 6,
         "score15": "M-0",
         "plenoHit": true
+      },
+      {
+        "j": 30,
+        "savedAt": "2026-12-15T16:50:12.197Z",
+        "safe": [
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "value": [
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "2",
+          "X",
+          "X",
+          "1",
+          "1",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        "pleno": "M-0",
+        "results": [
+          "X",
+          "2",
+          "X",
+          "1",
+          "2",
+          "1",
+          "2",
+          "2",
+          "2",
+          "2",
+          "2",
+          "X",
+          "1",
+          "1"
+        ],
+        "played": 14,
+        "hitsSafe": 9,
+        "hitsValue": 6,
+        "score15": "1-2",
+        "plenoHit": false
       }
     ],
     "sim": {
