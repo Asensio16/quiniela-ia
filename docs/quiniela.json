@@ -21,8 +21,8 @@
       },
       "marketProbs": {
         "p1": 62,
-        "px": 21,
-        "p2": 17
+        "px": 20,
+        "p2": 18
       },
       "advice": "fijo",
       "confidence": 61,
@@ -164,9 +164,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 43,
+        "p1": 44,
         "px": 29,
-        "p2": 28
+        "p2": 27
       },
       "pick": "1",
       "modelProbs": {
@@ -181,7 +181,7 @@
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 43,
+      "confidence": 44,
       "xgHome": 1.29,
       "xgAway": 0.98,
       "likelyScore": "1-1",
@@ -268,15 +268,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 46,
+        "p1": 48,
         "px": 36,
-        "p2": 18
+        "p2": 16
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "2",
-        "prob": 0.28,
-        "value": 1.6129032258064517
+        "prob": 0.27,
+        "value": 1.7131979695431476
       },
       "valuePick": true
     },
@@ -398,14 +398,14 @@
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 21,
-        "px": 34,
-        "p2": 45
+        "px": 33,
+        "p2": 46
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "1",
         "prob": 0.31,
-        "value": 1.458137347130762
+        "value": 1.4754878629224177
       },
       "valuePick": true
     },
@@ -418,8 +418,8 @@
       "league": "laliga",
       "probs": {
         "p1": 85,
-        "px": 10,
-        "p2": 5
+        "px": 9,
+        "p2": 6
       },
       "pick": "1",
       "modelProbs": {
@@ -544,15 +544,15 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Barcelona - Real Sociedad"
+          "title": "Matarazzo explica los cambios de Dani Díaz y Pacheco y habla de Yangel Herrera, Pablo Marín y el Barcelona"
         },
         {
-          "src": "Marca",
-          "title": "Reus - Real Sociedad horario"
+          "src": "FutbolFantasy",
+          "title": "Matarazzo deja entrever su once liguero contra el Barcelona"
         },
         {
-          "src": "Marca",
-          "title": "Reus - Real Sociedad horario"
+          "src": "FutbolFantasy",
+          "title": "El Barcelona descansó este miércoles pendiente de las pruebas a Pedri"
         }
       ],
       "source": "modelo+cuotas",
@@ -698,14 +698,14 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Rayo"
+          "title": "Posibles alineaciones y previa fantasy del Rayo - Málaga"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 71,
-        "px": 17,
-        "p2": 12
+        "px": 18,
+        "p2": 11
       },
       "publicSrc": "quinielista"
     },
@@ -717,9 +717,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 25,
+        "p1": 26,
         "px": 27,
-        "p2": 48
+        "p2": 47
       },
       "pick": "2",
       "modelProbs": {
@@ -733,7 +733,7 @@
         "p2": 49
       },
       "advice": "fijo",
-      "confidence": 48,
+      "confidence": 47,
       "xgHome": 1.19,
       "xgAway": 1.2,
       "likelyScore": "1-1",
@@ -755,7 +755,7 @@
       ],
       "posHome": 16,
       "posAway": 3,
-      "reasoning": "Las casas de apuestas ven más favorito a Atlético (48%) que nuestras estadísticas. Partido muy igualado: se esperan 1.2-1.2 goles y hay pocas diferencias entre los dos equipos. Baja: Álex Baena (Atlético).",
+      "reasoning": "Las casas de apuestas ven más favorito a Atlético (47%) que nuestras estadísticas. Partido muy igualado: se esperan 1.2-1.2 goles y hay pocas diferencias entre los dos equipos. Baja: Álex Baena (Atlético).",
       "scorers": [
         {
           "player": "Ferran Jutglà",
@@ -846,14 +846,14 @@
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 8,
-        "px": 17,
-        "p2": 75
+        "px": 19,
+        "p2": 73
       },
       "publicSrc": "quinielista",
       "surprise": {
-        "sign": "X",
-        "prob": 0.27,
-        "value": 1.6265060240963856
+        "sign": "1",
+        "prob": 0.26,
+        "value": 3.3942558746736293
       },
       "valuePick": true
     },
@@ -882,11 +882,11 @@
       },
       "advice": "fijo",
       "confidence": 52,
-      "xgHome": 1.47,
+      "xgHome": 1.46,
       "xgAway": 1.11,
       "likelyScore": "1-1",
-      "over25": 48,
-      "btts": 53,
+      "over25": 47,
+      "btts": 52,
       "formHome": [
         "E",
         "E",
@@ -920,7 +920,7 @@
           "team": "Alavés",
           "goals": 5,
           "perGame": 0.33,
-          "chance": 29,
+          "chance": 28,
           "tag": "racha",
           "recent": 5,
           "window": 6,
@@ -955,6 +955,11 @@
         },
         {
           "team": "Alavés",
+          "player": "Hugo Novoa",
+          "reason": "Lesión: Lesión de rodilla — Duda para la jornada 17"
+        },
+        {
+          "team": "Alavés",
           "player": "Lucas Boyé",
           "reason": "Lesión: Lesión en el aductor — Duda para la jornada 17"
         },
@@ -962,11 +967,6 @@
           "team": "Elche",
           "player": "Thomas Lemar",
           "reason": "Lesión: Rotura en los isquiotibiales — Baja confirmada para la jornada 17"
-        },
-        {
-          "team": "Elche",
-          "player": "Pedro Bigas",
-          "reason": "Lesión: Molestias sin determinar — Duda para la jornada 17"
         }
       ],
       "news": [
@@ -976,7 +976,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Boyé se queda fuera y Novoa entra en la lista del Alavés para Girona"
+          "title": "Quique explica qué sintió Hugo Novoa y habla de Aleñá, Miguel Rodríguez, Xanet y la competencia en el Alavés"
         },
         {
           "src": "FutbolFantasy",
@@ -985,15 +985,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 65,
-        "px": 22,
-        "p2": 13
+        "p1": 67,
+        "px": 21,
+        "p2": 12
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "X",
         "prob": 0.26,
-        "value": 1.1882998171846435
+        "value": 1.2404580152671754
       }
     },
     {
@@ -1005,27 +1005,27 @@
       "league": "laliga",
       "probs": {
         "p1": 11,
-        "px": 17,
-        "p2": 72
+        "px": 16,
+        "p2": 73
       },
       "pick": "2",
       "modelProbs": {
-        "p1": 19,
-        "px": 24,
+        "p1": 18,
+        "px": 25,
         "p2": 57
       },
       "marketProbs": {
-        "p1": 10,
+        "p1": 9,
         "px": 15,
-        "p2": 75
+        "p2": 76
       },
       "advice": "fijo",
-      "confidence": 72,
-      "xgHome": 0.96,
+      "confidence": 73,
+      "xgHome": 0.93,
       "xgAway": 1.82,
       "likelyScore": "1-1",
-      "over25": 53,
-      "btts": 53,
+      "over25": 52,
+      "btts": 52,
       "formHome": [
         "E",
         "G",
@@ -1042,14 +1042,14 @@
       ],
       "posHome": 11,
       "posAway": 2,
-      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (72%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 1.8 goles suyos por 1.0 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Noé Carrillo (Deportivo).",
+      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (73%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 1.8 goles suyos por 0.9 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Noé Carrillo (Deportivo).",
       "scorers": [
         {
           "player": "Pierre-Emerick Aubameyang",
           "team": "Deportivo",
           "goals": 7,
           "perGame": 0.54,
-          "chance": 32,
+          "chance": 31,
           "tag": "racha",
           "recent": 2,
           "window": 6,
@@ -1114,18 +1114,18 @@
         },
         {
           "team": "Deportivo",
+          "player": "Zakaria Eddahchouri",
+          "reason": "Lesión: Lesión en los isquiotibiales — Duda para la jornada 17"
+        },
+        {
+          "team": "Deportivo",
           "player": "Bright Ede",
           "reason": "Lesión: Molestias en el tendón rotuliano — Duda para la jornada 17"
         },
         {
-          "team": "Real Madrid",
-          "player": "Raúl Asencio",
-          "reason": "Lesión: Operado de la tibia — Baja confirmada para la jornada 17"
-        },
-        {
-          "team": "Real Madrid",
-          "player": "Dean Huijsen",
-          "reason": "Lesión: Esguince de rodilla — Baja confirmada para la jornada 17"
+          "team": "Deportivo",
+          "player": "Yeremay Hernández",
+          "reason": "Lesión: Molestias sin determinar — Disponible para la jornada 17"
         }
       ],
       "news": [
@@ -1225,17 +1225,13 @@
         {
           "src": "Marca",
           "title": "Un punto que no le cambia la vida a Granada y Girona"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Boyé se queda fuera y Novoa entra en la lista del Alavés para Girona"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 32,
+        "p1": 34,
         "px": 35,
-        "p2": 33
+        "p2": 31
       },
       "publicSrc": "quinielista"
     },
@@ -1337,9 +1333,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 81,
-        "px": 13,
-        "p2": 6
+        "p1": 79,
+        "px": 16,
+        "p2": 5
       },
       "publicSrc": "quinielista"
     },
@@ -1404,13 +1400,13 @@
         },
         {
           "team": "Eibar",
-          "player": "Juan Bernat",
-          "reason": "Lesión: Rotura en los isquiotibiales — Baja para la jornada 19"
+          "player": "Peru Nolaskoain",
+          "reason": "Lesión: Molestias en el gemelo — Duda para la jornada 19"
         },
         {
           "team": "Eibar",
-          "player": "Elijah Gift",
-          "reason": "Lesión: Rotura en los isquiotibiales — Baja para la jornada 19"
+          "player": "Sergio Álvarez",
+          "reason": "Lesión: Molestias en el tríceps sural — Duda para la jornada 19"
         }
       ],
       "news": [
@@ -1425,15 +1421,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 22,
+        "p1": 21,
         "px": 29,
-        "p2": 49
+        "p2": 50
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "1",
         "prob": 0.27,
-        "value": 1.1984021304926764
+        "value": 1.3087736306349977
       }
     },
     {
@@ -1505,7 +1501,7 @@
         {
           "team": "Las Palmas",
           "player": "José Antonio Caro",
-          "reason": "Lesión: Molestias en los isquiotibiales — Baja para la jornada 19"
+          "reason": "Lesión: Rotura en los isquiotibiales — Baja para la jornada 19"
         },
         {
           "team": "Las Palmas",
@@ -1560,8 +1556,8 @@
       },
       "marketProbs": {
         "p1": 47,
-        "px": 28,
-        "p2": 25
+        "px": 29,
+        "p2": 24
       },
       "advice": "fijo",
       "confidence": 47,
@@ -1638,9 +1634,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 55,
+        "p1": 56,
         "px": 29,
-        "p2": 16
+        "p2": 15
       },
       "publicSrc": "quinielista"
     },
@@ -1731,14 +1727,14 @@
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 44,
-        "px": 33,
-        "p2": 23
+        "px": 34,
+        "p2": 22
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "2",
         "prob": 0.28,
-        "value": 1.1965811965811968
+        "value": 1.2449977767896843
       }
     }
   ],
@@ -1784,7 +1780,7 @@
       "1"
     ],
     "expectedHits": 7.5,
-    "pAll": 0.010488,
+    "pAll": 0.010654,
     "surprises": []
   },
   "ticketValue": {
@@ -1794,7 +1790,7 @@
       "1",
       "1",
       "1",
-      "X",
+      "1",
       "1",
       "2",
       "2",
@@ -1805,7 +1801,7 @@
       "1"
     ],
     "expectedHits": 7,
-    "pAll": 0.002835,
+    "pAll": 0.002669,
     "surprises": [
       2,
       3,
@@ -1818,10 +1814,10 @@
     "twos": 5
   },
   "expectedHits": 7.5,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 85%) y DEPORTIVO-R.MADRID (2, 72%). Lo más abierto: BURGOS-GIRONA (38%) y OSASUNA-VILLARREAL (42%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 85%) y DEPORTIVO-R.MADRID (2, 73%). Lo más abierto: BURGOS-GIRONA (38%) y OSASUNA-VILLARREAL (42%).",
   "confidence": 53,
   "columns": 16,
-  "generatedAt": "2026-12-16T18:57:25.599Z",
+  "generatedAt": "2026-12-17T00:57:12.993Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
