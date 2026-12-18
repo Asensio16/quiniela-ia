@@ -21,8 +21,8 @@
       },
       "marketProbs": {
         "p1": 62,
-        "px": 21,
-        "p2": 17
+        "px": 20,
+        "p2": 18
       },
       "advice": "fijo",
       "confidence": 61,
@@ -151,9 +151,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 65,
-        "px": 22,
-        "p2": 13
+        "p1": 67,
+        "px": 21,
+        "p2": 12
       },
       "publicSrc": "lae"
     },
@@ -171,23 +171,23 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 40,
+        "p1": 41,
         "px": 31,
-        "p2": 29
+        "p2": 28
       },
       "marketProbs": {
-        "p1": 44,
+        "p1": 43,
         "px": 29,
-        "p2": 27
+        "p2": 28
       },
       "alt": "X",
       "advice": "doble",
       "confidence": 43,
-      "xgHome": 1.19,
+      "xgHome": 1.25,
       "xgAway": 0.98,
       "likelyScore": "1-1",
-      "over25": 37,
-      "btts": 44,
+      "over25": 39,
+      "btts": 46,
       "formHome": [
         "E",
         "G",
@@ -204,14 +204,14 @@
       ],
       "posHome": 15,
       "posAway": 13,
-      "reasoning": "Valencia (15º) parte como favorito: se esperan 1.2 goles suyos por 1.0 del rival; viene de 2G-2E-1P en sus últimos 5. Baja: Gabriel Moscardo (Espanyol).",
+      "reasoning": "Valencia (15º) parte como favorito: se esperan 1.3 goles suyos por 1.0 del rival; viene de 2G-2E-1P en sus últimos 5. Baja: Gabriel Moscardo (Espanyol).",
       "scorers": [
         {
           "player": "Arnaut Danjuma",
           "team": "Valencia",
           "goals": 3,
           "perGame": 0.2,
-          "chance": 24,
+          "chance": 25,
           "tag": "racha",
           "recent": 3,
           "window": 6,
@@ -222,7 +222,7 @@
           "team": "Valencia",
           "goals": 3,
           "perGame": 0.33,
-          "chance": 21,
+          "chance": 22,
           "recent": 1,
           "window": 6
         },
@@ -274,8 +274,8 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 51,
-        "px": 33,
+        "p1": 52,
+        "px": 32,
         "p2": 16
       },
       "publicSrc": "lae",
@@ -305,9 +305,9 @@
         "p2": 46
       },
       "marketProbs": {
-        "p1": 31,
+        "p1": 30,
         "px": 27,
-        "p2": 42
+        "p2": 43
       },
       "alt": "1",
       "advice": "doble",
@@ -372,33 +372,46 @@
           "reason": "Lesión: Lesión de gemelo — Baja hasta mediados de diciembre"
         },
         {
-          "team": "Osasuna",
-          "player": "Moi Gómez",
-          "reason": "Lesión: Molestias musculares — Duda para la jornada 17"
+          "team": "Villarreal",
+          "player": "Alassane Diatta",
+          "reason": "Lesión: Rotura en los isquiotibiales — Baja hasta abril"
         },
         {
-          "team": "Osasuna",
-          "player": "Abel Bretones",
-          "reason": "Lesión: Lesión en el sóleo — Duda para la jornada 17"
+          "team": "Villarreal",
+          "player": "Renato Veiga",
+          "reason": "Lesión: Esguince de rodilla — Baja confirmada para la jornada 17"
         },
         {
-          "team": "Osasuna",
-          "player": "Romain Del Castillo",
-          "reason": "Lesión: Fiebre — Disponible para la jornada 17"
+          "team": "Villarreal",
+          "player": "Tajon Buchanan",
+          "reason": "Lesión: Lesión en el bíceps femoral de la pierna derecha — Baja hasta principios de enero"
         }
       ],
-      "news": [],
+      "news": [
+        {
+          "src": "FutbolFantasy",
+          "title": "Arambarri, entre los objetivos de Osasuna (Diario de Navarra)"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "El Villarreal cierra la preparación de Osasuna sin sus cuatro lesionados"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Bretones, Moi Gómez y Del Castillo vuelven a la lista de Osasuna"
+        }
+      ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 22,
+        "p1": 20,
         "px": 31,
-        "p2": 47
+        "p2": 49
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "1",
         "prob": 0.3,
-        "value": 1.3636363636363635
+        "value": 1.4999999999999998
       },
       "valuePick": true
     },
@@ -428,8 +441,8 @@
       "advice": "fijo",
       "confidence": 85,
       "xgHome": 3.53,
-      "xgAway": 1,
-      "likelyScore": "3-0",
+      "xgAway": 1.02,
+      "likelyScore": "3-1",
       "over25": 83,
       "btts": 62,
       "formHome": [
@@ -498,7 +511,7 @@
           "team": "Real Sociedad",
           "goals": 6,
           "perGame": 0.38,
-          "chance": 19,
+          "chance": 20,
           "recent": 2,
           "window": 6
         },
@@ -507,7 +520,7 @@
           "team": "Real Sociedad",
           "goals": 4,
           "perGame": 0.25,
-          "chance": 13,
+          "chance": 14,
           "recent": 2,
           "window": 6
         }
@@ -537,6 +550,10 @@
       "news": [
         {
           "src": "FutbolFantasy",
+          "title": "Nijstad confirma contactos con el Barcelona y se centra en recuperarse"
+        },
+        {
+          "src": "FutbolFantasy",
           "title": "Barcelona - Real Sociedad"
         },
         {
@@ -546,9 +563,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 85,
-        "px": 9,
-        "p2": 6
+        "p1": 88,
+        "px": 7,
+        "p2": 5
       },
       "publicSrc": "lae"
     },
@@ -679,22 +696,22 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Corona espera que el Málaga cierre fichajes pronto"
+          "title": "Beñat San José: \"El Rayo no ha especulado nunca\""
         },
         {
           "src": "Marca",
-          "title": "Oficial: Paco López, nuevo entrenador del Málaga"
+          "title": "Beñat San José: \"El Rayo no ha especulado nunca\""
         },
         {
-          "src": "FutbolFantasy",
-          "title": "El Málaga cierra la cesión de Akieme (COPE Málaga)"
+          "src": "Marca",
+          "title": "Corona espera que el Málaga cierre fichajes pronto"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 71,
-        "px": 16,
-        "p2": 13
+        "p1": 74,
+        "px": 15,
+        "p2": 11
       },
       "publicSrc": "lae"
     },
@@ -712,9 +729,9 @@
       },
       "pick": "2",
       "modelProbs": {
-        "p1": 35,
+        "p1": 34,
         "px": 30,
-        "p2": 35
+        "p2": 36
       },
       "marketProbs": {
         "p1": 23,
@@ -724,9 +741,9 @@
       "advice": "fijo",
       "confidence": 48,
       "xgHome": 1.19,
-      "xgAway": 1.2,
+      "xgAway": 1.23,
       "likelyScore": "1-1",
-      "over25": 43,
+      "over25": 44,
       "btts": 50,
       "formHome": [
         "E",
@@ -769,10 +786,11 @@
           "team": "Atlético",
           "goals": 8,
           "perGame": 0.5,
-          "chance": 0,
-          "out": "Lesión — Disponible para la jornada 17",
+          "chance": 26,
+          "tag": "racha",
           "recent": 4,
-          "window": 6
+          "window": 6,
+          "note": "en racha: 4 goles en sus últimos 5 partidos"
         },
         {
           "player": "Álex Baena",
@@ -820,29 +838,29 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "El Celta sigue a Arnau Ortiz para verano (AS)"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Javi Rodríguez habla de su espalda, la racha del Celta, Giráldez, Radu, Aspas y el Atlético"
+          "src": "Marca",
+          "title": "El Celta Fortuna quiere pasar la Navidad fuera de descenso"
         },
         {
           "src": "Marca",
-          "title": "El Celta Fortuna quiere pasar la Navidad fuera de descenso"
+          "title": "El Celta Fortuna irá al mercado invernal"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "El Celta sigue a Arnau Ortiz para verano (AS)"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 13,
-        "px": 21,
-        "p2": 66
+        "p1": 11,
+        "px": 20,
+        "p2": 69
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "X",
         "prob": 0.27,
-        "value": 1.2857142857142858
+        "value": 1.35
       }
     },
     {
@@ -960,11 +978,7 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Alavés"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "El Fulham sigue a Germán Valera (Onda Cero Elche)"
+          "title": "El Alavés busca un central y un extremo para enero"
         },
         {
           "src": "FutbolFantasy",
@@ -973,11 +987,16 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 65,
-        "px": 24,
-        "p2": 11
+        "p1": 67,
+        "px": 23,
+        "p2": 10
       },
-      "publicSrc": "lae"
+      "publicSrc": "lae",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.26,
+        "value": 1.1304347826086956
+      }
     },
     {
       "n": 8,
@@ -998,9 +1017,9 @@
         "p2": 57
       },
       "marketProbs": {
-        "p1": 8,
+        "p1": 9,
         "px": 14,
-        "p2": 78
+        "p2": 77
       },
       "advice": "fijo",
       "confidence": 74,
@@ -1114,22 +1133,22 @@
       "news": [
         {
           "src": "Marca",
+          "title": "¡De 1.30 a 5.00! Sportium revaloriza el triunfo del Real Madrid ante el Deportivo"
+        },
+        {
+          "src": "Marca",
+          "title": "Athletic-Deportivo: los octavos de final devuelven la Copa a San Mamés"
+        },
+        {
+          "src": "Marca",
           "title": "Máster Periodismo Deportivo MARCA"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Deportivo"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Deportivo - Real Madrid"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 8,
-        "px": 10,
-        "p2": 82
+        "p1": 7,
+        "px": 8,
+        "p2": 85
       },
       "publicSrc": "lae"
     },
@@ -1212,9 +1231,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 34,
-        "px": 35,
-        "p2": 31
+        "p1": 35,
+        "px": 36,
+        "p2": 29
       },
       "publicSrc": "lae"
     },
@@ -1237,9 +1256,9 @@
         "p2": 17
       },
       "marketProbs": {
-        "p1": 67,
+        "p1": 66,
         "px": 20,
-        "p2": 13
+        "p2": 14
       },
       "advice": "fijo",
       "confidence": 65,
@@ -1311,14 +1330,14 @@
         },
         {
           "src": "Marca",
-          "title": "Granada - Athletic dónde ver"
+          "title": "Granada-Athletic | Todo un camino por hacer: previa y análisis"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 67,
-        "px": 21,
-        "p2": 12
+        "p1": 70,
+        "px": 19,
+        "p2": 11
       },
       "publicSrc": "lae"
     },
@@ -1341,9 +1360,9 @@
         "p2": 47
       },
       "marketProbs": {
-        "p1": 28,
+        "p1": 27,
         "px": 27,
-        "p2": 45
+        "p2": 46
       },
       "advice": "fijo",
       "confidence": 46,
@@ -1400,23 +1419,19 @@
         {
           "src": "Marca",
           "title": "El Eibar apuesta por su técnico: Jokin Aranbarri renueva una campaña más"
-        },
-        {
-          "src": "Marca",
-          "title": "Empate a nada, dos rojas y el Eibar se sigue desinflando"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 16,
+        "p1": 15,
         "px": 23,
-        "p2": 61
+        "p2": 62
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "1",
         "prob": 0.27,
-        "value": 1.6875
+        "value": 1.8000000000000003
       },
       "valuePick": true
     },
@@ -1439,9 +1454,9 @@
         "p2": 32
       },
       "marketProbs": {
-        "p1": 48,
+        "p1": 49,
         "px": 28,
-        "p2": 24
+        "p2": 23
       },
       "advice": "fijo",
       "confidence": 46,
@@ -1518,8 +1533,8 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 31,
-        "px": 35,
+        "p1": 30,
+        "px": 36,
         "p2": 34
       },
       "publicSrc": "lae"
@@ -1609,22 +1624,18 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Cádiz - Sporting dónde ver"
-        },
-        {
-          "src": "Marca",
-          "title": "Cádiz - Sporting dónde ver"
-        },
-        {
-          "src": "Marca",
           "title": "El objetivo del Sporting sigue intacto para Riestra: \"Ascender, ascender y nada más pensar que en ascender\""
+        },
+        {
+          "src": "Marca",
+          "title": "El Leganés se queda sin Morata"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 60,
-        "px": 27,
-        "p2": 13
+        "p1": 62,
+        "px": 26,
+        "p2": 12
       },
       "publicSrc": "lae"
     },
@@ -1713,15 +1724,11 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Andorra - Tenerife dónde ver"
-        },
-        {
-          "src": "Marca",
-          "title": "Andorra - Tenerife dónde ver"
-        },
-        {
-          "src": "Marca",
           "title": "De Vuyst detiene tres penaltis, clasifica al Tenerife y dedica el pase a Jesús de Miguel"
+        },
+        {
+          "src": "Marca",
+          "title": "Andorra-Tenerife, el partido del que nadie quiere hablar"
         }
       ],
       "source": "modelo+cuotas",
@@ -1817,7 +1824,7 @@
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 85%) y DEPORTIVO-R.MADRID (2, 74%). Lo más abierto: BURGOS-GIRONA (37%) y TENERIFE-R.OVIEDO (42%).",
   "confidence": 54,
   "columns": 16,
-  "generatedAt": "2026-12-18T05:26:24.313Z",
+  "generatedAt": "2026-12-18T12:49:20.057Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
