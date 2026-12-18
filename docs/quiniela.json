@@ -20,9 +20,9 @@
         "p2": 22
       },
       "marketProbs": {
-        "p1": 62,
+        "p1": 63,
         "px": 20,
-        "p2": 18
+        "p2": 17
       },
       "advice": "fijo",
       "confidence": 61,
@@ -137,16 +137,16 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "El alcalde de Sevilla abre la puerta a que Betis y Sevilla compartan La Cartuja"
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Sevilla - Racing"
         },
         {
-          "src": "Marca",
-          "title": "El Sevilla confirma los peores presagios con Peque"
+          "src": "FutbolFantasy",
+          "title": "Convocatoria de Sevilla disponible"
         },
         {
-          "src": "Marca",
-          "title": "El Sevilla, pendiente de Peque... y del mercado"
+          "src": "FutbolFantasy",
+          "title": "Girona y Almería, tras Iker Losada (ABC de Sevilla)"
         }
       ],
       "source": "modelo+cuotas",
@@ -176,9 +176,9 @@
         "p2": 28
       },
       "marketProbs": {
-        "p1": 43,
+        "p1": 44,
         "px": 29,
-        "p2": 28
+        "p2": 27
       },
       "alt": "X",
       "advice": "doble",
@@ -260,16 +260,16 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "El Valencia aprieta por Tammy Abraham"
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Valencia - Espanyol"
         },
         {
-          "src": "Marca",
-          "title": "Pasó en Mestalla... un 17 de diciembre de 1980: otro título europeo del Valencia, el primero de un club español"
+          "src": "FutbolFantasy",
+          "title": "Convocatoria de Valencia disponible"
         },
         {
-          "src": "Marca",
-          "title": "Javi Guerra no viaja con el Valencia para jugar la Copa por la muerte de su abuelo Antonio"
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Valencia"
         }
       ],
       "source": "modelo+cuotas",
@@ -312,11 +312,11 @@
       "alt": "1",
       "advice": "doble",
       "confidence": 43,
-      "xgHome": 1.15,
+      "xgHome": 1.13,
       "xgAway": 1.55,
       "likelyScore": "1-1",
-      "over25": 51,
-      "btts": 55,
+      "over25": 50,
+      "btts": 54,
       "formHome": [
         "P",
         "G",
@@ -333,7 +333,7 @@
       ],
       "posHome": 12,
       "posAway": 8,
-      "reasoning": "Villarreal (8º) parte como favorito: se esperan 1.6 goles suyos por 1.2 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Aitor Fernández (Osasuna).",
+      "reasoning": "Villarreal (8º) parte como favorito: se esperan 1.6 goles suyos por 1.1 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Aitor Fernández (Osasuna).",
       "scorers": [
         {
           "player": "Ante Budimir",
@@ -372,6 +372,11 @@
           "reason": "Lesión: Lesión de gemelo — Baja hasta mediados de diciembre"
         },
         {
+          "team": "Osasuna",
+          "player": "Aimar Oroz",
+          "reason": "Lesión: Fiebre — Disponible para la jornada 17"
+        },
+        {
           "team": "Villarreal",
           "player": "Alassane Diatta",
           "reason": "Lesión: Rotura en los isquiotibiales — Baja hasta abril"
@@ -380,25 +385,20 @@
           "team": "Villarreal",
           "player": "Renato Veiga",
           "reason": "Lesión: Esguince de rodilla — Baja confirmada para la jornada 17"
-        },
-        {
-          "team": "Villarreal",
-          "player": "Tajon Buchanan",
-          "reason": "Lesión: Lesión en el bíceps femoral de la pierna derecha — Baja hasta principios de enero"
         }
       ],
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Arambarri, entre los objetivos de Osasuna (Diario de Navarra)"
+          "title": "Posibles alineaciones y previa fantasy del Osasuna - Villarreal"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Villarreal cierra la preparación de Osasuna sin sus cuatro lesionados"
+          "title": "Actualizada posible alineación de Osasuna"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Bretones, Moi Gómez y Del Castillo vuelven a la lista de Osasuna"
+          "src": "Marca",
+          "title": "Osasuna - Villarreal| Un partido para quitarse el dolor: previa, análisis, pronóstico y predicción"
         }
       ],
       "source": "modelo+cuotas",
@@ -412,8 +412,7 @@
         "sign": "1",
         "prob": 0.3,
         "value": 1.4999999999999998
-      },
-      "valuePick": true
+      }
     },
     {
       "n": 4,
@@ -423,25 +422,25 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 85,
-        "px": 9,
+        "p1": 84,
+        "px": 10,
         "p2": 6
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 83,
-        "px": 11,
+        "p1": 84,
+        "px": 10,
         "p2": 6
       },
       "marketProbs": {
-        "p1": 85,
-        "px": 9,
+        "p1": 84,
+        "px": 10,
         "p2": 6
       },
       "advice": "fijo",
-      "confidence": 85,
-      "xgHome": 3.53,
-      "xgAway": 1.02,
+      "confidence": 84,
+      "xgHome": 3.57,
+      "xgAway": 1.01,
       "likelyScore": "3-1",
       "over25": 83,
       "btts": 62,
@@ -461,14 +460,14 @@
       ],
       "posHome": 1,
       "posAway": 6,
-      "reasoning": "Barcelona (1º) parte como favorito: se esperan 3.5 goles suyos por 1.0 del rival; viene de 5G-0E-0P en sus últimos 5. Baja: Lamine Yamal (Barcelona).",
+      "reasoning": "Barcelona (1º) parte como favorito: se esperan 3.6 goles suyos por 1.0 del rival; viene de 5G-0E-0P en sus últimos 5. Baja: Lamine Yamal (Barcelona).",
       "scorers": [
         {
           "player": "Raphinha",
           "team": "Barcelona",
           "goals": 22,
           "perGame": 1.38,
-          "chance": 73,
+          "chance": 74,
           "tag": "racha",
           "recent": 7,
           "window": 6,
@@ -489,7 +488,7 @@
           "team": "Barcelona",
           "goals": 10,
           "perGame": 0,
-          "chance": 60,
+          "chance": 61,
           "tag": "racha",
           "recent": 3,
           "window": 6,
@@ -511,7 +510,7 @@
           "team": "Real Sociedad",
           "goals": 6,
           "perGame": 0.38,
-          "chance": 20,
+          "chance": 19,
           "recent": 2,
           "window": 6
         },
@@ -520,7 +519,7 @@
           "team": "Real Sociedad",
           "goals": 4,
           "perGame": 0.25,
-          "chance": 14,
+          "chance": 13,
           "recent": 2,
           "window": 6
         }
@@ -550,15 +549,15 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Nijstad confirma contactos con el Barcelona y se centra en recuperarse"
+          "title": "Posibles alineaciones y previa fantasy del Barcelona - Real Sociedad"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Barcelona - Real Sociedad"
+          "title": "Actualizada posible alineación de Barcelona"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Barcelona - Real Sociedad"
+          "title": "Ochieng se pierde la visita al Barcelona por un esguince de tobillo"
         }
       ],
       "source": "modelo+cuotas",
@@ -577,15 +576,15 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 59,
+        "p1": 60,
         "px": 23,
-        "p2": 18
+        "p2": 17
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 59,
-        "px": 25,
-        "p2": 16
+        "p1": 64,
+        "px": 23,
+        "p2": 13
       },
       "marketProbs": {
         "p1": 59,
@@ -593,12 +592,12 @@
         "p2": 18
       },
       "advice": "fijo",
-      "confidence": 59,
-      "xgHome": 1.71,
+      "confidence": 60,
+      "xgHome": 1.92,
       "xgAway": 0.77,
-      "likelyScore": "1-0",
-      "over25": 45,
-      "btts": 45,
+      "likelyScore": "2-0",
+      "over25": 50,
+      "btts": 47,
       "formHome": [
         "P",
         "G",
@@ -615,14 +614,14 @@
       ],
       "posHome": 14,
       "posAway": 20,
-      "reasoning": "Rayo (14º) parte como favorito: se esperan 1.7 goles suyos por 0.8 del rival; viene de 2G-0E-3P en sus últimos 5. Baja: Carlos Dotor (Málaga).",
+      "reasoning": "Rayo (14º) parte como favorito: se esperan 1.9 goles suyos por 0.8 del rival; viene de 2G-0E-3P en sus últimos 5. Baja: Carlos Dotor (Málaga).",
       "scorers": [
         {
           "player": "Sergio Camello",
           "team": "Rayo",
           "goals": 7,
           "perGame": 0.47,
-          "chance": 49,
+          "chance": 53,
           "tag": "sequia",
           "recent": 0,
           "window": 6,
@@ -633,8 +632,7 @@
           "team": "Rayo",
           "goals": 4,
           "perGame": 0.27,
-          "chance": 0,
-          "out": "Lesión — Disponible para la jornada 17",
+          "chance": 35,
           "recent": 1,
           "window": 6
         },
@@ -643,7 +641,7 @@
           "team": "Rayo",
           "goals": 4,
           "perGame": 0,
-          "chance": 69,
+          "chance": 73,
           "tag": "racha",
           "recent": 2,
           "window": 6,
@@ -695,16 +693,16 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "Beñat San José: \"El Rayo no ha especulado nunca\""
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Rayo - Málaga"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Óscar Valentín habla de su futuro, de la permanencia y del compromiso del Rayo con Vallecas"
         },
         {
           "src": "Marca",
           "title": "Beñat San José: \"El Rayo no ha especulado nunca\""
-        },
-        {
-          "src": "Marca",
-          "title": "Corona espera que el Málaga cierre fichajes pronto"
         }
       ],
       "source": "modelo+cuotas",
@@ -723,9 +721,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 25,
-        "px": 27,
-        "p2": 48
+        "p1": 26,
+        "px": 28,
+        "p2": 46
       },
       "pick": "2",
       "modelProbs": {
@@ -734,12 +732,12 @@
         "p2": 36
       },
       "marketProbs": {
-        "p1": 23,
+        "p1": 25,
         "px": 27,
-        "p2": 50
+        "p2": 48
       },
       "advice": "fijo",
-      "confidence": 48,
+      "confidence": 46,
       "xgHome": 1.19,
       "xgAway": 1.23,
       "likelyScore": "1-1",
@@ -761,7 +759,7 @@
       ],
       "posHome": 16,
       "posAway": 3,
-      "reasoning": "Las casas de apuestas ven más favorito a Atlético (48%) que nuestras estadísticas. Partido muy igualado: se esperan 1.2-1.2 goles y hay pocas diferencias entre los dos equipos. Baja: Álex Baena (Atlético).",
+      "reasoning": "Las casas de apuestas ven más favorito a Atlético (46%) que nuestras estadísticas. Partido muy igualado: se esperan 1.2-1.2 goles y hay pocas diferencias entre los dos equipos. Baja: Álex Baena (Atlético).",
       "scorers": [
         {
           "player": "Ferran Jutglà",
@@ -838,16 +836,16 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "El Celta Fortuna quiere pasar la Navidad fuera de descenso"
-        },
-        {
-          "src": "Marca",
-          "title": "El Celta Fortuna irá al mercado invernal"
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Celta - Atlético"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Celta sigue a Arnau Ortiz para verano (AS)"
+          "title": "Celta y Valencia preguntan por Lukaku (Yağız Sabuncuoğlu)"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "El Celta se ejercita sin Aspas, Cáceres ni Álvaro Núñez a dos días de recibir al Atlético"
         }
       ],
       "source": "modelo+cuotas",
@@ -858,10 +856,11 @@
       },
       "publicSrc": "lae",
       "surprise": {
-        "sign": "X",
-        "prob": 0.27,
-        "value": 1.35
-      }
+        "sign": "1",
+        "prob": 0.26,
+        "value": 2.3636363636363638
+      },
+      "valuePick": true
     },
     {
       "n": 7,
@@ -882,8 +881,8 @@
         "p2": 28
       },
       "marketProbs": {
-        "p1": 53,
-        "px": 26,
+        "p1": 54,
+        "px": 25,
         "p2": 21
       },
       "advice": "fijo",
@@ -909,7 +908,7 @@
       ],
       "posHome": 9,
       "posAway": 19,
-      "reasoning": "Las casas de apuestas ven más favorito a Alavés (52%) que nuestras estadísticas. Alavés (9º) parte como favorito: se esperan 1.4 goles suyos por 1.1 del rival; viene de 2G-3E-0P en sus últimos 5. Baja: Hugo Novoa (Alavés).",
+      "reasoning": "Las casas de apuestas ven más favorito a Alavés (52%) que nuestras estadísticas. Alavés (9º) parte como favorito: se esperan 1.4 goles suyos por 1.1 del rival; viene de 2G-3E-0P en sus últimos 5. Baja: Ander Guevara (Alavés).",
       "scorers": [
         {
           "player": "Lucas Boyé",
@@ -956,6 +955,11 @@
       "absences": [
         {
           "team": "Alavés",
+          "player": "Ander Guevara",
+          "reason": "Lesión: Fractura de arco cigomático — Baja confirmada para la jornada 17"
+        },
+        {
+          "team": "Alavés",
           "player": "Hugo Novoa",
           "reason": "Lesión: Rotura de ligamento lateral interno — Baja confirmada para la jornada 17"
         },
@@ -968,21 +972,20 @@
           "team": "Alavés",
           "player": "Lucas Boyé",
           "reason": "Lesión: Lesión en el aductor — Duda para la jornada 17"
-        },
-        {
-          "team": "Elche",
-          "player": "Thomas Lemar",
-          "reason": "Lesión: Rotura en los isquiotibiales — Baja confirmada para la jornada 17"
         }
       ],
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "El Alavés busca un central y un extremo para enero"
+          "title": "Posibles alineaciones y previa fantasy del Alavés - Elche"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Sevilla, a once cambios de repetir la alineación de Elche"
+          "title": "El Alavés se ejercita sin Guevara ni Novoa y sigue pendiente de Boyé"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Alavés - Elche"
         }
       ],
       "source": "modelo+cuotas",
@@ -1007,26 +1010,26 @@
       "league": "laliga",
       "probs": {
         "p1": 10,
-        "px": 16,
-        "p2": 74
+        "px": 15,
+        "p2": 75
       },
       "pick": "2",
       "modelProbs": {
         "p1": 18,
-        "px": 25,
-        "p2": 57
+        "px": 24,
+        "p2": 58
       },
       "marketProbs": {
-        "p1": 9,
+        "p1": 8,
         "px": 14,
-        "p2": 77
+        "p2": 78
       },
       "advice": "fijo",
-      "confidence": 74,
+      "confidence": 75,
       "xgHome": 0.93,
-      "xgAway": 1.82,
+      "xgAway": 1.87,
       "likelyScore": "1-1",
-      "over25": 52,
+      "over25": 53,
       "btts": 52,
       "formHome": [
         "E",
@@ -1044,7 +1047,7 @@
       ],
       "posHome": 11,
       "posAway": 2,
-      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (74%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 1.8 goles suyos por 0.9 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Noé Carrillo (Deportivo).",
+      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (75%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 1.9 goles suyos por 0.9 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Noé Carrillo (Deportivo).",
       "scorers": [
         {
           "player": "Pierre-Emerick Aubameyang",
@@ -1071,7 +1074,7 @@
           "team": "Real Madrid",
           "goals": 15,
           "perGame": 0.88,
-          "chance": 46,
+          "chance": 47,
           "recent": 2,
           "window": 6
         },
@@ -1080,7 +1083,7 @@
           "team": "Real Madrid",
           "goals": 5,
           "perGame": 0.29,
-          "chance": 21,
+          "chance": 22,
           "tag": "racha",
           "recent": 2,
           "window": 6,
@@ -1091,10 +1094,11 @@
           "team": "Real Madrid",
           "goals": 3,
           "perGame": 0,
-          "chance": 0,
-          "out": "Lesión — Disponible para la jornada 17",
+          "chance": 24,
+          "tag": "racha",
           "recent": 2,
-          "window": 6
+          "window": 6,
+          "note": "en racha: 2 goles en sus últimos 5 partidos"
         },
         {
           "player": "Yan Diomande",
@@ -1132,16 +1136,16 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "¡De 1.30 a 5.00! Sportium revaloriza el triunfo del Real Madrid ante el Deportivo"
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Deportivo - Real Madrid"
         },
         {
-          "src": "Marca",
-          "title": "Athletic-Deportivo: los octavos de final devuelven la Copa a San Mamés"
+          "src": "FutbolFantasy",
+          "title": "El Besiktas baraja a Lukébakio como alternativa a Antony (Estadio Deportivo)"
         },
         {
-          "src": "Marca",
-          "title": "Máster Periodismo Deportivo MARCA"
+          "src": "FutbolFantasy",
+          "title": "Theate sigue en la agenda del Atlético (Mundo Deportivo)"
         }
       ],
       "source": "modelo+cuotas",
@@ -1199,9 +1203,14 @@
       ],
       "posHome": 6,
       "posAway": 4,
-      "reasoning": "Las casas de apuestas ven más probable el 2 (37%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.1-1.0 goles y hay pocas diferencias entre los dos equipos. Baja: David González (Burgos).",
+      "reasoning": "Las casas de apuestas ven más probable el 2 (37%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.1-1.0 goles y hay pocas diferencias entre los dos equipos. Baja: Grego Sierra (Burgos).",
       "scorers": [],
       "absences": [
+        {
+          "team": "Burgos",
+          "player": "Grego Sierra",
+          "reason": "Lesión: Molestias en el abductor — Baja para la jornada 19"
+        },
         {
           "team": "Burgos",
           "player": "David González",
@@ -1209,13 +1218,8 @@
         },
         {
           "team": "Burgos",
-          "player": "Grego Sierra",
-          "reason": "Lesión: Lesión en el abductor — Duda para la jornada 19"
-        },
-        {
-          "team": "Burgos",
           "player": "Saúl del Cerro",
-          "reason": "Lesión: Golpe en la cara — Duda para la jornada 19"
+          "reason": "Lesión: Golpe en la cara — Disponible para la jornada 19"
         },
         {
           "team": "Girona",
@@ -1225,8 +1229,8 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "Un punto que no le cambia la vida a Granada y Girona"
+          "src": "FutbolFantasy",
+          "title": "Girona y Almería, tras Iker Losada (ABC de Sevilla)"
         }
       ],
       "source": "modelo+cuotas",
@@ -1256,9 +1260,9 @@
         "p2": 17
       },
       "marketProbs": {
-        "p1": 66,
+        "p1": 67,
         "px": 20,
-        "p2": 14
+        "p2": 13
       },
       "advice": "fijo",
       "confidence": 65,
@@ -1350,8 +1354,8 @@
       "league": "laliga2",
       "probs": {
         "p1": 27,
-        "px": 27,
-        "p2": 46
+        "px": 28,
+        "p2": 45
       },
       "pick": "2",
       "modelProbs": {
@@ -1360,12 +1364,12 @@
         "p2": 47
       },
       "marketProbs": {
-        "p1": 27,
+        "p1": 28,
         "px": 27,
-        "p2": 46
+        "p2": 45
       },
       "advice": "fijo",
-      "confidence": 46,
+      "confidence": 45,
       "xgHome": 0.98,
       "xgAway": 1.46,
       "likelyScore": "1-1",
@@ -1443,8 +1447,8 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 46,
-        "px": 29,
+        "p1": 47,
+        "px": 28,
         "p2": 25
       },
       "pick": "1",
@@ -1455,11 +1459,11 @@
       },
       "marketProbs": {
         "p1": 49,
-        "px": 28,
-        "p2": 23
+        "px": 27,
+        "p2": 24
       },
       "advice": "fijo",
-      "confidence": 46,
+      "confidence": 47,
       "xgHome": 0.94,
       "xgAway": 0.91,
       "likelyScore": "0-0",
@@ -1481,7 +1485,7 @@
       ],
       "posHome": 14,
       "posAway": 9,
-      "reasoning": "Las casas de apuestas ven más probable el 1 (46%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 0.9-0.9 goles y hay pocas diferencias entre los dos equipos. Baja: Enrique Clemente (Las Palmas).",
+      "reasoning": "Las casas de apuestas ven más probable el 1 (47%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 0.9-0.9 goles y hay pocas diferencias entre los dos equipos. Baja: Enrique Clemente (Las Palmas).",
       "scorers": [
         {
           "player": "Jefté Betancor",
@@ -1503,18 +1507,18 @@
         },
         {
           "team": "Las Palmas",
+          "player": "Taisei Miyashiro",
+          "reason": "Lesión: Esguince de tobillo — Baja hasta principios de enero"
+        },
+        {
+          "team": "Las Palmas",
           "player": "José Antonio Caro",
           "reason": "Lesión: Rotura en los isquiotibiales — Baja para la jornada 19"
         },
         {
           "team": "Las Palmas",
-          "player": "Taisei Miyashiro",
-          "reason": "Lesión: Esguince de tobillo — Duda para la jornada 19"
-        },
-        {
-          "team": "Las Palmas",
           "player": "Edward Cedeño",
-          "reason": "Lesión: Rotura del tendón del recto femoral derecho — Duda para la jornada 19"
+          "reason": "Lesión: Rotura del tendón del recto femoral derecho — Baja para la jornada 19"
         }
       ],
       "news": [
@@ -1558,8 +1562,8 @@
         "p2": 22
       },
       "marketProbs": {
-        "p1": 47,
-        "px": 29,
+        "p1": 48,
+        "px": 28,
         "p2": 24
       },
       "advice": "fijo",
@@ -1608,7 +1612,7 @@
         {
           "team": "Leganés",
           "player": "Álvaro Morata",
-          "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta enero"
+          "reason": "Lesión: Rotura en los isquiotibiales — Baja para la jornada 19"
         },
         {
           "team": "Leganés",
@@ -1647,9 +1651,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 42,
+        "p1": 41,
         "px": 30,
-        "p2": 28
+        "p2": 29
       },
       "pick": "1",
       "modelProbs": {
@@ -1658,13 +1662,13 @@
         "p2": 30
       },
       "marketProbs": {
-        "p1": 42,
+        "p1": 41,
         "px": 30,
-        "p2": 28
+        "p2": 29
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 42,
+      "confidence": 41,
       "xgHome": 1.43,
       "xgAway": 1.19,
       "likelyScore": "1-1",
@@ -1740,8 +1744,8 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "2",
-        "prob": 0.28,
-        "value": 1.1666666666666667
+        "prob": 0.29,
+        "value": 1.2083333333333333
       }
     }
   ],
@@ -1754,10 +1758,10 @@
     "priced": true,
     "dist": {
       "h": [
-        0.216,
+        0.215,
         0.331,
         0.254,
-        0.2
+        0.201
       ],
       "a": [
         0.338,
@@ -1787,17 +1791,17 @@
       "1"
     ],
     "expectedHits": 7.5,
-    "pAll": 0.010719,
+    "pAll": 0.010209,
     "surprises": []
   },
   "ticketValue": {
     "signs": [
       "1",
       "2",
-      "1",
-      "1",
-      "1",
       "2",
+      "1",
+      "1",
+      "1",
       "1",
       "2",
       "2",
@@ -1807,11 +1811,11 @@
       "1",
       "1"
     ],
-    "expectedHits": 7,
-    "pAll": 0.002858,
+    "expectedHits": 6.9,
+    "pAll": 0.002254,
     "surprises": [
       2,
-      3,
+      6,
       11
     ]
   },
@@ -1821,10 +1825,10 @@
     "twos": 5
   },
   "expectedHits": 7.5,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 85%) y DEPORTIVO-R.MADRID (2, 74%). Lo más abierto: BURGOS-GIRONA (37%) y TENERIFE-R.OVIEDO (42%).",
-  "confidence": 54,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 84%) y DEPORTIVO-R.MADRID (2, 75%). Lo más abierto: BURGOS-GIRONA (37%) y TENERIFE-R.OVIEDO (41%).",
+  "confidence": 53,
   "columns": 16,
-  "generatedAt": "2026-12-18T12:49:20.057Z",
+  "generatedAt": "2026-12-18T22:00:26.026Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
