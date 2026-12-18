@@ -165,9 +165,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 44,
+        "p1": 43,
         "px": 29,
-        "p2": 27
+        "p2": 28
       },
       "pick": "1",
       "modelProbs": {
@@ -182,7 +182,7 @@
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 44,
+      "confidence": 43,
       "xgHome": 1.19,
       "xgAway": 0.98,
       "likelyScore": "1-1",
@@ -281,8 +281,8 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "2",
-        "prob": 0.27,
-        "value": 1.6875
+        "prob": 0.28,
+        "value": 1.7500000000000002
       },
       "valuePick": true
     },
@@ -305,9 +305,9 @@
         "p2": 46
       },
       "marketProbs": {
-        "p1": 30,
+        "p1": 31,
         "px": 27,
-        "p2": 43
+        "p2": 42
       },
       "alt": "1",
       "advice": "doble",
@@ -387,16 +387,7 @@
           "reason": "Lesión: Fiebre — Disponible para la jornada 17"
         }
       ],
-      "news": [
-        {
-          "src": "FutbolFantasy",
-          "title": "Osasuna se recupera en el gimnasio con cuatro jugadores al margen"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Villarreal"
-        }
-      ],
+      "news": [],
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 22,
@@ -547,10 +538,6 @@
         {
           "src": "FutbolFantasy",
           "title": "Barcelona - Real Sociedad"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Real Sociedad"
         },
         {
           "src": "FutbolFantasy",
@@ -833,16 +820,16 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "El Celta Fortuna quiere pasar la Navidad fuera de descenso"
-        },
-        {
-          "src": "Marca",
-          "title": "El Celta Fortuna irá al mercado invernal"
+          "src": "FutbolFantasy",
+          "title": "El Celta sigue a Arnau Ortiz para verano (AS)"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Celta sigue a Arnau Ortiz para verano (AS)"
+          "title": "Javi Rodríguez habla de su espalda, la racha del Celta, Giráldez, Radu, Aspas y el Atlético"
+        },
+        {
+          "src": "Marca",
+          "title": "El Celta Fortuna quiere pasar la Navidad fuera de descenso"
         }
       ],
       "source": "modelo+cuotas",
@@ -1011,9 +998,9 @@
         "p2": 57
       },
       "marketProbs": {
-        "p1": 9,
+        "p1": 8,
         "px": 14,
-        "p2": 77
+        "p2": 78
       },
       "advice": "fijo",
       "confidence": 74,
@@ -1130,12 +1117,12 @@
           "title": "Máster Periodismo Deportivo MARCA"
         },
         {
-          "src": "Marca",
-          "title": "Máster Periodismo Deportivo MARCA"
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Deportivo"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Deportivo"
+          "title": "Posibles alineaciones y previa fantasy del Deportivo - Real Madrid"
         }
       ],
       "source": "modelo+cuotas",
@@ -1545,8 +1532,8 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 47,
-        "px": 29,
+        "p1": 48,
+        "px": 28,
         "p2": 24
       },
       "pick": "1",
@@ -1561,7 +1548,7 @@
         "p2": 24
       },
       "advice": "fijo",
-      "confidence": 47,
+      "confidence": 48,
       "xgHome": 1.43,
       "xgAway": 0.89,
       "likelyScore": "1-1",
@@ -1766,7 +1753,7 @@
         0.2
       ],
       "a": [
-        0.337,
+        0.338,
         0.367,
         0.199,
         0.097
@@ -1793,7 +1780,7 @@
       "1"
     ],
     "expectedHits": 7.5,
-    "pAll": 0.010739,
+    "pAll": 0.010719,
     "surprises": []
   },
   "ticketValue": {
@@ -1814,7 +1801,7 @@
       "1"
     ],
     "expectedHits": 7,
-    "pAll": 0.002699,
+    "pAll": 0.002858,
     "surprises": [
       2,
       3,
@@ -1830,7 +1817,7 @@
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 85%) y DEPORTIVO-R.MADRID (2, 74%). Lo más abierto: BURGOS-GIRONA (37%) y TENERIFE-R.OVIEDO (42%).",
   "confidence": 54,
   "columns": 16,
-  "generatedAt": "2026-12-17T23:39:02.031Z",
+  "generatedAt": "2026-12-18T05:26:24.313Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
