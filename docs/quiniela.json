@@ -137,16 +137,16 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Sevilla - Racing"
+          "src": "Marca",
+          "title": "El Sevilla recupera a Agoumé, Isaac y Kike Salas para recibir al Racing"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Convocatoria de Sevilla disponible"
+          "src": "Marca",
+          "title": "El alcalde de Sevilla abre la puerta a que Betis y Sevilla compartan La Cartuja"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Girona y Almería, tras Iker Losada (ABC de Sevilla)"
+          "src": "Marca",
+          "title": "El Sevilla confirma los peores presagios con Peque"
         }
       ],
       "source": "modelo+cuotas",
@@ -165,9 +165,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 43,
+        "p1": 44,
         "px": 29,
-        "p2": 28
+        "p2": 27
       },
       "pick": "1",
       "modelProbs": {
@@ -182,7 +182,7 @@
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 43,
+      "confidence": 44,
       "xgHome": 1.25,
       "xgAway": 0.98,
       "likelyScore": "1-1",
@@ -260,16 +260,16 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Valencia - Espanyol"
+          "src": "Marca",
+          "title": "El Valencia anuncia el acuerdo con Acciona para la venta de los terrenos de Mestalla"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Convocatoria de Valencia disponible"
+          "src": "Marca",
+          "title": "El Valencia aprieta por Tammy Abraham"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Valencia"
+          "src": "Marca",
+          "title": "Pasó en Mestalla... un 17 de diciembre de 1980: otro título europeo del Valencia, el primero de un club español"
         }
       ],
       "source": "modelo+cuotas",
@@ -281,10 +281,9 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "2",
-        "prob": 0.28,
-        "value": 1.7500000000000002
-      },
-      "valuePick": true
+        "prob": 0.27,
+        "value": 1.6875
+      }
     },
     {
       "n": 3,
@@ -389,12 +388,12 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Osasuna - Villarreal"
+          "src": "Marca",
+          "title": "Osasuna - Villarreal| Un partido para quitarse el dolor: previa, análisis, pronóstico y predicción"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Osasuna"
+          "title": "Posibles alineaciones y previa fantasy del Osasuna - Villarreal"
         },
         {
           "src": "Marca",
@@ -412,7 +411,8 @@
         "sign": "1",
         "prob": 0.3,
         "value": 1.4999999999999998
-      }
+      },
+      "valuePick": true
     },
     {
       "n": 4,
@@ -548,16 +548,16 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Barcelona - Real Sociedad"
+          "src": "Marca",
+          "title": "Barcelona - Virtus Bologna en directo | Resumen, resultado y estadísticas del partido de la Euroliga"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Barcelona"
+          "src": "Marca",
+          "title": "Matarazzo recupera a Soler y Guedes para visitar al Barcelona, pero pierde a Ochieng"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Ochieng se pierde la visita al Barcelona por un esguince de tobillo"
+          "src": "Marca",
+          "title": "Barcelona - Virtus Bologna en directo | Resumen, resultado y estadísticas del partido de la Euroliga"
         }
       ],
       "source": "modelo+cuotas",
@@ -693,16 +693,16 @@
       ],
       "news": [
         {
+          "src": "Marca",
+          "title": "Beñat San José: \"El Rayo no ha especulado nunca\""
+        },
+        {
           "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Rayo - Málaga"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Óscar Valentín habla de su futuro, de la permanencia y del compromiso del Rayo con Vallecas"
-        },
-        {
           "src": "Marca",
-          "title": "Beñat San José: \"El Rayo no ha especulado nunca\""
+          "title": "Corona espera que el Málaga cierre fichajes pronto"
         }
       ],
       "source": "modelo+cuotas",
@@ -836,16 +836,16 @@
       ],
       "news": [
         {
+          "src": "Marca",
+          "title": "El Celta Fortuna quiere pasar la Navidad fuera de descenso"
+        },
+        {
+          "src": "Marca",
+          "title": "El Celta Fortuna irá al mercado invernal"
+        },
+        {
           "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Celta - Atlético"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Celta y Valencia preguntan por Lukaku (Yağız Sabuncuoğlu)"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "El Celta se ejercita sin Aspas, Cáceres ni Álvaro Núñez a dos días de recibir al Atlético"
         }
       ],
       "source": "modelo+cuotas",
@@ -985,7 +985,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Alavés - Elche"
+          "title": "Quique explica qué sintió Hugo Novoa y habla de Aleñá, Miguel Rodríguez, Xanet y la competencia en el Alavés"
         }
       ],
       "source": "modelo+cuotas",
@@ -1136,16 +1136,16 @@
       ],
       "news": [
         {
+          "src": "Marca",
+          "title": "Máster Periodismo Deportivo MARCA"
+        },
+        {
+          "src": "Marca",
+          "title": "Máster Periodismo Deportivo MARCA"
+        },
+        {
           "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Deportivo - Real Madrid"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "El Besiktas baraja a Lukébakio como alternativa a Antony (Estadio Deportivo)"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Theate sigue en la agenda del Atlético (Mundo Deportivo)"
         }
       ],
       "source": "modelo+cuotas",
@@ -1330,7 +1330,7 @@
         },
         {
           "src": "Marca",
-          "title": "Nueva demostración de poderío del Castellón que se consolida como líder intratable"
+          "title": "Manu Lama y Gumbau, los pilares del Granada"
         },
         {
           "src": "Marca",
@@ -1447,9 +1447,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 47,
+        "p1": 48,
         "px": 28,
-        "p2": 25
+        "p2": 24
       },
       "pick": "1",
       "modelProbs": {
@@ -1458,12 +1458,12 @@
         "p2": 32
       },
       "marketProbs": {
-        "p1": 49,
+        "p1": 50,
         "px": 27,
-        "p2": 24
+        "p2": 23
       },
       "advice": "fijo",
-      "confidence": 47,
+      "confidence": 48,
       "xgHome": 0.94,
       "xgAway": 0.91,
       "likelyScore": "0-0",
@@ -1485,7 +1485,7 @@
       ],
       "posHome": 14,
       "posAway": 9,
-      "reasoning": "Las casas de apuestas ven más probable el 1 (47%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 0.9-0.9 goles y hay pocas diferencias entre los dos equipos. Baja: Enrique Clemente (Las Palmas).",
+      "reasoning": "Las casas de apuestas ven más probable el 1 (48%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 0.9-0.9 goles y hay pocas diferencias entre los dos equipos. Baja: Enrique Clemente (Las Palmas).",
       "scorers": [
         {
           "player": "Jefté Betancor",
@@ -1562,8 +1562,8 @@
         "p2": 22
       },
       "marketProbs": {
-        "p1": 48,
-        "px": 28,
+        "p1": 47,
+        "px": 29,
         "p2": 24
       },
       "advice": "fijo",
@@ -1791,14 +1791,14 @@
       "1"
     ],
     "expectedHits": 7.5,
-    "pAll": 0.010209,
+    "pAll": 0.010668,
     "surprises": []
   },
   "ticketValue": {
     "signs": [
       "1",
-      "2",
-      "2",
+      "1",
+      "1",
       "1",
       "1",
       "1",
@@ -1811,10 +1811,10 @@
       "1",
       "1"
     ],
-    "expectedHits": 6.9,
-    "pAll": 0.002254,
+    "expectedHits": 7,
+    "pAll": 0.002524,
     "surprises": [
-      2,
+      3,
       6,
       11
     ]
@@ -1826,9 +1826,9 @@
   },
   "expectedHits": 7.5,
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 84%) y DEPORTIVO-R.MADRID (2, 75%). Lo más abierto: BURGOS-GIRONA (37%) y TENERIFE-R.OVIEDO (41%).",
-  "confidence": 53,
+  "confidence": 54,
   "columns": 16,
-  "generatedAt": "2026-12-18T22:00:26.026Z",
+  "generatedAt": "2026-12-19T01:20:07.298Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
