@@ -9,9 +9,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 61,
-        "px": 21,
-        "p2": 18
+        "p1": 64,
+        "px": 20,
+        "p2": 16
       },
       "pick": "1",
       "modelProbs": {
@@ -20,12 +20,12 @@
         "p2": 22
       },
       "marketProbs": {
-        "p1": 63,
-        "px": 20,
-        "p2": 17
+        "p1": 66,
+        "px": 19,
+        "p2": 15
       },
       "advice": "fijo",
-      "confidence": 61,
+      "confidence": 64,
       "xgHome": 2.13,
       "xgAway": 1.28,
       "likelyScore": "1-1",
@@ -47,7 +47,7 @@
       ],
       "posHome": 5,
       "posAway": 10,
-      "reasoning": "Sevilla (5º) parte como favorito: se esperan 2.1 goles suyos por 1.3 del rival; viene de 2G-3E-0P en sus últimos 5. Baja: Álvaro Mantilla (Racing).",
+      "reasoning": "Las casas de apuestas ven más favorito a Sevilla (64%) que nuestras estadísticas. Sevilla (5º) parte como favorito: se esperan 2.1 goles suyos por 1.3 del rival; viene de 2G-3E-0P en sus últimos 5. Baja: Álvaro Mantilla (Racing).",
       "scorers": [
         {
           "player": "Isaac Romero",
@@ -151,9 +151,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 67,
-        "px": 21,
-        "p2": 12
+        "p1": 69,
+        "px": 20,
+        "p2": 11
       },
       "publicSrc": "lae"
     },
@@ -165,9 +165,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 44,
+        "p1": 43,
         "px": 29,
-        "p2": 27
+        "p2": 28
       },
       "pick": "1",
       "modelProbs": {
@@ -182,7 +182,7 @@
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 44,
+      "confidence": 43,
       "xgHome": 1.25,
       "xgAway": 0.98,
       "likelyScore": "1-1",
@@ -261,15 +261,15 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Valencia - Espanyol | Mestalla no está para una novena: previa, análisis, pronóstico y predicción"
+        },
+        {
+          "src": "Marca",
           "title": "El Valencia anuncia el acuerdo con Acciona para la venta de los terrenos de Mestalla"
         },
         {
           "src": "Marca",
           "title": "El Valencia aprieta por Tammy Abraham"
-        },
-        {
-          "src": "Marca",
-          "title": "Pasó en Mestalla... un 17 de diciembre de 1980: otro título europeo del Valencia, el primero de un club español"
         }
       ],
       "source": "modelo+cuotas",
@@ -281,9 +281,10 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "2",
-        "prob": 0.27,
-        "value": 1.6875
-      }
+        "prob": 0.28,
+        "value": 1.7500000000000002
+      },
+      "valuePick": true
     },
     {
       "n": 3,
@@ -294,8 +295,8 @@
       "league": "laliga",
       "probs": {
         "p1": 30,
-        "px": 27,
-        "p2": 43
+        "px": 26,
+        "p2": 44
       },
       "pick": "2",
       "modelProbs": {
@@ -305,12 +306,12 @@
       },
       "marketProbs": {
         "p1": 30,
-        "px": 27,
-        "p2": 43
+        "px": 26,
+        "p2": 44
       },
       "alt": "1",
       "advice": "doble",
-      "confidence": 43,
+      "confidence": 44,
       "xgHome": 1.13,
       "xgAway": 1.55,
       "likelyScore": "1-1",
@@ -392,27 +393,26 @@
           "title": "Osasuna - Villarreal| Un partido para quitarse el dolor: previa, análisis, pronóstico y predicción"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Osasuna - Villarreal"
+          "src": "Marca",
+          "title": "La despedida triunfa de Anai Morales: rumbo a Primera con Osasuna tras triunfar en Las Gaunas"
         },
         {
           "src": "Marca",
-          "title": "Osasuna - Villarreal| Un partido para quitarse el dolor: previa, análisis, pronóstico y predicción"
+          "title": "La despedida triunfa de Anai Morales: rumbo a Primera con Osasuna tras triunfar en Las Gaunas"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 20,
-        "px": 31,
-        "p2": 49
+        "px": 30,
+        "p2": 50
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "1",
         "prob": 0.3,
         "value": 1.4999999999999998
-      },
-      "valuePick": true
+      }
     },
     {
       "n": 4,
@@ -422,9 +422,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 84,
-        "px": 10,
-        "p2": 6
+        "p1": 82,
+        "px": 11,
+        "p2": 7
       },
       "pick": "1",
       "modelProbs": {
@@ -433,12 +433,12 @@
         "p2": 6
       },
       "marketProbs": {
-        "p1": 84,
-        "px": 10,
-        "p2": 6
+        "p1": 82,
+        "px": 11,
+        "p2": 7
       },
       "advice": "fijo",
-      "confidence": 84,
+      "confidence": 82,
       "xgHome": 3.57,
       "xgAway": 1.01,
       "likelyScore": "3-1",
@@ -549,22 +549,22 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Barcelona - Virtus Bologna en directo | Resumen, resultado y estadísticas del partido de la Euroliga"
-        },
-        {
-          "src": "Marca",
           "title": "Matarazzo recupera a Soler y Guedes para visitar al Barcelona, pero pierde a Ochieng"
         },
         {
-          "src": "Marca",
-          "title": "Barcelona - Virtus Bologna en directo | Resumen, resultado y estadísticas del partido de la Euroliga"
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Barcelona - Real Sociedad"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Barcelona"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 88,
-        "px": 7,
-        "p2": 5
+        "p1": 90,
+        "px": 6,
+        "p2": 4
       },
       "publicSrc": "lae"
     },
@@ -576,8 +576,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 60,
-        "px": 23,
+        "p1": 61,
+        "px": 22,
         "p2": 17
       },
       "pick": "1",
@@ -587,12 +587,12 @@
         "p2": 13
       },
       "marketProbs": {
-        "p1": 59,
-        "px": 23,
+        "p1": 60,
+        "px": 22,
         "p2": 18
       },
       "advice": "fijo",
-      "confidence": 60,
+      "confidence": 61,
       "xgHome": 1.92,
       "xgAway": 0.77,
       "likelyScore": "2-0",
@@ -707,9 +707,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 74,
-        "px": 15,
-        "p2": 11
+        "p1": 76,
+        "px": 14,
+        "p2": 10
       },
       "publicSrc": "lae"
     },
@@ -721,9 +721,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 26,
+        "p1": 27,
         "px": 28,
-        "p2": 46
+        "p2": 45
       },
       "pick": "2",
       "modelProbs": {
@@ -732,12 +732,12 @@
         "p2": 36
       },
       "marketProbs": {
-        "p1": 25,
-        "px": 27,
-        "p2": 48
+        "p1": 26,
+        "px": 28,
+        "p2": 46
       },
       "advice": "fijo",
-      "confidence": 46,
+      "confidence": 45,
       "xgHome": 1.19,
       "xgAway": 1.23,
       "likelyScore": "1-1",
@@ -759,7 +759,7 @@
       ],
       "posHome": 16,
       "posAway": 3,
-      "reasoning": "Las casas de apuestas ven más favorito a Atlético (46%) que nuestras estadísticas. Partido muy igualado: se esperan 1.2-1.2 goles y hay pocas diferencias entre los dos equipos. Baja: Álex Baena (Atlético).",
+      "reasoning": "Las casas de apuestas ven más favorito a Atlético (45%) que nuestras estadísticas. Partido muy igualado: se esperan 1.2-1.2 goles y hay pocas diferencias entre los dos equipos. Baja: Álex Baena (Atlético).",
       "scorers": [
         {
           "player": "Ferran Jutglà",
@@ -851,14 +851,14 @@
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 11,
-        "px": 20,
-        "p2": 69
+        "px": 19,
+        "p2": 70
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "1",
-        "prob": 0.26,
-        "value": 2.3636363636363638
+        "prob": 0.27,
+        "value": 2.4545454545454546
       },
       "valuePick": true
     },
@@ -881,8 +881,8 @@
         "p2": 28
       },
       "marketProbs": {
-        "p1": 54,
-        "px": 25,
+        "p1": 53,
+        "px": 26,
         "p2": 21
       },
       "advice": "fijo",
@@ -981,24 +981,24 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Alavés se ejercita sin Guevara ni Novoa y sigue pendiente de Boyé"
+          "title": "Quique explica qué sintió Hugo Novoa y habla de Aleñá, Miguel Rodríguez, Xanet y la competencia en el Alavés"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Quique explica qué sintió Hugo Novoa y habla de Aleñá, Miguel Rodríguez, Xanet y la competencia en el Alavés"
+          "title": "Posibles alineaciones y previa fantasy del Alavés - Elche"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 67,
-        "px": 23,
-        "p2": 10
+        "p1": 69,
+        "px": 22,
+        "p2": 9
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "X",
         "prob": 0.26,
-        "value": 1.1304347826086956
+        "value": 1.1818181818181819
       }
     },
     {
@@ -1020,8 +1020,8 @@
         "p2": 58
       },
       "marketProbs": {
-        "p1": 8,
-        "px": 14,
+        "p1": 9,
+        "px": 13,
         "p2": 78
       },
       "advice": "fijo",
@@ -1150,9 +1150,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 7,
-        "px": 8,
-        "p2": 85
+        "p1": 6,
+        "px": 7,
+        "p2": 87
       },
       "publicSrc": "lae"
     },
@@ -1330,18 +1330,18 @@
         },
         {
           "src": "Marca",
-          "title": "Manu Lama y Gumbau, los pilares del Granada"
+          "title": "Granada-Athletic | Todo un camino por hacer: previa y análisis"
         },
         {
           "src": "Marca",
-          "title": "Granada-Athletic | Todo un camino por hacer: previa y análisis"
+          "title": "Manu Lama y Gumbau, los pilares del Granada"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 70,
-        "px": 19,
-        "p2": 11
+        "p1": 74,
+        "px": 17,
+        "p2": 9
       },
       "publicSrc": "lae"
     },
@@ -1353,9 +1353,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 27,
+        "p1": 28,
         "px": 28,
-        "p2": 45
+        "p2": 44
       },
       "pick": "2",
       "modelProbs": {
@@ -1365,11 +1365,11 @@
       },
       "marketProbs": {
         "p1": 28,
-        "px": 27,
-        "p2": 45
+        "px": 28,
+        "p2": 44
       },
       "advice": "fijo",
-      "confidence": 45,
+      "confidence": 44,
       "xgHome": 0.98,
       "xgAway": 1.46,
       "likelyScore": "1-1",
@@ -1427,15 +1427,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 15,
+        "p1": 14,
         "px": 23,
-        "p2": 62
+        "p2": 63
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "1",
-        "prob": 0.27,
-        "value": 1.8000000000000003
+        "prob": 0.28,
+        "value": 2
       },
       "valuePick": true
     },
@@ -1538,8 +1538,8 @@
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 30,
-        "px": 36,
-        "p2": 34
+        "px": 37,
+        "p2": 33
       },
       "publicSrc": "lae"
     },
@@ -1637,11 +1637,16 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 62,
-        "px": 26,
+        "p1": 63,
+        "px": 25,
         "p2": 12
       },
-      "publicSrc": "lae"
+      "publicSrc": "lae",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.28,
+        "value": 1.12
+      }
     },
     {
       "n": 14,
@@ -1758,8 +1763,8 @@
     "priced": true,
     "dist": {
       "h": [
-        0.215,
-        0.331,
+        0.214,
+        0.33,
         0.254,
         0.201
       ],
@@ -1791,14 +1796,14 @@
       "1"
     ],
     "expectedHits": 7.5,
-    "pAll": 0.010668,
+    "pAll": 0.010626,
     "surprises": []
   },
   "ticketValue": {
     "signs": [
       "1",
-      "1",
-      "1",
+      "2",
+      "2",
       "1",
       "1",
       "1",
@@ -1812,9 +1817,9 @@
       "1"
     ],
     "expectedHits": 7,
-    "pAll": 0.002524,
+    "pAll": 0.002642,
     "surprises": [
-      3,
+      2,
       6,
       11
     ]
@@ -1825,10 +1830,10 @@
     "twos": 5
   },
   "expectedHits": 7.5,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 84%) y DEPORTIVO-R.MADRID (2, 75%). Lo más abierto: BURGOS-GIRONA (37%) y TENERIFE-R.OVIEDO (41%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 9 unos, 0 equis y 5 doses. Lo más claro: BARCELONA-R.SOCIEDAD (1, 82%) y DEPORTIVO-R.MADRID (2, 75%). Lo más abierto: BURGOS-GIRONA (37%) y TENERIFE-R.OVIEDO (41%).",
   "confidence": 54,
   "columns": 16,
-  "generatedAt": "2026-12-19T01:20:07.298Z",
+  "generatedAt": "2026-12-19T07:57:07.538Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
