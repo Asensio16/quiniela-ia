@@ -500,14 +500,14 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 40,
+        "p1": 39,
         "px": 26,
-        "p2": 34
+        "p2": 35
       },
       "pick": "1",
       "alt": "2",
       "advice": "doble",
-      "confidence": 40,
+      "confidence": 39,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -519,22 +519,22 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 40,
+        "p1": 39,
         "px": 26,
-        "p2": 34
+        "p2": 35
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ST.JOHNSTONE (40%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ST.JOHNSTONE (39%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 48,
+        "p1": 47,
         "px": 16,
-        "p2": 36
+        "p2": 37
       },
       "publicSrc": "estimado",
       "surprise": {
         "sign": "X",
         "prob": 0.26,
-        "value": 1.6073402432414294
+        "value": 1.6043044274140847
       }
     },
     {
@@ -544,13 +544,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 11,
+        "p1": 12,
         "px": 16,
-        "p2": 73
+        "p2": 72
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 73,
+      "confidence": 72,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -562,16 +562,16 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 11,
+        "p1": 12,
         "px": 16,
-        "p2": 73
+        "p2": 72
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito RANGERS (73%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito RANGERS (72%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 7,
+        "p1": 8,
         "px": 7,
-        "p2": 86
+        "p2": 85
       },
       "publicSrc": "estimado"
     }
@@ -617,8 +617,8 @@
       "1",
       "2"
     ],
-    "expectedHits": 7.2,
-    "pAll": 0.006163,
+    "expectedHits": 7.1,
+    "pAll": 0.005927,
     "surprises": []
   },
   "ticketValue": {
@@ -639,7 +639,7 @@
       "2"
     ],
     "expectedHits": 6.6,
-    "pAll": 0.001367,
+    "pAll": 0.001315,
     "surprises": [
       1,
       2,
@@ -651,17 +651,17 @@
     "xs": 0,
     "twos": 7
   },
-  "expectedHits": 7.2,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 7 unos, 0 equis y 7 doses. Lo más claro: CELTIC-MOTHERWELL (1, 74%) y KILMARNOCK-RANGERS (2, 73%). Lo más abierto: FALKIRK-DUNDEE UNITED (39%) y ST.JOHNSTONE-ABERDEEN (40%).",
+  "expectedHits": 7.1,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 7 unos, 0 equis y 7 doses. Lo más claro: CELTIC-MOTHERWELL (1, 74%) y KILMARNOCK-RANGERS (2, 72%). Lo más abierto: FALKIRK-DUNDEE UNITED (39%) y ST.JOHNSTONE-ABERDEEN (39%).",
   "confidence": 51,
   "columns": 16,
-  "generatedAt": "2026-12-19T18:29:02.219Z",
+  "generatedAt": "2026-12-19T22:11:32.288Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
       "laliga2": 19
     },
-    "results": 365
+    "results": 368
   },
   "aiUsed": null,
   "notes": [
