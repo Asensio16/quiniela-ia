@@ -457,13 +457,13 @@
       "priced": true,
       "probs": {
         "p1": 35,
-        "px": 25,
-        "p2": 40
+        "px": 26,
+        "p2": 39
       },
       "pick": "2",
       "alt": "1",
       "advice": "doble",
-      "confidence": 40,
+      "confidence": 39,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -476,17 +476,22 @@
       "news": [],
       "marketProbs": {
         "p1": 35,
-        "px": 25,
-        "p2": 40
+        "px": 26,
+        "p2": 39
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito DUNDEE UNITED (40%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito DUNDEE UNITED (39%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 40,
-        "px": 15,
-        "p2": 45
+        "p1": 41,
+        "px": 16,
+        "p2": 43
       },
-      "publicSrc": "estimado"
+      "publicSrc": "estimado",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.26,
+        "value": 1.5967855643668314
+      }
     },
     {
       "n": 13,
@@ -613,7 +618,7 @@
       "2"
     ],
     "expectedHits": 7.2,
-    "pAll": 0.006321,
+    "pAll": 0.006163,
     "surprises": []
   },
   "ticketValue": {
@@ -634,7 +639,7 @@
       "2"
     ],
     "expectedHits": 6.6,
-    "pAll": 0.001402,
+    "pAll": 0.001367,
     "surprises": [
       1,
       2,
@@ -647,16 +652,16 @@
     "twos": 7
   },
   "expectedHits": 7.2,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 7 unos, 0 equis y 7 doses. Lo más claro: CELTIC-MOTHERWELL (1, 74%) y KILMARNOCK-RANGERS (2, 73%). Lo más abierto: FALKIRK-DUNDEE UNITED (40%) y ST.JOHNSTONE-ABERDEEN (40%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 7 unos, 0 equis y 7 doses. Lo más claro: CELTIC-MOTHERWELL (1, 74%) y KILMARNOCK-RANGERS (2, 73%). Lo más abierto: FALKIRK-DUNDEE UNITED (39%) y ST.JOHNSTONE-ABERDEEN (40%).",
   "confidence": 51,
   "columns": 16,
-  "generatedAt": "2026-12-19T14:13:36.957Z",
+  "generatedAt": "2026-12-19T18:29:02.219Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
       "laliga2": 19
     },
-    "results": 362
+    "results": 365
   },
   "aiUsed": null,
   "notes": [
