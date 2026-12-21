@@ -8,14 +8,14 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 42,
-        "px": 27,
+        "p1": 41,
+        "px": 28,
         "p2": 31
       },
       "pick": "1",
       "alt": "2",
       "advice": "doble",
-      "confidence": 42,
+      "confidence": 41,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -27,22 +27,22 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 42,
-        "px": 27,
+        "p1": 41,
+        "px": 28,
         "p2": 31
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ASTON VILLA (42%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ASTON VILLA (41%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 64,
-        "px": 9,
-        "p2": 27
+        "p1": 53,
+        "px": 26,
+        "p2": 21
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
-        "sign": "X",
-        "prob": 0.27,
-        "value": 3.1322505800464038
+        "sign": "2",
+        "prob": 0.31,
+        "value": 1.4761904761904763
       },
       "valuePick": true
     },
@@ -53,13 +53,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 51,
+        "p1": 52,
         "px": 27,
-        "p2": 22
+        "p2": 21
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 51,
+      "confidence": 52,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -71,18 +71,23 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 51,
+        "p1": 52,
         "px": 27,
-        "p2": 22
+        "p2": 21
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito EVERTON (51%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito EVERTON (52%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 69,
-        "px": 26,
-        "p2": 5
+        "p1": 58,
+        "px": 24,
+        "p2": 18
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.27,
+        "value": 1.1250000000000002
+      }
     },
     {
       "n": 3,
@@ -91,13 +96,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 25,
+        "p1": 24,
         "px": 26,
-        "p2": 49
+        "p2": 50
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 49,
+      "confidence": 50,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -109,23 +114,18 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 25,
+        "p1": 24,
         "px": 26,
-        "p2": 49
+        "p2": 50
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BRIGHTON (49%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BRIGHTON (50%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 33,
-        "px": 15,
-        "p2": 52
+        "p1": 31,
+        "px": 28,
+        "p2": 41
       },
-      "publicSrc": "quinielista",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.26,
-        "value": 1.675257731958763
-      }
+      "publicSrc": "lae"
     },
     {
       "n": 4,
@@ -135,12 +135,12 @@
       "priced": true,
       "probs": {
         "p1": 22,
-        "px": 24,
-        "p2": 54
+        "px": 23,
+        "p2": 55
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 54,
+      "confidence": 55,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -153,17 +153,17 @@
       "news": [],
       "marketProbs": {
         "p1": 22,
-        "px": 24,
-        "p2": 54
+        "px": 23,
+        "p2": 55
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BRENTFORD (54%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito BRENTFORD (55%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 6,
-        "px": 26,
-        "p2": 68
+        "p1": 32,
+        "px": 25,
+        "p2": 43
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 5,
@@ -197,17 +197,16 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito TOTTENHAM (43%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 63,
-        "px": 9,
-        "p2": 28
+        "p1": 52,
+        "px": 26,
+        "p2": 22
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
-        "sign": "X",
-        "prob": 0.27,
-        "value": 3.0269058295964126
-      },
-      "valuePick": true
+        "sign": "2",
+        "prob": 0.3,
+        "value": 1.3636363636363635
+      }
     },
     {
       "n": 6,
@@ -241,11 +240,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito LIVERPOOL (63%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 3,
-        "px": 24,
-        "p2": 73
+        "p1": 26,
+        "px": 21,
+        "p2": 53
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 7,
@@ -255,12 +254,12 @@
       "priced": true,
       "probs": {
         "p1": 25,
-        "px": 24,
-        "p2": 51
+        "px": 23,
+        "p2": 52
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 51,
+      "confidence": 52,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -273,17 +272,17 @@
       "news": [],
       "marketProbs": {
         "p1": 25,
-        "px": 24,
-        "p2": 51
+        "px": 23,
+        "p2": 52
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MAN.CITY (51%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MAN.CITY (52%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 31,
-        "px": 13,
-        "p2": 56
+        "p1": 29,
+        "px": 26,
+        "p2": 45
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 8,
@@ -317,11 +316,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito CHELSEA (56%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 6,
-        "px": 24,
-        "p2": 70
+        "p1": 26,
+        "px": 20,
+        "p2": 54
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 9,
@@ -330,13 +329,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 45,
+        "p1": 44,
         "px": 26,
-        "p2": 29
+        "p2": 30
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 45,
+      "confidence": 44,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -348,22 +347,22 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 45,
+        "p1": 44,
         "px": 26,
-        "p2": 29
+        "p2": 30
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MAN.UNITED (45%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MAN.UNITED (44%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 55,
-        "px": 25,
-        "p2": 20
+        "p1": 50,
+        "px": 29,
+        "p2": 21
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
         "sign": "2",
-        "prob": 0.29,
-        "value": 1.4180929095354524
+        "prob": 0.3,
+        "value": 1.4285714285714286
       }
     },
     {
@@ -373,13 +372,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 75,
+        "p1": 76,
         "px": 15,
-        "p2": 10
+        "p2": 9
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 75,
+      "confidence": 76,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -391,18 +390,18 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 75,
+        "p1": 76,
         "px": 15,
-        "p2": 10
+        "p2": 9
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito CELTIC (75%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito CELTIC (76%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 97,
-        "px": 2,
-        "p2": 1
+        "p1": 65,
+        "px": 19,
+        "p2": 16
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 11,
@@ -437,11 +436,17 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito DUNDEE (41%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 49,
-        "px": 18,
-        "p2": 33
+        "p1": 45,
+        "px": 27,
+        "p2": 28
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae",
+      "surprise": {
+        "sign": "2",
+        "prob": 0.34,
+        "value": 1.2142857142857142
+      },
+      "valuePick": true
     },
     {
       "n": 12,
@@ -476,17 +481,11 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito DUNDEE UNITED (38%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 31,
-        "px": 31,
-        "p2": 38
+        "p1": 37,
+        "px": 34,
+        "p2": 29
       },
-      "publicSrc": "quinielista",
-      "surprise": {
-        "sign": "1",
-        "prob": 0.36,
-        "value": 1.161290322580645
-      },
-      "valuePick": true
+      "publicSrc": "lae"
     },
     {
       "n": 13,
@@ -521,16 +520,17 @@
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito ST.JOHNSTONE (39%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 38,
-        "px": 32,
-        "p2": 30
+        "p1": 42,
+        "px": 30,
+        "p2": 28
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
         "sign": "2",
         "prob": 0.34,
-        "value": 1.123224314502808
-      }
+        "value": 1.2142857142857142
+      },
+      "valuePick": true
     },
     {
       "n": 14,
@@ -540,12 +540,12 @@
       "priced": true,
       "probs": {
         "p1": 14,
-        "px": 18,
-        "p2": 68
+        "px": 17,
+        "p2": 69
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 68,
+      "confidence": 69,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -558,17 +558,17 @@
       "news": [],
       "marketProbs": {
         "p1": 14,
-        "px": 18,
-        "p2": 68
+        "px": 17,
+        "p2": 69
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito RANGERS (68%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito RANGERS (69%).",
       "source": "cuotas",
       "publicPct": {
-        "p1": 7,
-        "px": 8,
-        "p2": 85
+        "p1": 27,
+        "px": 20,
+        "p2": 53
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     }
   ],
   "pleno15": {
@@ -580,19 +580,19 @@
     "priced": true,
     "dist": {
       "h": [
-        0.418,
-        0.365,
-        0.159,
+        0.42,
+        0.364,
+        0.158,
         0.058
       ],
       "a": [
-        0.131,
-        0.266,
+        0.129,
+        0.264,
         0.271,
-        0.332
+        0.336
       ]
     },
-    "reasoning": "Lo más probable según las cuotas: CRYSTAL PALACE marca 0 (42%) y ARSENAL marca más de 2 (33%)."
+    "reasoning": "Lo más probable según las cuotas: CRYSTAL PALACE marca 0 (42%) y ARSENAL marca más de 2 (34%)."
   },
   "signs": "1 1 2 2 1 2 2 2 1 1 1 2 1 2",
   "ticketSafe": {
@@ -612,33 +612,33 @@
       "1",
       "2"
     ],
-    "expectedHits": 7.1,
-    "pAll": 0.006115,
+    "expectedHits": 7.2,
+    "pAll": 0.006484,
     "surprises": []
   },
   "ticketValue": {
     "signs": [
-      "X",
+      "2",
       "1",
       "2",
       "2",
-      "X",
+      "1",
       "2",
       "2",
       "2",
       "1",
       "1",
-      "1",
-      "1",
-      "1",
+      "2",
+      "2",
+      "2",
       "2"
     ],
-    "expectedHits": 6.8,
-    "pAll": 0.002338,
+    "expectedHits": 7,
+    "pAll": 0.003544,
     "surprises": [
       1,
-      5,
-      12
+      11,
+      13
     ]
   },
   "distribution": {
@@ -646,11 +646,11 @@
     "xs": 0,
     "twos": 7
   },
-  "expectedHits": 7.1,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 7 unos, 0 equis y 7 doses. Lo más claro: CELTIC-MOTHERWELL (1, 75%) y KILMARNOCK-RANGERS (2, 68%). Lo más abierto: FALKIRK-DUNDEE UNITED (38%) y ST.JOHNSTONE-ABERDEEN (39%).",
+  "expectedHits": 7.2,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 7 unos, 0 equis y 7 doses. Lo más claro: CELTIC-MOTHERWELL (1, 76%) y KILMARNOCK-RANGERS (2, 69%). Lo más abierto: FALKIRK-DUNDEE UNITED (38%) y ST.JOHNSTONE-ABERDEEN (39%).",
   "confidence": 51,
   "columns": 16,
-  "generatedAt": "2026-12-21T02:08:01.123Z",
+  "generatedAt": "2026-12-21T08:57:09.575Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
@@ -660,7 +660,7 @@
   },
   "aiUsed": null,
   "notes": [
-    "Las sorpresas 💎 usan lo que están jugando los quinielistas (el dato oficial de Loterías aún no ha salido).",
+    "Las sorpresas 💎 usan el porcentaje real de apuestas de cada signo (dato oficial de Loterías).",
     "Sin clave de IA: textos automáticos del modelo."
   ],
   "source": "SELAE y porcentajes (eduardolosilla.es) · cuotas de casas de apuestas · futbolfantasy.com · modelo estadístico propio",
@@ -669,7 +669,7 @@
   "escrutada": 30,
   "market": {
     "odds": 14,
-    "publicSrc": "quinielista"
+    "publicSrc": "lae"
   },
   "record": {
     "entries": [
