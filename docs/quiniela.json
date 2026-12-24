@@ -53,8 +53,8 @@
       "priced": true,
       "probs": {
         "p1": 51,
-        "px": 28,
-        "p2": 21
+        "px": 27,
+        "p2": 22
       },
       "pick": "1",
       "advice": "fijo",
@@ -71,8 +71,8 @@
       "news": [],
       "marketProbs": {
         "p1": 51,
-        "px": 28,
-        "p2": 21
+        "px": 27,
+        "p2": 22
       },
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito EVERTON (51%).",
       "source": "cuotas",
@@ -84,8 +84,8 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "X",
-        "prob": 0.28,
-        "value": 1.2173913043478262
+        "prob": 0.27,
+        "value": 1.173913043478261
       }
     },
     {
@@ -585,16 +585,16 @@
     "priced": true,
     "dist": {
       "h": [
-        0.428,
+        0.426,
         0.363,
-        0.154,
+        0.155,
         0.055
       ],
       "a": [
-        0.122,
+        0.123,
         0.257,
         0.27,
-        0.351
+        0.35
       ]
     },
     "reasoning": "Lo más probable según las cuotas: CRYSTAL PALACE marca 0 (43%) y ARSENAL marca más de 2 (35%)."
@@ -655,7 +655,7 @@
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 7 unos, 0 equis y 7 doses. Lo más claro: CELTIC-MOTHERWELL (1, 78%) y KILMARNOCK-RANGERS (2, 72%). Lo más abierto: FALKIRK-DUNDEE UNITED (38%) y ST.JOHNSTONE-ABERDEEN (39%).",
   "confidence": 52,
   "columns": 16,
-  "generatedAt": "2026-12-24T17:46:09.740Z",
+  "generatedAt": "2026-12-24T22:57:21.158Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
