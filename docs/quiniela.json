@@ -13,7 +13,8 @@
         "p2": 29
       },
       "pick": "1",
-      "advice": "fijo",
+      "alt": "2",
+      "advice": "doble",
       "confidence": 43,
       "xgHome": 0,
       "xgAway": 0,
@@ -52,8 +53,8 @@
       "priced": true,
       "probs": {
         "p1": 51,
-        "px": 28,
-        "p2": 21
+        "px": 27,
+        "p2": 22
       },
       "pick": "1",
       "advice": "fijo",
@@ -70,8 +71,8 @@
       "news": [],
       "marketProbs": {
         "p1": 51,
-        "px": 28,
-        "p2": 21
+        "px": 27,
+        "p2": 22
       },
       "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito EVERTON (51%).",
       "source": "cuotas",
@@ -83,8 +84,8 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "X",
-        "prob": 0.28,
-        "value": 1.2173913043478262
+        "prob": 0.27,
+        "value": 1.173913043478261
       }
     },
     {
@@ -175,14 +176,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 42,
+        "p1": 43,
         "px": 27,
-        "p2": 31
+        "p2": 30
       },
       "pick": "1",
-      "alt": "2",
-      "advice": "doble",
-      "confidence": 42,
+      "advice": "fijo",
+      "confidence": 43,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -194,11 +194,11 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 42,
+        "p1": 43,
         "px": 27,
-        "p2": 31
+        "p2": 30
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito TOTTENHAM (42%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito TOTTENHAM (43%).",
       "source": "cuotas",
       "publicPct": {
         "p1": 58,
@@ -208,8 +208,8 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "2",
-        "prob": 0.31,
-        "value": 1.8235294117647058
+        "prob": 0.3,
+        "value": 1.764705882352941
       },
       "valuePick": true
     },
@@ -296,13 +296,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 20,
+        "p1": 21,
         "px": 22,
-        "p2": 58
+        "p2": 57
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 58,
+      "confidence": 57,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -314,11 +314,11 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 20,
+        "p1": 21,
         "px": 22,
-        "p2": 58
+        "p2": 57
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito CHELSEA (58%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito CHELSEA (57%).",
       "source": "cuotas",
       "publicPct": {
         "p1": 16,
@@ -334,13 +334,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 47,
-        "px": 25,
+        "p1": 46,
+        "px": 26,
         "p2": 28
       },
       "pick": "1",
       "advice": "fijo",
-      "confidence": 47,
+      "confidence": 46,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -352,11 +352,11 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 47,
-        "px": 25,
+        "p1": 46,
+        "px": 26,
         "p2": 28
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MAN.UNITED (47%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito MAN.UNITED (46%).",
       "source": "cuotas",
       "publicPct": {
         "p1": 55,
@@ -544,13 +544,13 @@
       "covered": false,
       "priced": true,
       "probs": {
-        "p1": 12,
+        "p1": 11,
         "px": 17,
-        "p2": 71
+        "p2": 72
       },
       "pick": "2",
       "advice": "fijo",
-      "confidence": 71,
+      "confidence": 72,
       "xgHome": 0,
       "xgAway": 0,
       "likelyScore": "—",
@@ -562,11 +562,11 @@
       "absences": [],
       "news": [],
       "marketProbs": {
-        "p1": 12,
+        "p1": 11,
         "px": 17,
-        "p2": 71
+        "p2": 72
       },
-      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito RANGERS (71%).",
+      "reasoning": "Partido de otra competición: no tenemos estadísticas propias, así que el pronóstico sale de las cuotas de las casas de apuestas: favorito RANGERS (72%).",
       "source": "cuotas",
       "publicPct": {
         "p1": 16,
@@ -591,10 +591,10 @@
         0.056
       ],
       "a": [
-        0.126,
-        0.261,
+        0.127,
+        0.262,
         0.27,
-        0.343
+        0.341
       ]
     },
     "reasoning": "Lo más probable según las cuotas: CRYSTAL PALACE marca 0 (42%) y ARSENAL marca más de 2 (34%)."
@@ -618,7 +618,7 @@
       "2"
     ],
     "expectedHits": 7.3,
-    "pAll": 0.007601,
+    "pAll": 0.00759,
     "surprises": []
   },
   "ticketValue": {
@@ -639,7 +639,7 @@
       "2"
     ],
     "expectedHits": 7,
-    "pAll": 0.004056,
+    "pAll": 0.003829,
     "surprises": [
       5,
       11,
@@ -652,10 +652,10 @@
     "twos": 7
   },
   "expectedHits": 7.3,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 7 unos, 0 equis y 7 doses. Lo más claro: CELTIC-MOTHERWELL (1, 78%) y KILMARNOCK-RANGERS (2, 71%). Lo más abierto: FALKIRK-DUNDEE UNITED (38%) y ST.JOHNSTONE-ABERDEEN (39%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (0 con estadísticas propias, 14 con cuotas) y se reparten los signos en 7 unos, 0 equis y 7 doses. Lo más claro: CELTIC-MOTHERWELL (1, 78%) y KILMARNOCK-RANGERS (2, 72%). Lo más abierto: FALKIRK-DUNDEE UNITED (38%) y ST.JOHNSTONE-ABERDEEN (39%).",
   "confidence": 52,
   "columns": 16,
-  "generatedAt": "2026-12-23T22:58:49.782Z",
+  "generatedAt": "2026-12-24T03:17:00.431Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
