@@ -9,9 +9,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 23,
+        "p1": 22,
         "px": 25,
-        "p2": 52
+        "p2": 53
       },
       "pick": "2",
       "modelProbs": {
@@ -25,7 +25,7 @@
         "p2": 54
       },
       "advice": "fijo",
-      "confidence": 52,
+      "confidence": 53,
       "xgHome": 1.11,
       "xgAway": 1.39,
       "likelyScore": "1-1",
@@ -47,7 +47,7 @@
       ],
       "posHome": 11,
       "posAway": 3,
-      "reasoning": "Las casas de apuestas ven más favorito a Atlético (52%) que nuestras estadísticas. Atlético (3º) parte como favorito: se esperan 1.4 goles suyos por 1.1 del rival; viene de 2G-1E-2P en sus últimos 5. Baja: Alexander Sorloth (Atlético).",
+      "reasoning": "Las casas de apuestas ven más favorito a Atlético (53%) que nuestras estadísticas. Atlético (3º) parte como favorito: se esperan 1.4 goles suyos por 1.1 del rival; viene de 2G-1E-2P en sus últimos 5. Baja: Alexander Sorloth (Atlético).",
       "scorers": [
         {
           "player": "Sergio Camello",
@@ -118,9 +118,9 @@
       "news": [],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 22,
+        "p1": 21,
         "px": 15,
-        "p2": 63
+        "p2": 64
       },
       "publicSrc": "estimado"
     },
@@ -540,12 +540,12 @@
           "title": "El Villarreal negocia por Ilyes Hamache, según AS"
         },
         {
-          "src": "Marca",
-          "title": "El Sevilla muerde desde atrás"
+          "src": "FutbolFantasy",
+          "title": "El Sevilla estudia facilitar las salidas de Marcão y Fábio Cardoso en enero"
         },
         {
           "src": "Marca",
-          "title": "El Sevilla es el equipo con más anotadores de Europa"
+          "title": "El Sevilla muerde desde atrás"
         }
       ],
       "source": "modelo+cuotas",
@@ -691,12 +691,12 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
-        },
-        {
           "src": "FutbolFantasy",
           "title": "El Real Madrid se resiste a dejar salir a Endrick, Vinicius y Militão en enero"
+        },
+        {
+          "src": "Marca",
+          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
         }
       ],
       "source": "modelo+cuotas",
@@ -822,16 +822,16 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "El Málaga pone a Haitam en el mercado"
+          "src": "FutbolFantasy",
+          "title": "Berrocal recibe el interés del Cádiz para abandonar el Málaga"
         },
         {
-          "src": "Marca",
-          "title": "El Málaga obligado a poner en marcha el 'plan salida'"
+          "src": "FutbolFantasy",
+          "title": "El Málaga avanza en la cesión de Iker Losada"
         },
         {
-          "src": "Marca",
-          "title": "El Lyon quiere a Adrián Niño, que de momento prefiere al Málaga"
+          "src": "FutbolFantasy",
+          "title": "El Málaga abre la puerta a Haitam ante el interés de Andorra y Córdoba"
         }
       ],
       "source": "modelo+cuotas",
@@ -1077,16 +1077,16 @@
       ],
       "news": [
         {
+          "src": "FutbolFantasy",
+          "title": "El Celta ha contactado con el entorno de Lukaku, según Fabrizio Romano"
+        },
+        {
           "src": "Marca",
           "title": "Ni el pichichi Álvaro Marín saca al Celta Fortuna del descenso"
         },
         {
           "src": "Marca",
           "title": "cELTA fORTUNA 1-3 eLDENSE"
-        },
-        {
-          "src": "Marca",
-          "title": "Remontada y partidazo del Eldense en Balaídos: el Celta Fortuna no levanta cabeza"
         }
       ],
       "source": "modelo+cuotas",
@@ -1247,8 +1247,8 @@
           "title": "Fidalgo prioriza España si tiene que salir cedido del Betis"
         },
         {
-          "src": "Marca",
-          "title": "El Alavés, una amenaza sobre la bocina"
+          "src": "FutbolFantasy",
+          "title": "El Alavés prioriza mantener su plantilla durante el mercado de invierno"
         }
       ],
       "source": "modelo+cuotas",
@@ -1372,8 +1372,8 @@
         "p2": 36
       },
       "marketProbs": {
-        "p1": 50,
-        "px": 27,
+        "p1": 49,
+        "px": 28,
         "p2": 23
       },
       "advice": "fijo",
@@ -1794,16 +1794,16 @@
     "priced": true,
     "dist": {
       "h": [
-        0.477,
-        0.353,
-        0.131,
-        0.039
+        0.484,
+        0.351,
+        0.127,
+        0.037
       ],
       "a": [
-        0.088,
-        0.214,
-        0.26,
-        0.438
+        0.087,
+        0.212,
+        0.259,
+        0.443
       ]
     },
     "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (48%) y BARCELONA marca más de 2 (44%)."
@@ -1827,7 +1827,7 @@
       "2"
     ],
     "expectedHits": 7,
-    "pAll": 0.004628,
+    "pAll": 0.004717,
     "surprises": []
   },
   "ticketValue": {
@@ -1848,7 +1848,7 @@
       "2"
     ],
     "expectedHits": 6.4,
-    "pAll": 0.000976,
+    "pAll": 0.000994,
     "surprises": [
       10,
       11,
@@ -1864,7 +1864,7 @@
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 84%) y R.SOCIEDAD-OSASUNA (1, 55%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
   "confidence": 50,
   "columns": 16,
-  "generatedAt": "2026-12-26T16:27:16.296Z",
+  "generatedAt": "2026-12-26T20:55:53.847Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
