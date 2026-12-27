@@ -118,9 +118,9 @@
       "news": [],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 3,
-        "px": 13,
-        "p2": 84
+        "p1": 9,
+        "px": 14,
+        "p2": 77
       },
       "publicSrc": "quinielista"
     },
@@ -144,8 +144,8 @@
       },
       "marketProbs": {
         "p1": 37,
-        "px": 28,
-        "p2": 35
+        "px": 29,
+        "p2": 34
       },
       "alt": "2",
       "advice": "doble",
@@ -263,17 +263,16 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 50,
-        "px": 21,
-        "p2": 29
+        "p1": 33,
+        "px": 22,
+        "p2": 45
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "X",
         "prob": 0.28,
-        "value": 1.3442150744119061
-      },
-      "valuePick": true
+        "value": 1.285583103764922
+      }
     },
     {
       "n": 3,
@@ -403,9 +402,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 81,
-        "px": 17,
-        "p2": 2
+        "p1": 83,
+        "px": 10,
+        "p2": 7
       },
       "publicSrc": "quinielista"
     },
@@ -547,9 +546,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 46,
-        "px": 25,
-        "p2": 29
+        "p1": 61,
+        "px": 22,
+        "p2": 17
       },
       "publicSrc": "quinielista"
     },
@@ -702,9 +701,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 87,
-        "px": 7,
-        "p2": 6
+        "p1": 97,
+        "px": 2,
+        "p2": 1
       },
       "publicSrc": "quinielista"
     },
@@ -837,15 +836,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 26,
-        "px": 45,
-        "p2": 29
+        "p1": 28,
+        "px": 39,
+        "p2": 33
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "1",
         "prob": 0.36,
-        "value": 1.4013234721681587
+        "value": 1.3038754074610648
       },
       "valuePick": true
     },
@@ -868,9 +867,9 @@
         "p2": 39
       },
       "marketProbs": {
-        "p1": 24,
+        "p1": 23,
         "px": 23,
-        "p2": 53
+        "p2": 54
       },
       "advice": "fijo",
       "confidence": 51,
@@ -964,9 +963,9 @@
       "news": [],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 49,
-        "px": 20,
-        "p2": 31
+        "p1": 23,
+        "px": 18,
+        "p2": 59
       },
       "publicSrc": "quinielista"
     },
@@ -1093,9 +1092,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 34,
-        "px": 43,
-        "p2": 23
+        "p1": 31,
+        "px": 55,
+        "p2": 14
       },
       "publicSrc": "quinielista"
     },
@@ -1250,9 +1249,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 90,
-        "px": 6,
-        "p2": 4
+        "p1": 92,
+        "px": 2,
+        "p2": 6
       },
       "publicSrc": "quinielista"
     },
@@ -1339,14 +1338,14 @@
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 73,
-        "px": 16,
-        "p2": 11
+        "px": 20,
+        "p2": 7
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "X",
         "prob": 0.28,
-        "value": 1.7532874139010646
+        "value": 1.4263881813550687
       },
       "valuePick": true
     },
@@ -1440,11 +1439,16 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 53,
-        "px": 32,
-        "p2": 15
+        "p1": 50,
+        "px": 23,
+        "p2": 27
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "quinielista",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.28,
+        "value": 1.1930123561994035
+      }
     },
     {
       "n": 12,
@@ -1545,9 +1549,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 31,
-        "px": 29,
-        "p2": 40
+        "p1": 26,
+        "px": 32,
+        "p2": 42
       },
       "publicSrc": "quinielista"
     },
@@ -1638,11 +1642,17 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 23,
-        "px": 42,
-        "p2": 35
+        "p1": 53,
+        "px": 31,
+        "p2": 16
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "quinielista",
+      "surprise": {
+        "sign": "2",
+        "prob": 0.26,
+        "value": 1.6149068322981366
+      },
+      "valuePick": true
     },
     {
       "n": 14,
@@ -1753,11 +1763,16 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 26,
-        "px": 37,
-        "p2": 37
+        "p1": 14,
+        "px": 22,
+        "p2": 64
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "quinielista",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.27,
+        "value": 1.2311901504787963
+      }
     }
   ],
   "pleno15": {
@@ -1808,7 +1823,7 @@
   "ticketValue": {
     "signs": [
       "2",
-      "X",
+      "1",
       "1",
       "1",
       "1",
@@ -1819,15 +1834,15 @@
       "X",
       "1",
       "1",
-      "1",
+      "2",
       "2"
     ],
-    "expectedHits": 6.7,
-    "pAll": 0.001857,
+    "expectedHits": 6.6,
+    "pAll": 0.001456,
     "surprises": [
-      2,
       6,
-      10
+      10,
+      13
     ]
   },
   "distribution": {
@@ -1839,7 +1854,7 @@
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 84%) y R.SOCIEDAD-OSASUNA (1, 55%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
   "confidence": 50,
   "columns": 16,
-  "generatedAt": "2026-12-27T00:51:40.423Z",
+  "generatedAt": "2026-12-27T07:16:58.467Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
