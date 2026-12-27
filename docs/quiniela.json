@@ -118,11 +118,11 @@
       "news": [],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 21,
-        "px": 15,
-        "p2": 64
+        "p1": 3,
+        "px": 13,
+        "p2": 84
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 2,
@@ -250,29 +250,30 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Valencia, Real Sociedad y Levante preguntan por Bogarde (M. Moretto)"
-        },
-        {
-          "src": "FutbolFantasy",
           "title": "Luis Castro explica por qué se quedó en el Levante y habla de Mourinho, Guardiola, Klopp, Fonseca y Luis Enrique"
         },
         {
           "src": "FutbolFantasy",
           "title": "Ndukwe explica por qué volvería a elegir al Levante y recuerda la acogida de Etta Eyong y Toljan"
+        },
+        {
+          "src": "Marca",
+          "title": "Un cambio radical en el DNI del Valencia: está lleno de 'treintañeros'... y los que están por venir"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 46,
-        "px": 18,
-        "p2": 36
+        "p1": 50,
+        "px": 21,
+        "p2": 29
       },
-      "publicSrc": "estimado",
+      "publicSrc": "quinielista",
       "surprise": {
         "sign": "X",
         "prob": 0.28,
-        "value": 1.5424657388164744
-      }
+        "value": 1.3442150744119061
+      },
+      "valuePick": true
     },
     {
       "n": 3,
@@ -397,20 +398,16 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Valencia, Real Sociedad y Levante preguntan por Bogarde (M. Moretto)"
-        },
-        {
-          "src": "FutbolFantasy",
           "title": "Osasuna y River alcanzan un principio de acuerdo por Mauro Arambarri"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 69,
-        "px": 14,
-        "p2": 17
+        "p1": 81,
+        "px": 17,
+        "p2": 2
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 4,
@@ -540,21 +537,21 @@
           "title": "El Villarreal negocia por Ilyes Hamache, según AS"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "El Sevilla estudia facilitar las salidas de Marcão y Fábio Cardoso en enero"
+          "src": "Marca",
+          "title": "El Sevilla muerde desde atrás"
         },
         {
           "src": "Marca",
-          "title": "El Sevilla muerde desde atrás"
+          "title": "El Sevilla es el equipo con más anotadores de Europa"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 64,
-        "px": 14,
-        "p2": 22
+        "p1": 46,
+        "px": 25,
+        "p2": 29
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 5,
@@ -691,21 +688,25 @@
       ],
       "news": [
         {
+          "src": "Marca",
+          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
+        },
+        {
           "src": "FutbolFantasy",
           "title": "El Real Madrid se resiste a dejar salir a Endrick, Vinicius y Militão en enero"
         },
         {
-          "src": "Marca",
-          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
+          "src": "FutbolFantasy",
+          "title": "El Getafe veta la salida de Djené (Midan Al Yaum)"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 94,
-        "px": 4,
-        "p2": 2
+        "p1": 87,
+        "px": 7,
+        "p2": 6
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 6,
@@ -822,30 +823,31 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "Berrocal recibe el interés del Cádiz para abandonar el Málaga"
+          "src": "Marca",
+          "title": "El Málaga pone a Haitam en el mercado"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "El Málaga avanza en la cesión de Iker Losada"
+          "src": "Marca",
+          "title": "El Málaga obligado a poner en marcha el 'plan salida'"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "El Málaga abre la puerta a Haitam ante el interés de Andorra y Córdoba"
+          "src": "Marca",
+          "title": "El Lyon quiere a Adrián Niño, que de momento prefiere al Málaga"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 42,
-        "px": 17,
-        "p2": 41
+        "p1": 26,
+        "px": 45,
+        "p2": 29
       },
-      "publicSrc": "estimado",
+      "publicSrc": "quinielista",
       "surprise": {
-        "sign": "X",
-        "prob": 0.27,
-        "value": 1.5671144112745272
-      }
+        "sign": "1",
+        "prob": 0.36,
+        "value": 1.4013234721681587
+      },
+      "valuePick": true
     },
     {
       "n": 7,
@@ -962,11 +964,11 @@
       "news": [],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 25,
-        "px": 14,
-        "p2": 61
+        "p1": 49,
+        "px": 20,
+        "p2": 31
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 8,
@@ -1077,30 +1079,25 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "El Celta ha contactado con el entorno de Lukaku, según Fabrizio Romano"
-        },
-        {
           "src": "Marca",
           "title": "Ni el pichichi Álvaro Marín saca al Celta Fortuna del descenso"
         },
         {
           "src": "Marca",
           "title": "cELTA fORTUNA 1-3 eLDENSE"
+        },
+        {
+          "src": "Marca",
+          "title": "Remontada y partidazo del Eldense en Balaídos: el Celta Fortuna no levanta cabeza"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 63,
-        "px": 17,
-        "p2": 20
+        "p1": 34,
+        "px": 43,
+        "p2": 23
       },
-      "publicSrc": "estimado",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.27,
-        "value": 1.635259735742041
-      }
+      "publicSrc": "quinielista"
     },
     {
       "n": 9,
@@ -1240,24 +1237,24 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "El Betis se interesa por Álvaro Montoro (N. De Hoz)"
+          "title": "Ben Seghir, alternativa del Betis si hay salidas (Estadio Deportivo)"
         },
         {
           "src": "FutbolFantasy",
           "title": "Fidalgo prioriza España si tiene que salir cedido del Betis"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "El Alavés prioriza mantener su plantilla durante el mercado de invierno"
+          "src": "Marca",
+          "title": "El Alavés, una amenaza sobre la bocina"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 69,
-        "px": 14,
-        "p2": 17
+        "p1": 90,
+        "px": 6,
+        "p2": 4
       },
-      "publicSrc": "estimado"
+      "publicSrc": "quinielista"
     },
     {
       "n": 10,
@@ -1267,9 +1264,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 51,
+        "p1": 50,
         "px": 28,
-        "p2": 21
+        "p2": 22
       },
       "pick": "1",
       "modelProbs": {
@@ -1283,7 +1280,7 @@
         "p2": 22
       },
       "advice": "fijo",
-      "confidence": 51,
+      "confidence": 50,
       "xgHome": 1.34,
       "xgAway": 0.77,
       "likelyScore": "1-0",
@@ -1341,15 +1338,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 65,
-        "px": 17,
-        "p2": 18
+        "p1": 73,
+        "px": 16,
+        "p2": 11
       },
-      "publicSrc": "estimado",
+      "publicSrc": "quinielista",
       "surprise": {
         "sign": "X",
         "prob": 0.28,
-        "value": 1.6173920117890563
+        "value": 1.7532874139010646
       },
       "valuePick": true
     },
@@ -1443,17 +1440,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 59,
-        "px": 18,
-        "p2": 23
+        "p1": 53,
+        "px": 32,
+        "p2": 15
       },
-      "publicSrc": "estimado",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.28,
-        "value": 1.5857904260535907
-      },
-      "valuePick": true
+      "publicSrc": "quinielista"
     },
     {
       "n": 12,
@@ -1554,16 +1545,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 44,
-        "px": 18,
-        "p2": 38
+        "p1": 31,
+        "px": 29,
+        "p2": 40
       },
-      "publicSrc": "estimado",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.28,
-        "value": 1.5399636403918409
-      }
+      "publicSrc": "quinielista"
     },
     {
       "n": 13,
@@ -1652,17 +1638,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 56,
-        "px": 19,
-        "p2": 25
+        "p1": 23,
+        "px": 42,
+        "p2": 35
       },
-      "publicSrc": "estimado",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.29,
-        "value": 1.5469835123018445
-      },
-      "valuePick": true
+      "publicSrc": "quinielista"
     },
     {
       "n": 14,
@@ -1774,15 +1754,10 @@
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 26,
-        "px": 17,
-        "p2": 57
+        "px": 37,
+        "p2": 37
       },
-      "publicSrc": "estimado",
-      "surprise": {
-        "sign": "X",
-        "prob": 0.27,
-        "value": 1.5775472348163755
-      }
+      "publicSrc": "quinielista"
     }
   ],
   "pleno15": {
@@ -1794,7 +1769,7 @@
     "priced": true,
     "dist": {
       "h": [
-        0.484,
+        0.485,
         0.351,
         0.127,
         0.037
@@ -1827,32 +1802,32 @@
       "2"
     ],
     "expectedHits": 7,
-    "pAll": 0.004717,
+    "pAll": 0.004625,
     "surprises": []
   },
   "ticketValue": {
     "signs": [
       "2",
+      "X",
       "1",
       "1",
       "1",
       "1",
       "2",
-      "2",
       "1",
       "1",
       "X",
-      "X",
       "1",
-      "X",
+      "1",
+      "1",
       "2"
     ],
-    "expectedHits": 6.4,
-    "pAll": 0.000994,
+    "expectedHits": 6.7,
+    "pAll": 0.001857,
     "surprises": [
-      10,
-      11,
-      13
+      2,
+      6,
+      10
     ]
   },
   "distribution": {
@@ -1864,7 +1839,7 @@
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 84%) y R.SOCIEDAD-OSASUNA (1, 55%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
   "confidence": 50,
   "columns": 16,
-  "generatedAt": "2026-12-26T20:55:53.847Z",
+  "generatedAt": "2026-12-27T00:51:40.423Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
@@ -1874,15 +1849,16 @@
   },
   "aiUsed": null,
   "notes": [
-    "Las sorpresas 💎 usan una estimación de lo que juega la gente (aún no hay porcentajes publicados).",
+    "Las sorpresas 💎 usan lo que están jugando los quinielistas (el dato oficial de Loterías aún no ha salido).",
     "Sin clave de IA: textos automáticos del modelo."
   ],
   "source": "SELAE y porcentajes (eduardolosilla.es) · cuotas de casas de apuestas · futbolfantasy.com · modelo estadístico propio",
   "num": 33,
+  "closing": 1798891200000,
   "escrutada": 31,
   "market": {
     "odds": 14,
-    "publicSrc": "estimado"
+    "publicSrc": "quinielista"
   },
   "record": {
     "entries": [
