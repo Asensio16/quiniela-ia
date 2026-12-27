@@ -1,4 +1,4 @@
-import { parseMarket, parseState, type Market } from "./market";
+import { marketFromBlock, parseMarket, parseScores, parseState, scoresFromApi, type Market } from "./market";
 import type { Absence, Fixture, League, PlayerStat, Result } from "./types";
 
 const UA = "Mozilla/5.0 (compatible; QuinielaIA/2.0)";
@@ -308,8 +308,62 @@ async function fetchPage(url: string): Promise<Page> {
   return page;
 }
 
-/** La home a veces se queda con la jornada anterior: si ya cerró apuestas, probamos la siguiente. */
+/* Plan B: el 27-dic-2026 la web empezó a servir las páginas vacías (sin partidos). Los mismos datos
+   están en la API pública que usa la propia web. */
+const API = "https://api.eduardolosilla.es";
+const fetchJson = async (path: string): Promise<any> => JSON.parse(await fetchText(`${API}/${path}`));
+
+/** Monta la jornada con las respuestas de la API. */
+export function jornadaFromApi(gen: any, jor: any, prob: any): Jornada {
+  const num = Number(gen?.jornada);
+  if (!num || Number(jor?.jornada) !== num) throw new Error(`La API no devuelve la jornada en venta (${gen?.jornada} / ${jor?.jornada}).`);
+  const list: Fixture[] = ((jor.partidos ?? []) as any[])
+    .map((p) => ({ n: Number(p.num), home: String(p.local ?? "").trim(), away: String(p.visitante ?? "").trim() }))
+    .filter((f) => f.n >= 1 && f.n <= 15 && f.home && f.away)
+    .sort((a, b) => a.n - b.n);
+  const matches = list.filter((f) => f.n <= 14);
+  if (new Set(matches.map((f) => f.n)).size !== 14 || matches.length !== 14) throw new Error(`La API devuelve ${matches.length} partidos en vez de 14.`);
+  const p15 = list.find((f) => f.n === 15);
+  return {
+    num, name: `Jornada ${num}`, matches,
+    pleno15: p15 ? { home: p15.home, away: p15.away } : { home: "—", away: "—" },
+    market: marketFromBlock(prob, gen, num),
+    closing: (Number(gen.fechaFinApuestas) || 0) * 1000,
+    escrutada: Number(gen.ultimaJornadaEscrutada?.jornada) || 0,
+  };
+}
+
+async function fetchJornadaApi(): Promise<Jornada> {
+  const gen = await fetchJson("datosgeneralesjornada");
+  const [jor, prob] = await Promise.all([
+    fetchJson(`jornada?jornada=${gen.jornada}&temporada=${gen.temporada}`),
+    fetchJson(`probabilidades?num_jornada=${gen.jornada}&num_temporada=${gen.temporada}`).catch(() => null), // sin cuotas: solo modelo propio
+  ]);
+  return jornadaFromApi(gen, jor, prob);
+}
+
 export async function fetchJornada(): Promise<Jornada> {
+  try {
+    return await fetchJornadaWeb();
+  } catch (err) {
+    console.warn(`Aviso: la página no da la jornada (${err}); se usa la API de la web`);
+    return fetchJornadaApi();
+  }
+}
+
+/** Marcadores de una jornada: página de escrutinio y, si llega vacía, la API. */
+export async function fetchScores(j: number): Promise<Record<number, [number, number]>> {
+  try {
+    const s = parseScores(await fetchJornadaHtml(j));
+    if (Object.keys(s).length) return s;
+  } catch { /* se intenta con la API */ }
+  const gen = await fetchJson("datosgeneralesjornada");
+  const esc = await fetchJson(`escrutinios?num_jornada=${j}&num_temporada=${gen.temporada}`);
+  return Number(esc?.jornada) === j ? scoresFromApi(esc) : {};
+}
+
+/** La home a veces se queda con la jornada anterior: si ya cerró apuestas, probamos la siguiente. */
+async function fetchJornadaWeb(): Promise<Jornada> {
   const home = await fetchPage(QUINIELA_HOME);
   if (home.state && home.state.closing > 0 && home.state.closing < Date.now()) {
     try {

@@ -3,8 +3,7 @@
 // Claves de IA opcionales (variables de entorno): GEMINI_API_KEY o ANTHROPIC_API_KEY.
 // Caché de fichas de partido en .cache/ (los partidos terminados no cambian): así no se vuelven a descargar.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { fetchJornadaHtml } from "../src/data";
-import { parseScores } from "../src/market";
+import { fetchScores } from "../src/data";
 import { buildQuiniela, type Cache } from "../src/pipeline";
 import { resolveEntry, upsertEntry } from "../src/record";
 import type { Record_ } from "../src/types";
@@ -32,7 +31,7 @@ const escrutada = result.escrutada ?? 0;
 for (const e of rec.entries) {
   if (e.results || e.j > escrutada) continue;
   try {
-    const done = resolveEntry(e, parseScores(await fetchJornadaHtml(e.j)));
+    const done = resolveEntry(e, await fetchScores(e.j));
     if ((done.played ?? 0) >= 10) { rec.entries[rec.entries.indexOf(e)] = done; console.log(`Marcador J${e.j}: ${done.hitsSafe}/${done.played}`); }
   } catch (err) { console.log(`Marcador J${e.j}: sin resultados todavía (${err})`); }
 }

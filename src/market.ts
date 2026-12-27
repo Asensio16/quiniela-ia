@@ -58,7 +58,12 @@ export function parseMarket(html: string, jornada: number): Market | null {
   const all: Any = { ...(st.probabilidades ?? {}) };
   for (const k of Object.keys(st)) if (/^probabilidades_\d+_\d+$/.test(k)) all[k] = st[k];
   for (const v of Object.values(all) as Any[]) if (Number(v?.numJornada) === jornada) block = v;
-  if (!block?.partidos) return null;
+  return marketFromBlock(block, gen, jornada);
+}
+
+/** Convierte el bloque de porcentajes (el mismo formato en la página y en la API de la web). */
+export function marketFromBlock(block: Any | undefined, gen: Any, jornada: number): Market | null {
+  if (!block?.partidos || Number(block.numJornada) !== jornada) return null;
   const out: Market = {
     jornada, temporada: Number(block.numTemporada) || 0, real: {}, lae: {}, quinielista: {}, pleno: {},
     escrutada: Number(gen.ultimaJornadaEscrutada?.jornada) || 0,
@@ -84,6 +89,17 @@ export function parseScores(html: string): Record<number, [number, number]> {
     if (n < 1 || n > 15 || out[n]) continue;
     const s = m[2].match(/c-marcador-horario__match__score[^>]*>\s*(\d+)\s*-\s*(\d+)\s*</);
     if (s) out[n] = [Number(s[1]), Number(s[2])];
+  }
+  return out;
+}
+
+/** Marcadores desde la API de escrutinio ("4-0"; "null-null" si no se ha jugado). */
+export function scoresFromApi(esc: Any): Record<number, [number, number]> {
+  const out: Record<number, [number, number]> = {};
+  for (const p of (esc?.partidos ?? []) as Any[]) {
+    const n = Number(p.num);
+    const s = String(p.resultado ?? "").match(/^\s*(\d+)\s*-\s*(\d+)\s*$/);
+    if (n >= 1 && n <= 15 && s) out[n] = [Number(s[1]), Number(s[2])];
   }
   return out;
 }
