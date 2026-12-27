@@ -115,11 +115,20 @@
           "reason": "Lesión: Lesión muscular en el muslo — Baja hasta principios de enero"
         }
       ],
-      "news": [],
+      "news": [
+        {
+          "src": "FutbolFantasy",
+          "title": "Dodô se aleja del Atlético (AS)"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Atlético"
+        }
+      ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 8,
-        "px": 17,
+        "p1": 9,
+        "px": 16,
         "p2": 75
       },
       "publicSrc": "quinielista"
@@ -257,14 +266,14 @@
           "title": "Oficial: Prpić llega cedido al Levante hasta final de temporada"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Oriol Rey y Toljan vuelven parcialmente al grupo del Levante"
+          "src": "Marca",
+          "title": "Aquella revolución de enero de 2014 en el Valencia de la que Braulio ya no pudo participar... pero puso su granito"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 33,
-        "px": 29,
+        "p1": 32,
+        "px": 30,
         "p2": 38
       },
       "publicSrc": "quinielista"
@@ -392,21 +401,21 @@
       "news": [
         {
           "src": "FutbolFantasy",
+          "title": "Osasuna quiere el 50% de Dani Martínez"
+        },
+        {
+          "src": "FutbolFantasy",
           "title": "Osasuna y Bretones estudian una salida en enero (AS)"
         },
         {
           "src": "FutbolFantasy",
           "title": "Osasuna compraría el 50% de Dani Martínez (M. Benito)"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Osasuna"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 77,
-        "px": 15,
+        "p1": 76,
+        "px": 16,
         "p2": 8
       },
       "publicSrc": "quinielista"
@@ -536,22 +545,22 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Actualizadas las jerarquías de Villarreal"
-        },
-        {
-          "src": "FutbolFantasy",
           "title": "Valencia y Villarreal perfilan el traspaso de Akhomach"
         },
         {
           "src": "FutbolFantasy",
           "title": "El Villarreal quiere cerrar cuanto antes el fichaje de Hamache, según AS"
+        },
+        {
+          "src": "Marca",
+          "title": "El Sevilla muerde desde atrás"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 53,
-        "px": 28,
-        "p2": 19
+        "p1": 56,
+        "px": 26,
+        "p2": 18
       },
       "publicSrc": "quinielista"
     },
@@ -833,15 +842,15 @@
           "title": "El Málaga pone a Haitam en el mercado"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Berrocal recibe el interés del Cádiz para abandonar el Málaga"
+          "src": "Marca",
+          "title": "Eduardo Coudet ya está en Elche para ponerse al frente del equipo"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 37,
-        "px": 37,
-        "p2": 26
+        "p1": 40,
+        "px": 35,
+        "p2": 25
       },
       "publicSrc": "quinielista"
     },
@@ -960,22 +969,22 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Se enfría la cesión de Pitarch al Racing (M. Moretto)"
-        },
-        {
-          "src": "FutbolFantasy",
           "title": "Actualizada posible alineación de Racing"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Actualizadas las jerarquías de Racing"
+          "title": "Oficial: Racing y Oviedo acuerdan el traspaso de Arana"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Real Madrid y Racing ultiman la cesión de Thiago Pitarch, según SER"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 22,
-        "px": 28,
-        "p2": 50
+        "px": 26,
+        "p2": 52
       },
       "publicSrc": "quinielista"
     },
@@ -1102,9 +1111,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 46,
-        "px": 34,
-        "p2": 20
+        "p1": 48,
+        "px": 33,
+        "p2": 19
       },
       "publicSrc": "quinielista"
     },
@@ -1243,12 +1252,21 @@
           "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta enero"
         }
       ],
-      "news": [],
+      "news": [
+        {
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Betis"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Alavés"
+        }
+      ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 82,
-        "px": 14,
-        "p2": 4
+        "p1": 85,
+        "px": 12,
+        "p2": 3
       },
       "publicSrc": "quinielista"
     },
@@ -1334,11 +1352,17 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 64,
-        "px": 26,
-        "p2": 10
+        "p1": 63,
+        "px": 23,
+        "p2": 14
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "quinielista",
+      "surprise": {
+        "sign": "X",
+        "prob": 0.28,
+        "value": 1.234567901234568
+      },
+      "valuePick": true
     },
     {
       "n": 11,
@@ -1531,8 +1555,8 @@
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 31,
-        "px": 32,
-        "p2": 37
+        "px": 33,
+        "p2": 36
       },
       "publicSrc": "quinielista"
     },
@@ -1623,15 +1647,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 52,
+        "p1": 51,
         "px": 33,
-        "p2": 15
+        "p2": 16
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "2",
         "prob": 0.26,
-        "value": 1.6971279373368147
+        "value": 1.6039481801357185
       },
       "valuePick": true
     },
@@ -1654,9 +1678,9 @@
         "p2": 45
       },
       "marketProbs": {
-        "p1": 24,
+        "p1": 25,
         "px": 27,
-        "p2": 49
+        "p2": 48
       },
       "advice": "fijo",
       "confidence": 48,
@@ -1744,15 +1768,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 10,
+        "p1": 11,
         "px": 18,
-        "p2": 72
+        "p2": 71
       },
       "publicSrc": "quinielista",
       "surprise": {
         "sign": "X",
         "prob": 0.27,
-        "value": 1.532349602724177
+        "value": 1.4737991266375547
       },
       "valuePick": true
     }
@@ -1813,15 +1837,16 @@
       "2",
       "1",
       "1",
-      "1",
+      "X",
       "1",
       "1",
       "2",
       "X"
     ],
-    "expectedHits": 6.6,
-    "pAll": 0.001531,
+    "expectedHits": 6.4,
+    "pAll": 0.000857,
     "surprises": [
+      10,
       13,
       14
     ]
@@ -1835,7 +1860,7 @@
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 84%) y BETIS-ALAVÉS (1, 56%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
   "confidence": 50,
   "columns": 16,
-  "generatedAt": "2026-12-27T17:35:42.448Z",
+  "generatedAt": "2026-12-27T19:49:16.545Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
