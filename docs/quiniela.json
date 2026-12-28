@@ -9,9 +9,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 23,
+        "p1": 22,
         "px": 25,
-        "p2": 52
+        "p2": 53
       },
       "pick": "2",
       "modelProbs": {
@@ -20,12 +20,12 @@
         "p2": 42
       },
       "marketProbs": {
-        "p1": 22,
+        "p1": 21,
         "px": 24,
-        "p2": 54
+        "p2": 55
       },
       "advice": "fijo",
-      "confidence": 52,
+      "confidence": 53,
       "xgHome": 1.11,
       "xgAway": 1.39,
       "likelyScore": "1-1",
@@ -47,7 +47,7 @@
       ],
       "posHome": 11,
       "posAway": 3,
-      "reasoning": "Las casas de apuestas ven más favorito a Atlético (52%) que nuestras estadísticas. Atlético (3º) parte como favorito: se esperan 1.4 goles suyos por 1.1 del rival; viene de 2G-1E-2P en sus últimos 5. Baja: Alexander Sorloth (Atlético).",
+      "reasoning": "Las casas de apuestas ven más favorito a Atlético (53%) que nuestras estadísticas. Atlético (3º) parte como favorito: se esperan 1.4 goles suyos por 1.1 del rival; viene de 2G-1E-2P en sus últimos 5. Baja: Alexander Sorloth (Atlético).",
       "scorers": [
         {
           "player": "Sergio Camello",
@@ -127,11 +127,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 9,
-        "px": 16,
-        "p2": 75
+        "p1": 14,
+        "px": 18,
+        "p2": 68
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 2,
@@ -141,9 +141,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 38,
+        "p1": 39,
         "px": 28,
-        "p2": 34
+        "p2": 33
       },
       "pick": "1",
       "modelProbs": {
@@ -152,13 +152,13 @@
         "p2": 28
       },
       "marketProbs": {
-        "p1": 37,
-        "px": 29,
+        "p1": 38,
+        "px": 28,
         "p2": 34
       },
       "alt": "2",
       "advice": "doble",
-      "confidence": 38,
+      "confidence": 39,
       "xgHome": 1.49,
       "xgAway": 1.15,
       "likelyScore": "1-1",
@@ -272,11 +272,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 27,
-        "px": 29,
-        "p2": 44
+        "p1": 28,
+        "px": 35,
+        "p2": 37
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 3,
@@ -286,8 +286,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 55,
-        "px": 24,
+        "p1": 56,
+        "px": 23,
         "p2": 21
       },
       "pick": "1",
@@ -297,12 +297,12 @@
         "p2": 24
       },
       "marketProbs": {
-        "p1": 56,
-        "px": 24,
+        "p1": 57,
+        "px": 23,
         "p2": 20
       },
       "advice": "fijo",
-      "confidence": 55,
+      "confidence": 56,
       "xgHome": 1.83,
       "xgAway": 1.19,
       "likelyScore": "1-1",
@@ -414,11 +414,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 76,
-        "px": 19,
-        "p2": 5
+        "p1": 71,
+        "px": 18,
+        "p2": 11
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 4,
@@ -558,11 +558,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 62,
-        "px": 21,
-        "p2": 17
+        "p1": 55,
+        "px": 25,
+        "p2": 20
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 5,
@@ -572,8 +572,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 84,
-        "px": 11,
+        "p1": 85,
+        "px": 10,
         "p2": 5
       },
       "pick": "1",
@@ -588,7 +588,7 @@
         "p2": 4
       },
       "advice": "fijo",
-      "confidence": 84,
+      "confidence": 85,
       "xgHome": 1.98,
       "xgAway": 0.46,
       "likelyScore": "2-0",
@@ -610,7 +610,7 @@
       ],
       "posHome": 2,
       "posAway": 16,
-      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (84%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 2.0 goles suyos por 0.5 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Kiko Femenia (Getafe).",
+      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (85%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 2.0 goles suyos por 0.5 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Kiko Femenia (Getafe).",
       "scorers": [
         {
           "player": "Kylian Mbappé",
@@ -713,11 +713,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 98,
-        "px": 1,
-        "p2": 1
+        "p1": 86,
+        "px": 7,
+        "p2": 7
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 6,
@@ -848,11 +848,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 36,
-        "px": 35,
-        "p2": 29
+        "p1": 38,
+        "px": 32,
+        "p2": 30
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 7,
@@ -974,11 +974,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 21,
-        "px": 27,
-        "p2": 52
+        "p1": 22,
+        "px": 23,
+        "p2": 55
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 8,
@@ -1103,11 +1103,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 54,
-        "px": 28,
-        "p2": 18
+        "p1": 45,
+        "px": 32,
+        "p2": 23
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 9,
@@ -1247,11 +1247,11 @@
       "news": [],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 88,
-        "px": 10,
-        "p2": 2
+        "p1": 77,
+        "px": 14,
+        "p2": 9
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 10,
@@ -1335,15 +1335,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 63,
-        "px": 22,
-        "p2": 15
+        "p1": 71,
+        "px": 19,
+        "p2": 10
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
         "sign": "X",
         "prob": 0.28,
-        "value": 1.258426966292135
+        "value": 1.473684210526316
       },
       "valuePick": true
     },
@@ -1366,8 +1366,8 @@
         "p2": 36
       },
       "marketProbs": {
-        "p1": 50,
-        "px": 27,
+        "p1": 49,
+        "px": 28,
         "p2": 23
       },
       "advice": "fijo",
@@ -1432,11 +1432,11 @@
       "news": [],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 47,
-        "px": 28,
-        "p2": 25
+        "p1": 41,
+        "px": 31,
+        "p2": 28
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 12,
@@ -1537,11 +1537,11 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 27,
-        "px": 32,
-        "p2": 41
+        "p1": 31,
+        "px": 31,
+        "p2": 38
       },
-      "publicSrc": "quinielista"
+      "publicSrc": "lae"
     },
     {
       "n": 13,
@@ -1630,15 +1630,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 50,
+        "p1": 56,
         "px": 30,
-        "p2": 20
+        "p2": 14
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
         "sign": "2",
         "prob": 0.26,
-        "value": 1.2871287128712872
+        "value": 1.857142857142857
       },
       "valuePick": true
     },
@@ -1751,15 +1751,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 14,
-        "px": 20,
-        "p2": 66
+        "p1": 21,
+        "px": 18,
+        "p2": 61
       },
-      "publicSrc": "quinielista",
+      "publicSrc": "lae",
       "surprise": {
         "sign": "X",
         "prob": 0.27,
-        "value": 1.3426156141223273
+        "value": 1.5000000000000002
       },
       "valuePick": true
     }
@@ -1773,19 +1773,19 @@
     "priced": true,
     "dist": {
       "h": [
-        0.491,
-        0.349,
-        0.124,
-        0.036
+        0.496,
+        0.348,
+        0.122,
+        0.034
       ],
       "a": [
-        0.084,
-        0.209,
-        0.258,
-        0.449
+        0.083,
+        0.206,
+        0.257,
+        0.454
       ]
     },
-    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (49%) y BARCELONA marca más de 2 (45%)."
+    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (50%) y BARCELONA marca más de 2 (45%)."
   },
   "signs": "2 1 1 1 1 2 2 1 1 1 1 1 1 2",
   "ticketSafe": {
@@ -1805,8 +1805,8 @@
       "1",
       "2"
     ],
-    "expectedHits": 7,
-    "pAll": 0.004711,
+    "expectedHits": 7.1,
+    "pAll": 0.005077,
     "surprises": []
   },
   "ticketValue": {
@@ -1827,7 +1827,7 @@
       "X"
     ],
     "expectedHits": 6.4,
-    "pAll": 0.000857,
+    "pAll": 0.000924,
     "surprises": [
       10,
       13,
@@ -1839,11 +1839,11 @@
     "xs": 0,
     "twos": 4
   },
-  "expectedHits": 7,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 84%) y BETIS-ALAVÉS (1, 56%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
+  "expectedHits": 7.1,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 85%) y R.SOCIEDAD-OSASUNA (1, 56%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
   "confidence": 50,
   "columns": 16,
-  "generatedAt": "2026-12-27T23:56:50.943Z",
+  "generatedAt": "2026-12-28T06:39:46.472Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
@@ -1853,7 +1853,7 @@
   },
   "aiUsed": null,
   "notes": [
-    "Las sorpresas 💎 usan lo que están jugando los quinielistas (el dato oficial de Loterías aún no ha salido).",
+    "Las sorpresas 💎 usan el porcentaje real de apuestas de cada signo (dato oficial de Loterías).",
     "Sin clave de IA: textos automáticos del modelo."
   ],
   "source": "SELAE y porcentajes (eduardolosilla.es) · cuotas de casas de apuestas · futbolfantasy.com · modelo estadístico propio",
@@ -1862,7 +1862,7 @@
   "escrutada": 32,
   "market": {
     "odds": 14,
-    "publicSrc": "quinielista"
+    "publicSrc": "lae"
   },
   "record": {
     "entries": [
