@@ -27,9 +27,9 @@
       "advice": "fijo",
       "confidence": 53,
       "xgHome": 1.11,
-      "xgAway": 1.42,
+      "xgAway": 1.43,
       "likelyScore": "1-1",
-      "over25": 46,
+      "over25": 47,
       "btts": 52,
       "formHome": [
         "G",
@@ -76,7 +76,7 @@
           "team": "Atlético",
           "goals": 8,
           "perGame": 0.47,
-          "chance": 28,
+          "chance": 29,
           "tag": "racha",
           "recent": 3,
           "window": 6,
@@ -106,23 +106,27 @@
         },
         {
           "team": "Atlético",
-          "player": "Morten Hjulmand",
-          "reason": "Lesión: Lesión muscular en el muslo — Baja hasta principios de enero"
+          "player": "David Hancko",
+          "reason": "Lesión: Trabajo al margen — Duda para la jornada 18"
         },
         {
           "team": "Atlético",
-          "player": "Juan Musso",
-          "reason": "Lesión: Indisposición — Disponible para la jornada 18"
+          "player": "Morten Hjulmand",
+          "reason": "Lesión: Lesión muscular en el muslo — Baja hasta principios de enero"
         }
       ],
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "El Rayo vuelve al trabajo sin Lejeune ni Batalla"
+          "title": "Atlético pide 20M más variables por Le Normand (P. Guarro)"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Atlético inicia negociaciones con el Elche por Germán Valera"
+          "title": "El Atlético incluye a Dani Martínez en la operación Valera"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "El Atlético prepara una oferta de 3 millones por Germán Valera"
         }
       ],
       "source": "modelo+cuotas",
@@ -141,29 +145,29 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 39,
+        "p1": 38,
         "px": 28,
-        "p2": 33
+        "p2": 34
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 46,
+        "p1": 45,
         "px": 28,
-        "p2": 26
+        "p2": 27
       },
       "marketProbs": {
         "p1": 37,
-        "px": 28,
-        "p2": 35
+        "px": 29,
+        "p2": 34
       },
       "alt": "2",
       "advice": "doble",
-      "confidence": 39,
+      "confidence": 38,
       "xgHome": 1.49,
-      "xgAway": 1.05,
+      "xgAway": 1.12,
       "likelyScore": "1-1",
-      "over25": 47,
-      "btts": 51,
+      "over25": 48,
+      "btts": 53,
       "formHome": [
         "P",
         "E",
@@ -219,7 +223,7 @@
           "goals": 3,
           "perGame": 0.19,
           "chance": 0,
-          "out": "Lesión — Disponible para la jornada 18",
+          "out": "Lesión — Duda para la jornada 18",
           "recent": 3,
           "window": 6
         },
@@ -228,7 +232,7 @@
           "team": "Valencia",
           "goals": 3,
           "perGame": 0.3,
-          "chance": 19,
+          "chance": 20,
           "recent": 1,
           "window": 6
         }
@@ -258,15 +262,15 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "El Levante ultima la salida de Cabello (I. Ledesma)"
+          "title": "El Levante valora comprar a Requena por 3,5M si se salva"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Levante avanza pendiente de Toljan y Oriol Rey"
+          "title": "Víctor García habla del derbi, los arbitrajes, Luís Castro, Carlos Espí, Ratkov, Prpić y su futuro en el Levante"
         },
         {
-          "src": "Marca",
-          "title": "El Valencia 'pesca' en la red de fichajes del Real Madrid"
+          "src": "FutbolFantasy",
+          "title": "El Levante valora ejecutar la opción de compra de Dani Requena"
         }
       ],
       "source": "modelo+cuotas",
@@ -285,8 +289,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 56,
-        "px": 24,
+        "p1": 57,
+        "px": 23,
         "p2": 20
       },
       "pick": "1",
@@ -296,12 +300,12 @@
         "p2": 25
       },
       "marketProbs": {
-        "p1": 57,
+        "p1": 58,
         "px": 23,
-        "p2": 20
+        "p2": 19
       },
       "advice": "fijo",
-      "confidence": 56,
+      "confidence": 57,
       "xgHome": 1.77,
       "xgAway": 1.19,
       "likelyScore": "1-1",
@@ -400,15 +404,15 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Sarr habla de su vuelta a los terrenos de juego y de los objetivos de la Real Sociedad"
+          "title": "Carlos Soler y Ochieng siguen al margen en la Real Sociedad"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Sabalza habla del partido contra la Real Sociedad, el mercado de invierno y los presupuestos"
+          "title": "Oyarzabal habla de su renovación, sus cifras, Matarazzo, la presión, los goles encajados y Osasuna"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Kike Barja analiza la vuelta de Arrasate, el golpe de la Copa y el partido contra la Real Sociedad"
+          "title": "Osasuna continúa preparando la visita a Anoeta"
         }
       ],
       "source": "modelo+cuotas",
@@ -707,7 +711,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Branchini habla del futuro de Endrick, las ofertas del Milan y la postura de Mourinho y del Real Madrid"
+          "title": "Actualizada posible alineación de Real Madrid"
         }
       ],
       "source": "modelo+cuotas",
@@ -733,8 +737,8 @@
       "pick": "2",
       "modelProbs": {
         "p1": 28,
-        "px": 26,
-        "p2": 46
+        "px": 27,
+        "p2": 45
       },
       "marketProbs": {
         "p1": 37,
@@ -745,10 +749,10 @@
       "advice": "doble",
       "confidence": 37,
       "xgHome": 1.23,
-      "xgAway": 1.64,
+      "xgAway": 1.61,
       "likelyScore": "1-1",
-      "over25": 55,
-      "btts": 58,
+      "over25": 54,
+      "btts": 57,
       "formHome": [
         "P",
         "P",
@@ -765,7 +769,7 @@
       ],
       "posHome": 20,
       "posAway": 19,
-      "reasoning": "Elche (19º) parte como favorito: se esperan 1.6 goles suyos por 1.2 del rival; viene de 0G-2E-3P en sus últimos 5. Baja: Ramón Enríquez (Málaga).",
+      "reasoning": "Elche (19º) parte como favorito: se esperan 1.6 goles suyos por 1.2 del rival; viene de 0G-2E-3P en sus últimos 5. Baja: Pedro Bigas (Elche).",
       "scorers": [
         {
           "player": "Adrián Niño",
@@ -793,7 +797,7 @@
           "team": "Elche",
           "goals": 6,
           "perGame": 0.35,
-          "chance": 44,
+          "chance": 43,
           "tag": "sequia",
           "recent": 0,
           "window": 6,
@@ -804,34 +808,38 @@
           "team": "Elche",
           "goals": 2,
           "perGame": 0.13,
-          "chance": 18,
+          "chance": 17,
           "recent": 1,
           "window": 6
         }
       ],
       "absences": [
         {
+          "team": "Elche",
+          "player": "Pedro Bigas",
+          "reason": "Lesión: Molestias sin determinar — Disponible para la jornada 18"
+        },
+        {
+          "team": "Elche",
+          "player": "Gonzalo Villar",
+          "reason": "Lesión: Trabajo al margen — Disponible para la jornada 18"
+        },
+        {
+          "team": "Elche",
+          "player": "Thomas Lemar",
+          "reason": "Lesión: Rotura en los isquiotibiales — Disponible para la jornada 18"
+        },
+        {
           "team": "Málaga",
           "player": "Ramón Enríquez",
-          "reason": "Lesión: Molestias en la rodilla — Baja hasta finales de enero"
-        },
-        {
-          "team": "Málaga",
-          "player": "Dani Lorenzo",
-          "reason": "Lesión: Lesión en el sóleo — Baja hasta mediados de enero"
-        },
-        {
-          "team": "Málaga",
-          "player": "Julen Lobete",
-          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta abril"
-        },
-        {
-          "team": "Málaga",
-          "player": "Rafa Garrido",
-          "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta febrero-marzo"
+          "reason": "Lesión: Sometido a artroscopia en la rodilla — Baja hasta finales de enero"
         }
       ],
       "news": [
+        {
+          "src": "Marca",
+          "title": "Al-Thani amenaza con impugnar la última junta de accionistas del Málaga"
+        },
         {
           "src": "Marca",
           "title": "El Málaga se interesa en Cédric de cara a este mercado de invierno"
@@ -839,10 +847,6 @@
         {
           "src": "Marca",
           "title": "El Málaga regresa al trabajo con la novedad de Akieme y la ausencia de Ramón"
-        },
-        {
-          "src": "Marca",
-          "title": "Un Málaga de seis centrales... busca central"
         }
       ],
       "source": "modelo+cuotas",
@@ -967,16 +971,16 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "El Racing cierra la cesión de Pitarch"
+          "src": "Marca",
+          "title": "Thiago Pitarch, al Racing"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Racing cierra los flecos de la cesión de Thiago Pitarch"
+          "title": "El Racing pregunta por la cesión de Endrick (Radio Marca)"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Racing retoma el trabajo sin Pedro Felipe y con cinco jugadores al margen"
+          "title": "Thiago Pitarch se estrena con el grupo del Racing"
         }
       ],
       "source": "modelo+cuotas",
@@ -1097,15 +1101,15 @@
       "news": [
         {
           "src": "Marca",
+          "title": "2500 celtistas celebran la Navidad con el Celta antes del derbi"
+        },
+        {
+          "src": "Marca",
           "title": "La plantilla del Celta tendrá un encuentro con la afición para celebrar la Navidad y en la semana del derbi"
         },
         {
           "src": "Marca",
           "title": "Chupete seduce a Primera: Celta y Espanyol lo quieren en enero"
-        },
-        {
-          "src": "Marca",
-          "title": "Lukaku, el sueño casi imposible del Celta"
         }
       ],
       "source": "modelo+cuotas",
@@ -1125,8 +1129,8 @@
       "league": "laliga",
       "probs": {
         "p1": 56,
-        "px": 23,
-        "p2": 21
+        "px": 24,
+        "p2": 20
       },
       "pick": "1",
       "modelProbs": {
@@ -1136,8 +1140,8 @@
       },
       "marketProbs": {
         "p1": 56,
-        "px": 23,
-        "p2": 21
+        "px": 24,
+        "p2": 20
       },
       "advice": "fijo",
       "confidence": 56,
@@ -1241,20 +1245,28 @@
           "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta abril"
         },
         {
-          "team": "Alavés",
-          "player": "Ander Guevara",
-          "reason": "Lesión: Fractura de arco cigomático — Duda para la jornada 18"
-        },
-        {
           "team": "Betis",
           "player": "Antony",
           "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta enero"
+        },
+        {
+          "team": "Betis",
+          "player": "Giovani Lo Celso",
+          "reason": "Lesión: Lesión de rodilla — Baja hasta enero"
         }
       ],
       "news": [
         {
+          "src": "Marca",
+          "title": "El Betis encara un comienzo de año decisivo para la financiación del nuevo Villamarín"
+        },
+        {
           "src": "FutbolFantasy",
-          "title": "El Alavés pregunta por Palumbo para verano (M. Moretto)"
+          "title": "Actualizada posible alineación de Alavés"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "El Alavés vuelve al trabajo con Ander Guevara recuperado"
         }
       ],
       "source": "modelo+cuotas",
@@ -1338,11 +1350,15 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Girona-Sabadell, un derbi inimaginable hace apenas dos años"
+        },
+        {
+          "src": "Marca",
           "title": "Adrián Marín cambiará la MLS por el Girona"
         },
         {
           "src": "Marca",
-          "title": "2026, el año histórico e inolvidable que el Sabadell vivió 'peligrosamente'"
+          "title": "Girona-Sabadell, un derbi inimaginable hace apenas dos años"
         }
       ],
       "source": "modelo+cuotas",
@@ -1540,11 +1556,11 @@
         },
         {
           "src": "Marca",
-          "title": "El Granada dispara con balas de fogueo"
+          "title": "El mercado llama a la puerta del Almería: un nueve y un central por Navidad"
         },
         {
           "src": "Marca",
-          "title": "El mercado llama a la puerta del Almería: un nueve y un central por Navidad"
+          "title": "El ascenso directo no tapa las grietas del Almería"
         }
       ],
       "source": "modelo+cuotas",
@@ -1629,15 +1645,15 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Sandro se encomienda al derbi para cambiar el rumbo de Las Palmas"
+        },
+        {
+          "src": "Marca",
           "title": "La cantera de Las Palmas se revaloriza"
         },
         {
           "src": "Marca",
           "title": "El otro mercado de fichajes de Las Palmas"
-        },
-        {
-          "src": "Marca",
-          "title": "Verano de errores, invierno de urgencias: la factura de Helguera en Las Palmas"
         }
       ],
       "source": "modelo+cuotas",
@@ -1755,10 +1771,6 @@
         {
           "src": "Marca",
           "title": "Si el Castellón mueve ficha en el mercado es para el puesto de portero"
-        },
-        {
-          "src": "Marca",
-          "title": "El Castellón no tiene freno y ya es campeón de invierno"
         }
       ],
       "source": "modelo+cuotas",
@@ -1785,19 +1797,19 @@
     "priced": true,
     "dist": {
       "h": [
-        0.492,
-        0.349,
-        0.124,
-        0.035
+        0.497,
+        0.348,
+        0.122,
+        0.034
       ],
       "a": [
-        0.083,
-        0.207,
+        0.082,
+        0.206,
         0.257,
-        0.452
+        0.455
       ]
     },
-    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (49%) y BARCELONA marca más de 2 (45%)."
+    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (50%) y BARCELONA marca más de 2 (46%)."
   },
   "signs": "2 1 1 1 1 2 2 1 1 1 1 1 1 2",
   "ticketSafe": {
@@ -1818,7 +1830,7 @@
       "2"
     ],
     "expectedHits": 7.1,
-    "pAll": 0.005177,
+    "pAll": 0.005134,
     "surprises": []
   },
   "ticketValue": {
@@ -1839,7 +1851,7 @@
       "X"
     ],
     "expectedHits": 6.5,
-    "pAll": 0.000942,
+    "pAll": 0.000934,
     "surprises": [
       10,
       13,
@@ -1852,10 +1864,10 @@
     "twos": 4
   },
   "expectedHits": 7.1,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 85%) y R.SOCIEDAD-OSASUNA (1, 56%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 85%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
   "confidence": 51,
   "columns": 16,
-  "generatedAt": "2026-12-29T09:38:54.122Z",
+  "generatedAt": "2026-12-29T18:03:38.325Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
