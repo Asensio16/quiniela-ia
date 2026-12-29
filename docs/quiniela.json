@@ -20,8 +20,8 @@
         "p2": 43
       },
       "marketProbs": {
-        "p1": 22,
-        "px": 24,
+        "p1": 21,
+        "px": 25,
         "p2": 54
       },
       "advice": "fijo",
@@ -116,6 +116,10 @@
         }
       ],
       "news": [
+        {
+          "src": "FutbolFantasy",
+          "title": "El Rayo vuelve al trabajo sin Lejeune ni Batalla"
+        },
         {
           "src": "FutbolFantasy",
           "title": "El Atlético inicia negociaciones con el Elche por Germán Valera"
@@ -254,15 +258,15 @@
       "news": [
         {
           "src": "FutbolFantasy",
+          "title": "El Levante ultima la salida de Cabello (I. Ledesma)"
+        },
+        {
+          "src": "FutbolFantasy",
           "title": "El Levante avanza pendiente de Toljan y Oriol Rey"
         },
         {
-          "src": "Marca",
-          "title": "El Valencia se mueve: se va Sato al Eldense y llega Ilias del Villarreal"
-        },
-        {
-          "src": "Marca",
-          "title": "Aquella revolución de enero de 2014 en el Valencia de la que Braulio ya no pudo participar... pero puso su granito"
+          "src": "FutbolFantasy",
+          "title": "El Valencia cierra el fichaje de Ilias Akhomach"
         }
       ],
       "source": "modelo+cuotas",
@@ -396,15 +400,15 @@
       "news": [
         {
           "src": "FutbolFantasy",
+          "title": "Sarr habla de su vuelta a los terrenos de juego y de los objetivos de la Real Sociedad"
+        },
+        {
+          "src": "FutbolFantasy",
           "title": "Sabalza habla del partido contra la Real Sociedad, el mercado de invierno y los presupuestos"
         },
         {
           "src": "FutbolFantasy",
           "title": "Kike Barja analiza la vuelta de Arrasate, el golpe de la Copa y el partido contra la Real Sociedad"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Osasuna prepara la visita a Anoeta sin bajas médicas"
         }
       ],
       "source": "modelo+cuotas",
@@ -539,16 +543,16 @@
       ],
       "news": [
         {
+          "src": "FutbolFantasy",
+          "title": "El Villarreal vuelve al trabajo con Hamache y Renato Veiga, pero sin Akhomach"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Oficial: Ilyes Hamache ficha por el Villarreal hasta 2032"
+        },
+        {
           "src": "Marca",
           "title": "El Villarreal refuerza su banda izquierda con Ilyes Hamache"
-        },
-        {
-          "src": "Marca",
-          "title": "El Valencia se mueve: se va Sato al Eldense y llega Ilias del Villarreal"
-        },
-        {
-          "src": "Marca",
-          "title": "El Villarreal cambia a llias por Ilyes"
         }
       ],
       "source": "modelo+cuotas",
@@ -698,12 +702,12 @@
           "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Real Madrid"
+          "src": "Marca",
+          "title": "Los gemelos Mateo del Real Madrid protagonistas de los cuartos de final de LaLiga FC Futures"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Real Madrid propone a Gonzalo Petit terminar la temporada en el Castilla"
+          "title": "Branchini habla del futuro de Endrick, las ofertas del Milan y la postura de Mourinho y del Real Madrid"
         }
       ],
       "source": "modelo+cuotas",
@@ -733,9 +737,9 @@
         "p2": 46
       },
       "marketProbs": {
-        "p1": 38,
+        "p1": 37,
         "px": 27,
-        "p2": 35
+        "p2": 36
       },
       "alt": "1",
       "advice": "doble",
@@ -761,7 +765,7 @@
       ],
       "posHome": 20,
       "posAway": 19,
-      "reasoning": "Elche (19º) parte como favorito: se esperan 1.6 goles suyos por 1.2 del rival; viene de 0G-2E-3P en sus últimos 5. Baja: Dani Lorenzo (Málaga).",
+      "reasoning": "Elche (19º) parte como favorito: se esperan 1.6 goles suyos por 1.2 del rival; viene de 0G-2E-3P en sus últimos 5. Baja: Ramón Enríquez (Málaga).",
       "scorers": [
         {
           "player": "Adrián Niño",
@@ -808,6 +812,11 @@
       "absences": [
         {
           "team": "Málaga",
+          "player": "Ramón Enríquez",
+          "reason": "Lesión: Molestias en la rodilla — Baja hasta finales de enero"
+        },
+        {
+          "team": "Málaga",
           "player": "Dani Lorenzo",
           "reason": "Lesión: Lesión en el sóleo — Baja hasta mediados de enero"
         },
@@ -820,25 +829,20 @@
           "team": "Málaga",
           "player": "Rafa Garrido",
           "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta febrero-marzo"
-        },
-        {
-          "team": "Málaga",
-          "player": "Carlos Dotor",
-          "reason": "Lesión: Lesión en el bíceps femoral — Duda para la jornada 18"
         }
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "Un Málaga de seis centrales... busca central"
+          "src": "FutbolFantasy",
+          "title": "El Málaga se interesa por Iván Cédric (Marca)"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Málaga no contempla vender a Chupe"
+          "title": "Bogarde rechaza al Málaga (Radio Marca Málaga)"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Málaga no se plantea la salida de Chupe en enero"
+          "title": "Actualizada posible alineación de Málaga"
         }
       ],
       "source": "modelo+cuotas",
@@ -964,15 +968,15 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "El Racing retoma el trabajo sin Pedro Felipe y con Andrés Martín al margen"
+          "title": "El Racing cierra la cesión de Pitarch"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Acuerdo por la cesión de Thiago Pitarch al Racing hasta final de temporada"
+          "title": "El Racing cierra los flecos de la cesión de Thiago Pitarch"
         },
         {
-          "src": "Marca",
-          "title": "El Athletic repesca a Eder García"
+          "src": "FutbolFantasy",
+          "title": "El Racing retoma el trabajo sin Pedro Felipe y con cinco jugadores al margen"
         }
       ],
       "source": "modelo+cuotas",
@@ -1009,10 +1013,10 @@
       "advice": "fijo",
       "confidence": 50,
       "xgHome": 1.45,
-      "xgAway": 0.93,
+      "xgAway": 0.94,
       "likelyScore": "1-1",
       "over25": 43,
-      "btts": 47,
+      "btts": 48,
       "formHome": [
         "P",
         "E",
@@ -1120,8 +1124,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 55,
-        "px": 24,
+        "p1": 56,
+        "px": 23,
         "p2": 21
       },
       "pick": "1",
@@ -1136,7 +1140,7 @@
         "p2": 21
       },
       "advice": "fijo",
-      "confidence": 55,
+      "confidence": 56,
       "xgHome": 1.8,
       "xgAway": 1.05,
       "likelyScore": "1-1",
@@ -1249,16 +1253,8 @@
       ],
       "news": [
         {
-          "src": "Marca",
-          "title": "El Betis elimina al Sevilla, el Espanyol golea al Barça y el Madrid termina líder de grupo"
-        },
-        {
-          "src": "Marca",
-          "title": "El Betis elimina al Sevilla, el Espanyol golea al Barça y el Madrid termina líder de grupo"
-        },
-        {
           "src": "FutbolFantasy",
-          "title": "El Betis piensa en Miguel Calzado como director deportivo a partir de febrero ante la inminente marcha de Fajardo"
+          "title": "El Alavés pregunta por Palumbo para verano (M. Moretto)"
         }
       ],
       "source": "modelo+cuotas",
@@ -1382,8 +1378,8 @@
         "p2": 36
       },
       "marketProbs": {
-        "p1": 50,
-        "px": 27,
+        "p1": 49,
+        "px": 28,
         "p2": 23
       },
       "advice": "fijo",
@@ -1612,22 +1608,22 @@
         {
           "team": "Las Palmas",
           "player": "Enrique Clemente",
-          "reason": "Lesión: Meniscopatía externa de la rodilla izquierda — Baja hasta enero"
-        },
-        {
-          "team": "Las Palmas",
-          "player": "Taisei Miyashiro",
-          "reason": "Lesión: Esguince de tobillo — Duda para la jornada 20"
+          "reason": "Lesión: Meniscopatía externa de la rodilla izquierda — Baja hasta principios de enero"
         },
         {
           "team": "Las Palmas",
           "player": "José Antonio Caro",
-          "reason": "Lesión: Rotura en los isquiotibiales — Duda para la jornada 20"
+          "reason": "Lesión: Rotura en los isquiotibiales — Baja para la jornada 20"
         },
         {
           "team": "Las Palmas",
           "player": "Edward Cedeño",
           "reason": "Lesión: Rotura del tendón del recto femoral derecho — Duda para la jornada 20"
+        },
+        {
+          "team": "Las Palmas",
+          "player": "Aboubacar Bassinga",
+          "reason": "Lesión: Lesión indeterminada — Duda para la jornada 20"
         }
       ],
       "news": [
@@ -1743,7 +1739,7 @@
         {
           "team": "Castellón",
           "player": "Juanjo Nieto",
-          "reason": "Lesión: Molestias sin determinar — Duda para la jornada 20"
+          "reason": "Lesión: Molestias musculares — Duda para la jornada 20"
         },
         {
           "team": "Castellón",
@@ -1753,16 +1749,16 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "El Real Oviedo rescinde el contrato de Morales menos de tres meses después de su fichaje"
-        },
-        {
           "src": "Marca",
           "title": "El Castellón renueva al Zamora de LaLiga Hypermotion"
         },
         {
           "src": "Marca",
           "title": "Si el Castellón mueve ficha en el mercado es para el puesto de portero"
+        },
+        {
+          "src": "Marca",
+          "title": "El Castellón no tiene freno y ya es campeón de invierno"
         }
       ],
       "source": "modelo+cuotas",
@@ -1791,14 +1787,14 @@
       "h": [
         0.493,
         0.349,
-        0.123,
+        0.124,
         0.035
       ],
       "a": [
         0.084,
         0.208,
         0.258,
-        0.45
+        0.451
       ]
     },
     "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (49%) y BARCELONA marca más de 2 (45%)."
@@ -1821,8 +1817,8 @@
       "1",
       "2"
     ],
-    "expectedHits": 7,
-    "pAll": 0.004897,
+    "expectedHits": 7.1,
+    "pAll": 0.004986,
     "surprises": []
   },
   "ticketValue": {
@@ -1843,7 +1839,7 @@
       "X"
     ],
     "expectedHits": 6.4,
-    "pAll": 0.000891,
+    "pAll": 0.000908,
     "surprises": [
       10,
       13,
@@ -1855,11 +1851,11 @@
     "xs": 0,
     "twos": 4
   },
-  "expectedHits": 7,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 85%) y R.SOCIEDAD-OSASUNA (1, 55%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
+  "expectedHits": 7.1,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 85%) y BETIS-ALAVÉS (1, 56%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
   "confidence": 50,
   "columns": 16,
-  "generatedAt": "2026-12-28T17:51:53.877Z",
+  "generatedAt": "2026-12-29T01:56:13.847Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
