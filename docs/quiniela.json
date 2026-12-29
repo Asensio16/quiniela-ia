@@ -127,9 +127,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 14,
-        "px": 18,
-        "p2": 68
+        "p1": 16,
+        "px": 17,
+        "p2": 67
       },
       "publicSrc": "lae"
     },
@@ -265,15 +265,15 @@
           "title": "El Levante avanza pendiente de Toljan y Oriol Rey"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "El Valencia cierra el fichaje de Ilias Akhomach"
+          "src": "Marca",
+          "title": "El Valencia 'pesca' en la red de fichajes del Real Madrid"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 28,
-        "px": 35,
-        "p2": 37
+        "px": 34,
+        "p2": 38
       },
       "publicSrc": "lae"
     },
@@ -285,9 +285,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 55,
+        "p1": 56,
         "px": 24,
-        "p2": 21
+        "p2": 20
       },
       "pick": "1",
       "modelProbs": {
@@ -296,12 +296,12 @@
         "p2": 25
       },
       "marketProbs": {
-        "p1": 56,
-        "px": 24,
+        "p1": 57,
+        "px": 23,
         "p2": 20
       },
       "advice": "fijo",
-      "confidence": 55,
+      "confidence": 56,
       "xgHome": 1.77,
       "xgAway": 1.19,
       "likelyScore": "1-1",
@@ -427,9 +427,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 51,
+        "p1": 52,
         "px": 24,
-        "p2": 25
+        "p2": 24
       },
       "pick": "1",
       "modelProbs": {
@@ -438,12 +438,12 @@
         "p2": 17
       },
       "marketProbs": {
-        "p1": 49,
+        "p1": 50,
         "px": 25,
-        "p2": 26
+        "p2": 25
       },
       "advice": "fijo",
-      "confidence": 51,
+      "confidence": 52,
       "xgHome": 2.15,
       "xgAway": 1.03,
       "likelyScore": "1-1",
@@ -543,16 +543,16 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "El Villarreal vuelve al trabajo con Hamache y Renato Veiga, pero sin Akhomach"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Oficial: Ilyes Hamache ficha por el Villarreal hasta 2032"
+          "src": "Marca",
+          "title": "El Villarreal refuerza su banda izquierda con Ilyes Hamache"
         },
         {
           "src": "Marca",
-          "title": "El Villarreal refuerza su banda izquierda con Ilyes Hamache"
+          "title": "El Valencia se mueve: se va Sato al Eldense y llega Ilias del Villarreal"
+        },
+        {
+          "src": "Marca",
+          "title": "El Villarreal cambia a llias por Ilyes"
         }
       ],
       "source": "modelo+cuotas",
@@ -699,11 +699,11 @@
       "news": [
         {
           "src": "Marca",
-          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
+          "title": "El Valencia 'pesca' en la red de fichajes del Real Madrid"
         },
         {
           "src": "Marca",
-          "title": "Los gemelos Mateo del Real Madrid protagonistas de los cuartos de final de LaLiga FC Futures"
+          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
         },
         {
           "src": "FutbolFantasy",
@@ -712,8 +712,8 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 86,
-        "px": 7,
+        "p1": 84,
+        "px": 9,
         "p2": 7
       },
       "publicSrc": "lae"
@@ -833,16 +833,16 @@
       ],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "El Málaga se interesa por Iván Cédric (Marca)"
+          "src": "Marca",
+          "title": "El Málaga se interesa en Cédric de cara a este mercado de invierno"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Bogarde rechaza al Málaga (Radio Marca Málaga)"
+          "src": "Marca",
+          "title": "El Málaga regresa al trabajo con la novedad de Akieme y la ausencia de Ramón"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Málaga"
+          "src": "Marca",
+          "title": "Un Málaga de seis centrales... busca central"
         }
       ],
       "source": "modelo+cuotas",
@@ -982,8 +982,8 @@
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 22,
-        "px": 23,
-        "p2": 55
+        "px": 26,
+        "p2": 52
       },
       "publicSrc": "lae"
     },
@@ -1097,21 +1097,21 @@
       "news": [
         {
           "src": "Marca",
-          "title": "El año en el que el Celta Fortuna hizo historia"
+          "title": "La plantilla del Celta tendrá un encuentro con la afición para celebrar la Navidad y en la semana del derbi"
         },
         {
           "src": "Marca",
-          "title": "Ni el pichichi Álvaro Marín saca al Celta Fortuna del descenso"
+          "title": "Chupete seduce a Primera: Celta y Espanyol lo quieren en enero"
         },
         {
           "src": "Marca",
-          "title": "cELTA fORTUNA 1-3 eLDENSE"
+          "title": "Lukaku, el sueño casi imposible del Celta"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 45,
-        "px": 32,
+        "p1": 44,
+        "px": 33,
         "p2": 23
       },
       "publicSrc": "lae"
@@ -1259,9 +1259,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 77,
+        "p1": 76,
         "px": 14,
-        "p2": 9
+        "p2": 10
       },
       "publicSrc": "lae"
     },
@@ -1347,15 +1347,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 71,
-        "px": 19,
-        "p2": 10
+        "p1": 69,
+        "px": 20,
+        "p2": 11
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "X",
         "prob": 0.28,
-        "value": 1.473684210526316
+        "value": 1.4000000000000001
       },
       "valuePick": true
     },
@@ -1379,8 +1379,8 @@
       },
       "marketProbs": {
         "p1": 49,
-        "px": 28,
-        "p2": 23
+        "px": 27,
+        "p2": 24
       },
       "advice": "fijo",
       "confidence": 47,
@@ -1444,9 +1444,9 @@
       "news": [],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 41,
+        "p1": 44,
         "px": 31,
-        "p2": 28
+        "p2": 25
       },
       "publicSrc": "lae"
     },
@@ -1550,8 +1550,8 @@
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 31,
-        "px": 31,
-        "p2": 38
+        "px": 32,
+        "p2": 37
       },
       "publicSrc": "lae"
     },
@@ -1763,15 +1763,15 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 21,
-        "px": 18,
-        "p2": 61
+        "p1": 22,
+        "px": 21,
+        "p2": 57
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "X",
         "prob": 0.27,
-        "value": 1.5000000000000002
+        "value": 1.2857142857142858
       },
       "valuePick": true
     }
@@ -1785,16 +1785,16 @@
     "priced": true,
     "dist": {
       "h": [
-        0.493,
+        0.492,
         0.349,
         0.124,
         0.035
       ],
       "a": [
-        0.084,
-        0.208,
-        0.258,
-        0.451
+        0.083,
+        0.207,
+        0.257,
+        0.452
       ]
     },
     "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (49%) y BARCELONA marca más de 2 (45%)."
@@ -1818,7 +1818,7 @@
       "2"
     ],
     "expectedHits": 7.1,
-    "pAll": 0.004986,
+    "pAll": 0.005177,
     "surprises": []
   },
   "ticketValue": {
@@ -1838,8 +1838,8 @@
       "2",
       "X"
     ],
-    "expectedHits": 6.4,
-    "pAll": 0.000908,
+    "expectedHits": 6.5,
+    "pAll": 0.000942,
     "surprises": [
       10,
       13,
@@ -1852,10 +1852,10 @@
     "twos": 4
   },
   "expectedHits": 7.1,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 85%) y BETIS-ALAVÉS (1, 56%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
-  "confidence": 50,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 85%) y R.SOCIEDAD-OSASUNA (1, 56%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
+  "confidence": 51,
   "columns": 16,
-  "generatedAt": "2026-12-29T01:56:13.847Z",
+  "generatedAt": "2026-12-29T09:38:54.122Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
