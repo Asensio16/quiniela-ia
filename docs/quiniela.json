@@ -21,8 +21,8 @@
       },
       "marketProbs": {
         "p1": 21,
-        "px": 25,
-        "p2": 54
+        "px": 24,
+        "p2": 55
       },
       "advice": "fijo",
       "confidence": 53,
@@ -118,15 +118,15 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Atlético pide 20M más variables por Le Normand (P. Guarro)"
+          "title": "El Rayo sigue pendiente de Batalla y Lejeune antes del derbi"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Grimaldo habla de su adaptación al Atlético, el Mundial, los últimos resultados y sus objetivos para 2027"
         },
         {
           "src": "FutbolFantasy",
           "title": "El Atlético incluye a Dani Martínez en la operación Valera"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "El Atlético prepara una oferta de 3 millones por Germán Valera"
         }
       ],
       "source": "modelo+cuotas",
@@ -145,9 +145,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 38,
+        "p1": 39,
         "px": 28,
-        "p2": 34
+        "p2": 33
       },
       "pick": "1",
       "modelProbs": {
@@ -157,12 +157,12 @@
       },
       "marketProbs": {
         "p1": 37,
-        "px": 29,
-        "p2": 34
+        "px": 28,
+        "p2": 35
       },
       "alt": "2",
       "advice": "doble",
-      "confidence": 38,
+      "confidence": 39,
       "xgHome": 1.49,
       "xgAway": 1.12,
       "likelyScore": "1-1",
@@ -262,15 +262,15 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "El Levante valora comprar a Requena por 3,5M si se salva"
-        },
-        {
-          "src": "FutbolFantasy",
           "title": "Víctor García habla del derbi, los arbitrajes, Luís Castro, Carlos Espí, Ratkov, Prpić y su futuro en el Levante"
         },
         {
           "src": "FutbolFantasy",
           "title": "El Levante valora ejecutar la opción de compra de Dani Requena"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Toljan y Oriol Rey siguen trabajando parcialmente con el Levante"
         }
       ],
       "source": "modelo+cuotas",
@@ -404,15 +404,11 @@
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Carlos Soler y Ochieng siguen al margen en la Real Sociedad"
+          "title": "Actualizada posible alineación de Osasuna"
         },
         {
           "src": "FutbolFantasy",
           "title": "Oyarzabal habla de su renovación, sus cifras, Matarazzo, la presión, los goles encajados y Osasuna"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Osasuna continúa preparando la visita a Anoeta"
         }
       ],
       "source": "modelo+cuotas",
@@ -442,9 +438,9 @@
         "p2": 17
       },
       "marketProbs": {
-        "p1": 50,
+        "p1": 49,
         "px": 25,
-        "p2": 25
+        "p2": 26
       },
       "advice": "fijo",
       "confidence": 52,
@@ -548,15 +544,15 @@
       "news": [
         {
           "src": "Marca",
+          "title": "El Villarreal deja una puerta de mercado abierta"
+        },
+        {
+          "src": "Marca",
           "title": "El Villarreal refuerza su banda izquierda con Ilyes Hamache"
         },
         {
           "src": "Marca",
           "title": "El Valencia se mueve: se va Sato al Eldense y llega Ilias del Villarreal"
-        },
-        {
-          "src": "Marca",
-          "title": "El Villarreal cambia a llias por Ilyes"
         }
       ],
       "source": "modelo+cuotas",
@@ -575,9 +571,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 85,
+        "p1": 84,
         "px": 11,
-        "p2": 4
+        "p2": 5
       },
       "pick": "1",
       "modelProbs": {
@@ -586,12 +582,12 @@
         "p2": 7
       },
       "marketProbs": {
-        "p1": 87,
+        "p1": 86,
         "px": 9,
-        "p2": 4
+        "p2": 5
       },
       "advice": "fijo",
-      "confidence": 85,
+      "confidence": 84,
       "xgHome": 1.98,
       "xgAway": 0.46,
       "likelyScore": "2-0",
@@ -613,7 +609,7 @@
       ],
       "posHome": 2,
       "posAway": 16,
-      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (85%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 2.0 goles suyos por 0.5 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Kiko Femenia (Getafe).",
+      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (84%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 2.0 goles suyos por 0.5 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Kiko Femenia (Getafe).",
       "scorers": [
         {
           "player": "Kylian Mbappé",
@@ -706,12 +702,12 @@
           "title": "El Valencia 'pesca' en la red de fichajes del Real Madrid"
         },
         {
-          "src": "Marca",
-          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Real Madrid"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Real Madrid"
+          "title": "Konaté habla de su salida del Liverpool, la exigencia del Real Madrid y su objetivo de ser el mejor central del mundo"
         }
       ],
       "source": "modelo+cuotas",
@@ -865,9 +861,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 25,
+        "p1": 24,
         "px": 23,
-        "p2": 52
+        "p2": 53
       },
       "pick": "2",
       "modelProbs": {
@@ -876,12 +872,12 @@
         "p2": 39
       },
       "marketProbs": {
-        "p1": 23,
+        "p1": 22,
         "px": 23,
-        "p2": 54
+        "p2": 55
       },
       "advice": "fijo",
-      "confidence": 52,
+      "confidence": 53,
       "xgHome": 1.54,
       "xgAway": 1.63,
       "likelyScore": "1-1",
@@ -903,7 +899,7 @@
       ],
       "posHome": 12,
       "posAway": 6,
-      "reasoning": "Las casas de apuestas ven más favorito a Athletic (52%) que nuestras estadísticas. Partido muy igualado: se esperan 1.5-1.6 goles y hay pocas diferencias entre los dos equipos. Baja: Beñat Prados (Athletic).",
+      "reasoning": "Las casas de apuestas ven más favorito a Athletic (53%) que nuestras estadísticas. Partido muy igualado: se esperan 1.5-1.6 goles y hay pocas diferencias entre los dos equipos. Baja: Beñat Prados (Athletic).",
       "scorers": [
         {
           "player": "Yassir Zabiri",
@@ -975,12 +971,12 @@
           "title": "Thiago Pitarch, al Racing"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "El Racing pregunta por la cesión de Endrick (Radio Marca)"
+          "src": "Marca",
+          "title": "La masa social rojiblanca crece: el Athletic tendrá 1004 nuevos socios"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Thiago Pitarch se estrena con el grupo del Racing"
+          "title": "Yeray, Laporte y Gerenabarrena, al margen en la vuelta al trabajo del Athletic"
         }
       ],
       "source": "modelo+cuotas",
@@ -1005,9 +1001,9 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 48,
+        "p1": 47,
         "px": 29,
-        "p2": 23
+        "p2": 24
       },
       "marketProbs": {
         "p1": 50,
@@ -1016,11 +1012,11 @@
       },
       "advice": "fijo",
       "confidence": 50,
-      "xgHome": 1.45,
+      "xgHome": 1.43,
       "xgAway": 0.94,
       "likelyScore": "1-1",
-      "over25": 43,
-      "btts": 48,
+      "over25": 42,
+      "btts": 47,
       "formHome": [
         "P",
         "E",
@@ -1037,14 +1033,14 @@
       ],
       "posHome": 17,
       "posAway": 13,
-      "reasoning": "Celta (17º) parte como favorito: se esperan 1.4 goles suyos por 0.9 del rival; viene de 0G-1E-4P en sus últimos 5. Baja: Iago Aspas (Celta).",
+      "reasoning": "Celta (17º) parte como favorito: se esperan 1.4 goles suyos por 0.9 del rival; viene de 0G-1E-4P en sus últimos 5. Baja: Carl Starfelt (Celta).",
       "scorers": [
         {
           "player": "Ferran Jutglà",
           "team": "Celta",
           "goals": 3,
           "perGame": 0.2,
-          "chance": 27,
+          "chance": 26,
           "recent": 1,
           "window": 6
         },
@@ -1053,7 +1049,7 @@
           "team": "Celta",
           "goals": 3,
           "perGame": 0.21,
-          "chance": 27,
+          "chance": 26,
           "recent": 1,
           "window": 6
         },
@@ -1079,13 +1075,13 @@
       "absences": [
         {
           "team": "Celta",
-          "player": "Iago Aspas",
-          "reason": "Lesión: Rotura fibrilar en el bíceps femoral — Baja hasta mediados de enero"
+          "player": "Carl Starfelt",
+          "reason": "Lesión: Lesión en el semimembranoso"
         },
         {
           "team": "Celta",
-          "player": "Carl Starfelt",
-          "reason": "Lesión: Lesión en los isquiotibiales — Duda para la jornada 18"
+          "player": "Iago Aspas",
+          "reason": "Lesión: Rotura fibrilar en el bíceps femoral — Baja hasta mediados de enero"
         },
         {
           "team": "Celta",
@@ -1129,8 +1125,8 @@
       "league": "laliga",
       "probs": {
         "p1": 56,
-        "px": 24,
-        "p2": 20
+        "px": 23,
+        "p2": 21
       },
       "pick": "1",
       "modelProbs": {
@@ -1140,8 +1136,8 @@
       },
       "marketProbs": {
         "p1": 56,
-        "px": 24,
-        "p2": 20
+        "px": 23,
+        "p2": 21
       },
       "advice": "fijo",
       "confidence": 56,
@@ -1262,11 +1258,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Alavés"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "El Alavés vuelve al trabajo con Ander Guevara recuperado"
+          "title": "Actualizada posible alineación de Betis"
         }
       ],
       "source": "modelo+cuotas",
@@ -1557,10 +1549,6 @@
         {
           "src": "Marca",
           "title": "El mercado llama a la puerta del Almería: un nueve y un central por Navidad"
-        },
-        {
-          "src": "Marca",
-          "title": "El ascenso directo no tapa las grietas del Almería"
         }
       ],
       "source": "modelo+cuotas",
@@ -1645,15 +1633,15 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Ramírez confirma que Las Palmas acudirá al mercado de invierno: \"Claro que haremos algo\""
+        },
+        {
+          "src": "Marca",
           "title": "Sandro se encomienda al derbi para cambiar el rumbo de Las Palmas"
         },
         {
           "src": "Marca",
-          "title": "La cantera de Las Palmas se revaloriza"
-        },
-        {
-          "src": "Marca",
-          "title": "El otro mercado de fichajes de Las Palmas"
+          "title": "Ramírez confirma que Las Palmas acudirá al mercado de invierno: \"Claro que haremos algo\""
         }
       ],
       "source": "modelo+cuotas",
@@ -1767,10 +1755,6 @@
         {
           "src": "Marca",
           "title": "El Castellón renueva al Zamora de LaLiga Hypermotion"
-        },
-        {
-          "src": "Marca",
-          "title": "Si el Castellón mueve ficha en el mercado es para el puesto de portero"
         }
       ],
       "source": "modelo+cuotas",
@@ -1797,19 +1781,19 @@
     "priced": true,
     "dist": {
       "h": [
-        0.497,
+        0.495,
         0.348,
-        0.122,
-        0.034
+        0.123,
+        0.035
       ],
       "a": [
         0.082,
-        0.206,
+        0.205,
         0.257,
-        0.455
+        0.456
       ]
     },
-    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (50%) y BARCELONA marca más de 2 (46%)."
+    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (49%) y BARCELONA marca más de 2 (46%)."
   },
   "signs": "2 1 1 1 1 2 2 1 1 1 1 1 1 2",
   "ticketSafe": {
@@ -1830,7 +1814,7 @@
       "2"
     ],
     "expectedHits": 7.1,
-    "pAll": 0.005134,
+    "pAll": 0.005307,
     "surprises": []
   },
   "ticketValue": {
@@ -1851,7 +1835,7 @@
       "X"
     ],
     "expectedHits": 6.5,
-    "pAll": 0.000934,
+    "pAll": 0.000966,
     "surprises": [
       10,
       13,
@@ -1864,10 +1848,10 @@
     "twos": 4
   },
   "expectedHits": 7.1,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 85%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 84%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
   "confidence": 51,
   "columns": 16,
-  "generatedAt": "2026-12-29T18:03:38.325Z",
+  "generatedAt": "2026-12-29T23:40:58.909Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
