@@ -118,22 +118,22 @@
       "news": [
         {
           "src": "FutbolFantasy",
+          "title": "Alineaciones probables y previa fantasy del Rayo - Atlético"
+        },
+        {
+          "src": "FutbolFantasy",
           "title": "El Rayo sigue pendiente de Batalla y Lejeune antes del derbi"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Grimaldo habla de su adaptación al Atlético, el Mundial, los últimos resultados y sus objetivos para 2027"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "El Atlético incluye a Dani Martínez en la operación Valera"
+          "title": "Alineaciones probables y previa fantasy del Rayo - Atlético"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 16,
-        "px": 17,
-        "p2": 67
+        "p1": 12,
+        "px": 16,
+        "p2": 72
       },
       "publicSrc": "lae"
     },
@@ -145,9 +145,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 39,
+        "p1": 38,
         "px": 28,
-        "p2": 33
+        "p2": 34
       },
       "pick": "1",
       "modelProbs": {
@@ -157,12 +157,12 @@
       },
       "marketProbs": {
         "p1": 37,
-        "px": 28,
-        "p2": 35
+        "px": 29,
+        "p2": 34
       },
       "alt": "2",
       "advice": "doble",
-      "confidence": 39,
+      "confidence": 38,
       "xgHome": 1.49,
       "xgAway": 1.12,
       "likelyScore": "1-1",
@@ -262,22 +262,22 @@
       "news": [
         {
           "src": "FutbolFantasy",
+          "title": "Alineaciones probables y previa fantasy del Levante - Valencia"
+        },
+        {
+          "src": "FutbolFantasy",
           "title": "Víctor García habla del derbi, los arbitrajes, Luís Castro, Carlos Espí, Ratkov, Prpić y su futuro en el Levante"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "El Levante valora ejecutar la opción de compra de Dani Requena"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Toljan y Oriol Rey siguen trabajando parcialmente con el Levante"
+          "src": "Marca",
+          "title": "El Valencia cierra la cesión de Ilias Akhomach"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 28,
+        "p1": 27,
         "px": 34,
-        "p2": 38
+        "p2": 39
       },
       "publicSrc": "lae"
     },
@@ -404,18 +404,22 @@
       "news": [
         {
           "src": "FutbolFantasy",
+          "title": "Alineaciones probables y previa fantasy del Real Sociedad - Osasuna"
+        },
+        {
+          "src": "FutbolFantasy",
           "title": "Actualizada posible alineación de Osasuna"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Oyarzabal habla de su renovación, sus cifras, Matarazzo, la presión, los goles encajados y Osasuna"
+          "title": "Alineaciones probables y previa fantasy del Real Sociedad - Osasuna"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 71,
-        "px": 18,
-        "p2": 11
+        "p1": 74,
+        "px": 17,
+        "p2": 9
       },
       "publicSrc": "lae"
     },
@@ -427,9 +431,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 52,
+        "p1": 51,
         "px": 24,
-        "p2": 24
+        "p2": 25
       },
       "pick": "1",
       "modelProbs": {
@@ -443,7 +447,7 @@
         "p2": 26
       },
       "advice": "fijo",
-      "confidence": 52,
+      "confidence": 51,
       "xgHome": 2.15,
       "xgAway": 1.03,
       "likelyScore": "1-1",
@@ -557,9 +561,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 55,
+        "p1": 56,
         "px": 25,
-        "p2": 20
+        "p2": 19
       },
       "publicSrc": "lae"
     },
@@ -571,9 +575,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 84,
+        "p1": 85,
         "px": 11,
-        "p2": 5
+        "p2": 4
       },
       "pick": "1",
       "modelProbs": {
@@ -582,12 +586,12 @@
         "p2": 7
       },
       "marketProbs": {
-        "p1": 86,
+        "p1": 87,
         "px": 9,
-        "p2": 5
+        "p2": 4
       },
       "advice": "fijo",
-      "confidence": 84,
+      "confidence": 85,
       "xgHome": 1.98,
       "xgAway": 0.46,
       "likelyScore": "2-0",
@@ -609,7 +613,7 @@
       ],
       "posHome": 2,
       "posAway": 16,
-      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (84%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 2.0 goles suyos por 0.5 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Kiko Femenia (Getafe).",
+      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (85%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 2.0 goles suyos por 0.5 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Kiko Femenia (Getafe).",
       "scorers": [
         {
           "player": "Kylian Mbappé",
@@ -699,22 +703,22 @@
       "news": [
         {
           "src": "Marca",
+          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
+        },
+        {
+          "src": "Marca",
           "title": "El Valencia 'pesca' en la red de fichajes del Real Madrid"
         },
         {
           "src": "FutbolFantasy",
           "title": "Actualizada posible alineación de Real Madrid"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Konaté habla de su salida del Liverpool, la exigencia del Real Madrid y su objetivo de ser el mejor central del mundo"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 84,
-        "px": 9,
-        "p2": 7
+        "p1": 88,
+        "px": 7,
+        "p2": 5
       },
       "publicSrc": "lae"
     },
@@ -861,9 +865,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 24,
+        "p1": 25,
         "px": 23,
-        "p2": 53
+        "p2": 52
       },
       "pick": "2",
       "modelProbs": {
@@ -877,7 +881,7 @@
         "p2": 55
       },
       "advice": "fijo",
-      "confidence": 53,
+      "confidence": 52,
       "xgHome": 1.54,
       "xgAway": 1.63,
       "likelyScore": "1-1",
@@ -899,7 +903,7 @@
       ],
       "posHome": 12,
       "posAway": 6,
-      "reasoning": "Las casas de apuestas ven más favorito a Athletic (53%) que nuestras estadísticas. Partido muy igualado: se esperan 1.5-1.6 goles y hay pocas diferencias entre los dos equipos. Baja: Beñat Prados (Athletic).",
+      "reasoning": "Las casas de apuestas ven más favorito a Athletic (52%) que nuestras estadísticas. Partido muy igualado: se esperan 1.5-1.6 goles y hay pocas diferencias entre los dos equipos. Baja: Beñat Prados (Athletic).",
       "scorers": [
         {
           "player": "Yassir Zabiri",
@@ -971,18 +975,18 @@
           "title": "Thiago Pitarch, al Racing"
         },
         {
-          "src": "Marca",
-          "title": "La masa social rojiblanca crece: el Athletic tendrá 1004 nuevos socios"
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Racing - Athletic"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Yeray, Laporte y Gerenabarrena, al margen en la vuelta al trabajo del Athletic"
+          "src": "Marca",
+          "title": "El Athletic repesca a Eder García"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 22,
-        "px": 26,
+        "p1": 21,
+        "px": 27,
         "p2": 52
       },
       "publicSrc": "lae"
@@ -1097,22 +1101,22 @@
       "news": [
         {
           "src": "Marca",
+          "title": "El año en el que el Celta Fortuna hizo historia"
+        },
+        {
+          "src": "Marca",
+          "title": "Ni el pichichi Álvaro Marín saca al Celta Fortuna del descenso"
+        },
+        {
+          "src": "Marca",
           "title": "2500 celtistas celebran la Navidad con el Celta antes del derbi"
-        },
-        {
-          "src": "Marca",
-          "title": "La plantilla del Celta tendrá un encuentro con la afición para celebrar la Navidad y en la semana del derbi"
-        },
-        {
-          "src": "Marca",
-          "title": "Chupete seduce a Primera: Celta y Espanyol lo quieren en enero"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 44,
-        "px": 33,
-        "p2": 23
+        "px": 34,
+        "p2": 22
       },
       "publicSrc": "lae"
     },
@@ -1125,8 +1129,8 @@
       "league": "laliga",
       "probs": {
         "p1": 56,
-        "px": 23,
-        "p2": 21
+        "px": 24,
+        "p2": 20
       },
       "pick": "1",
       "modelProbs": {
@@ -1254,18 +1258,22 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Los nombres propios de un Betis dominador"
+        },
+        {
+          "src": "Marca",
           "title": "El Betis encara un comienzo de año decisivo para la financiación del nuevo Villamarín"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Betis"
+          "src": "Marca",
+          "title": "Los nombres propios de un Betis dominador"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 76,
-        "px": 14,
-        "p2": 10
+        "p1": 79,
+        "px": 13,
+        "p2": 8
       },
       "publicSrc": "lae"
     },
@@ -1355,9 +1363,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 69,
+        "p1": 71,
         "px": 20,
-        "p2": 11
+        "p2": 9
       },
       "publicSrc": "lae",
       "surprise": {
@@ -1452,9 +1460,9 @@
       "news": [],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 44,
+        "p1": 45,
         "px": 31,
-        "p2": 25
+        "p2": 24
       },
       "publicSrc": "lae"
     },
@@ -1553,8 +1561,8 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 31,
-        "px": 32,
+        "p1": 30,
+        "px": 33,
         "p2": 37
       },
       "publicSrc": "lae"
@@ -1633,28 +1641,28 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Ramírez confirma que Las Palmas acudirá al mercado de invierno: \"Claro que haremos algo\""
-        },
-        {
-          "src": "Marca",
           "title": "Sandro se encomienda al derbi para cambiar el rumbo de Las Palmas"
         },
         {
           "src": "Marca",
           "title": "Ramírez confirma que Las Palmas acudirá al mercado de invierno: \"Claro que haremos algo\""
+        },
+        {
+          "src": "Marca",
+          "title": "La cantera de Las Palmas se revaloriza"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 56,
+        "p1": 57,
         "px": 30,
-        "p2": 14
+        "p2": 13
       },
       "publicSrc": "lae",
       "surprise": {
         "sign": "2",
         "prob": 0.26,
-        "value": 1.857142857142857
+        "value": 2
       },
       "valuePick": true
     },
@@ -1759,9 +1767,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 22,
+        "p1": 20,
         "px": 21,
-        "p2": 57
+        "p2": 59
       },
       "publicSrc": "lae",
       "surprise": {
@@ -1781,19 +1789,19 @@
     "priced": true,
     "dist": {
       "h": [
-        0.495,
-        0.348,
-        0.123,
-        0.035
+        0.504,
+        0.345,
+        0.118,
+        0.032
       ],
       "a": [
-        0.082,
-        0.205,
-        0.257,
-        0.456
+        0.08,
+        0.201,
+        0.255,
+        0.464
       ]
     },
-    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (49%) y BARCELONA marca más de 2 (46%)."
+    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (50%) y BARCELONA marca más de 2 (46%)."
   },
   "signs": "2 1 1 1 1 2 2 1 1 1 1 1 1 2",
   "ticketSafe": {
@@ -1814,7 +1822,7 @@
       "2"
     ],
     "expectedHits": 7.1,
-    "pAll": 0.005307,
+    "pAll": 0.005035,
     "surprises": []
   },
   "ticketValue": {
@@ -1834,8 +1842,8 @@
       "2",
       "X"
     ],
-    "expectedHits": 6.5,
-    "pAll": 0.000966,
+    "expectedHits": 6.4,
+    "pAll": 0.000916,
     "surprises": [
       10,
       13,
@@ -1848,10 +1856,10 @@
     "twos": 4
   },
   "expectedHits": 7.1,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 84%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
-  "confidence": 51,
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 85%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
+  "confidence": 50,
   "columns": 16,
-  "generatedAt": "2026-12-29T23:40:58.909Z",
+  "generatedAt": "2026-12-30T06:33:16.678Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
