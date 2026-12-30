@@ -9,28 +9,28 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 22,
+        "p1": 21,
         "px": 25,
-        "p2": 53
+        "p2": 54
       },
       "pick": "2",
       "modelProbs": {
-        "p1": 29,
+        "p1": 27,
         "px": 28,
-        "p2": 43
+        "p2": 45
       },
       "marketProbs": {
-        "p1": 21,
+        "p1": 20,
         "px": 24,
-        "p2": 55
+        "p2": 56
       },
       "advice": "fijo",
-      "confidence": 53,
+      "confidence": 54,
       "xgHome": 1.11,
-      "xgAway": 1.43,
+      "xgAway": 1.5,
       "likelyScore": "1-1",
-      "over25": 47,
-      "btts": 52,
+      "over25": 49,
+      "btts": 53,
       "formHome": [
         "G",
         "P",
@@ -47,25 +47,14 @@
       ],
       "posHome": 11,
       "posAway": 3,
-      "reasoning": "Las casas de apuestas ven más favorito a Atlético (53%) que nuestras estadísticas. Atlético (3º) parte como favorito: se esperan 1.4 goles suyos por 1.1 del rival; viene de 2G-1E-2P en sus últimos 5. Baja: Alexander Sorloth (Atlético).",
+      "reasoning": "Las casas de apuestas ven más favorito a Atlético (54%) que nuestras estadísticas. Atlético (3º) parte como favorito: se esperan 1.5 goles suyos por 1.1 del rival; viene de 2G-1E-2P en sus últimos 5. Ojo a Álex Grimaldo (Atlético), 4 goles.",
       "scorers": [
-        {
-          "player": "Sergio Camello",
-          "team": "Rayo",
-          "goals": 7,
-          "perGame": 0.44,
-          "chance": 31,
-          "tag": "sequia",
-          "recent": 0,
-          "window": 6,
-          "note": "sin marcar en sus últimos 6 partidos (lleva 7 en la temporada): puede romper la racha"
-        },
         {
           "player": "Jorge de Frutos",
           "team": "Rayo",
-          "goals": 5,
-          "perGame": 0.33,
-          "chance": 26,
+          "goals": 3,
+          "perGame": 0,
+          "chance": 47,
           "tag": "racha",
           "recent": 3,
           "window": 6,
@@ -74,59 +63,24 @@
         {
           "player": "Álex Grimaldo",
           "team": "Atlético",
-          "goals": 8,
-          "perGame": 0.47,
-          "chance": 29,
+          "goals": 4,
+          "perGame": 0,
+          "chance": 35,
           "tag": "racha",
           "recent": 3,
           "window": 6,
           "note": "en racha: 3 goles en sus últimos 5 partidos"
-        },
-        {
-          "player": "Álex Baena",
-          "team": "Atlético",
-          "goals": 7,
-          "perGame": 0.44,
-          "chance": 0,
-          "out": "Lesión — Duda para la jornada 18",
-          "recent": 1,
-          "window": 6
         }
       ],
-      "absences": [
-        {
-          "team": "Atlético",
-          "player": "Alexander Sorloth",
-          "reason": "Lesión: Lesión de gemelo — Baja confirmada para la jornada 18"
-        },
-        {
-          "team": "Atlético",
-          "player": "Álex Baena",
-          "reason": "Lesión: Lesión muscular en el muslo — Duda para la jornada 18"
-        },
-        {
-          "team": "Atlético",
-          "player": "David Hancko",
-          "reason": "Lesión: Trabajo al margen — Duda para la jornada 18"
-        },
-        {
-          "team": "Atlético",
-          "player": "Morten Hjulmand",
-          "reason": "Lesión: Lesión muscular en el muslo — Baja hasta principios de enero"
-        }
-      ],
+      "absences": [],
       "news": [
         {
           "src": "FutbolFantasy",
-          "title": "Alineaciones probables y previa fantasy del Rayo - Atlético"
+          "title": "Espanyol, Sevilla y Rayo siguen a Iván Romero (Marca)"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Rayo sigue pendiente de Batalla y Lejeune antes del derbi"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Alineaciones probables y previa fantasy del Rayo - Atlético"
+          "title": "Actualizada posible alineación de Atlético"
         }
       ],
       "source": "modelo+cuotas",
@@ -151,23 +105,23 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 45,
+        "p1": 43,
         "px": 28,
-        "p2": 27
+        "p2": 29
       },
       "marketProbs": {
         "p1": 37,
-        "px": 29,
-        "p2": 34
+        "px": 28,
+        "p2": 35
       },
       "alt": "2",
       "advice": "doble",
       "confidence": 38,
       "xgHome": 1.49,
-      "xgAway": 1.12,
+      "xgAway": 1.18,
       "likelyScore": "1-1",
-      "over25": 48,
-      "btts": 53,
+      "over25": 50,
+      "btts": 55,
       "formHome": [
         "P",
         "E",
@@ -184,28 +138,8 @@
       ],
       "posHome": 18,
       "posAway": 15,
-      "reasoning": "Levante (18º) parte como favorito: se esperan 1.5 goles suyos por 1.1 del rival; viene de 0G-2E-3P en sus últimos 5. Baja: Manu Sánchez (Levante).",
+      "reasoning": "Levante (18º) parte como favorito: se esperan 1.5 goles suyos por 1.2 del rival; viene de 0G-2E-3P en sus últimos 5. Ojo a Petar Ratkov (Levante), 3 goles.",
       "scorers": [
-        {
-          "player": "Roger Brugué",
-          "team": "Levante",
-          "goals": 5,
-          "perGame": 0.31,
-          "chance": 29,
-          "tag": "sequia",
-          "recent": 0,
-          "window": 6,
-          "note": "sin marcar en sus últimos 6 partidos (lleva 5 en la temporada): puede romper la racha"
-        },
-        {
-          "player": "Iván Romero",
-          "team": "Levante",
-          "goals": 4,
-          "perGame": 0.24,
-          "chance": 24,
-          "recent": 1,
-          "window": 6
-        },
         {
           "player": "Petar Ratkov",
           "team": "Levante",
@@ -221,56 +155,26 @@
           "player": "Arnaut Danjuma",
           "team": "Valencia",
           "goals": 3,
-          "perGame": 0.19,
+          "perGame": 0,
           "chance": 0,
-          "out": "Lesión — Duda para la jornada 18",
+          "out": "Lesión — Disponible para la jornada 18",
           "recent": 3,
           "window": 6
-        },
-        {
-          "player": "Umar Sadiq",
-          "team": "Valencia",
-          "goals": 3,
-          "perGame": 0.3,
-          "chance": 20,
-          "recent": 1,
-          "window": 6
         }
       ],
-      "absences": [
-        {
-          "team": "Levante",
-          "player": "Manu Sánchez",
-          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta junio"
-        },
-        {
-          "team": "Levante",
-          "player": "Oriol Rey",
-          "reason": "Lesión: Rotura en el recto interno — Duda para la jornada 18"
-        },
-        {
-          "team": "Levante",
-          "player": "Jeremy Toljan",
-          "reason": "Lesión: Lesión en los isquiotibiales — Duda para la jornada 18"
-        },
-        {
-          "team": "Valencia",
-          "player": "Aliou Dieng",
-          "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta enero"
-        }
-      ],
+      "absences": [],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "Alineaciones probables y previa fantasy del Levante - Valencia"
+          "src": "Marca",
+          "title": "El delantero del Levante Iván Romero, en la agenda del Como de Cesc Fabregas"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Víctor García habla del derbi, los arbitrajes, Luís Castro, Carlos Espí, Ratkov, Prpić y su futuro en el Levante"
+          "title": "Aguirre habla de Danjuma, Otorbi, Akhomach, Dovbyk, Sato, Van Oevelen, los delanteros y el derbi ante el Levante"
         },
         {
           "src": "Marca",
-          "title": "El Valencia cierra la cesión de Ilias Akhomach"
+          "title": "El dato que enloquece al Valencia: gana más partidos fuera que en Mestalla en el último año y medio"
         }
       ],
       "source": "modelo+cuotas",
@@ -295,9 +199,9 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 50,
-        "px": 25,
-        "p2": 25
+        "p1": 53,
+        "px": 24,
+        "p2": 23
       },
       "marketProbs": {
         "p1": 58,
@@ -306,11 +210,11 @@
       },
       "advice": "fijo",
       "confidence": 57,
-      "xgHome": 1.77,
+      "xgHome": 1.89,
       "xgAway": 1.19,
       "likelyScore": "1-1",
-      "over25": 57,
-      "btts": 59,
+      "over25": 60,
+      "btts": 60,
       "formHome": [
         "P",
         "P",
@@ -327,92 +231,29 @@
       ],
       "posHome": 8,
       "posAway": 14,
-      "reasoning": "Real Sociedad (8º) parte como favorito: se esperan 1.8 goles suyos por 1.2 del rival; viene de 1G-0E-4P en sus últimos 5. Baja: Ander Barrenetxea (Real Sociedad).",
+      "reasoning": "Real Sociedad (8º) parte como favorito: se esperan 1.9 goles suyos por 1.2 del rival; viene de 1G-0E-4P en sus últimos 5. Ojo a Aimar Oroz (Osasuna), 2 goles.",
       "scorers": [
-        {
-          "player": "Luka Sucic",
-          "team": "Real Sociedad",
-          "goals": 6,
-          "perGame": 0.35,
-          "chance": 32,
-          "recent": 2,
-          "window": 6
-        },
-        {
-          "player": "Mikel Oyarzabal",
-          "team": "Real Sociedad",
-          "goals": 4,
-          "perGame": 0.24,
-          "chance": 22,
-          "recent": 1,
-          "window": 6
-        },
-        {
-          "player": "Orri Steinn Óskarsson",
-          "team": "Real Sociedad",
-          "goals": 4,
-          "perGame": 0,
-          "chance": 22,
-          "tag": "sequia",
-          "recent": 0,
-          "window": 6,
-          "note": "sin marcar en sus últimos 6 partidos (lleva 4 en la temporada): puede romper la racha"
-        },
-        {
-          "player": "Ante Budimir",
-          "team": "Osasuna",
-          "goals": 10,
-          "perGame": 0.59,
-          "chance": 50,
-          "recent": 2,
-          "window": 6
-        },
         {
           "player": "Aimar Oroz",
           "team": "Osasuna",
           "goals": 2,
-          "perGame": 0.25,
-          "chance": 15,
+          "perGame": 0,
+          "chance": 37,
           "tag": "racha",
           "recent": 2,
           "window": 6,
           "note": "en racha: 2 goles en sus últimos 5 partidos"
         }
       ],
-      "absences": [
-        {
-          "team": "Real Sociedad",
-          "player": "Ander Barrenetxea",
-          "reason": "Lesión: Rotura en los isquiotibiales — Baja hasta mayo"
-        },
-        {
-          "team": "Real Sociedad",
-          "player": "Job Ochieng",
-          "reason": "Lesión: Esguince de tobillo — Duda para la jornada 20"
-        },
-        {
-          "team": "Real Sociedad",
-          "player": "Jon Gorrotxategi",
-          "reason": "Lesión: Fractura de nariz — Disponible para la jornada 18"
-        },
-        {
-          "team": "Real Sociedad",
-          "player": "Carlos Soler",
-          "reason": "Lesión: Trabajo al margen — Disponible para la jornada 18"
-        }
-      ],
+      "absences": [],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "Alineaciones probables y previa fantasy del Real Sociedad - Osasuna"
+          "src": "Marca",
+          "title": "Guedes, a seguir su racha contra Osasuna"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Osasuna"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Alineaciones probables y previa fantasy del Real Sociedad - Osasuna"
+          "title": "Osasuna sigue preparando el derbi sin bajas médicas registradas"
         }
       ],
       "source": "modelo+cuotas",
@@ -448,11 +289,11 @@
       },
       "advice": "fijo",
       "confidence": 51,
-      "xgHome": 2.15,
-      "xgAway": 1.03,
-      "likelyScore": "1-1",
-      "over25": 62,
-      "btts": 58,
+      "xgHome": 2.18,
+      "xgAway": 1.09,
+      "likelyScore": "2-1",
+      "over25": 63,
+      "btts": 60,
       "formHome": [
         "G",
         "G",
@@ -469,83 +310,48 @@
       ],
       "posHome": 7,
       "posAway": 5,
-      "reasoning": "Villarreal (7º) parte como favorito: se esperan 2.2 goles suyos por 1.0 del rival; viene de 4G-0E-1P en sus últimos 5. Baja: Alfonso González (Sevilla).",
+      "reasoning": "Villarreal (7º) parte como favorito: se esperan 2.2 goles suyos por 1.1 del rival; viene de 4G-0E-1P en sus últimos 5. Ojo a Georges Mikautadze (Villarreal), 5 goles.",
       "scorers": [
         {
           "player": "Georges Mikautadze",
           "team": "Villarreal",
-          "goals": 8,
-          "perGame": 0.47,
-          "chance": 49,
+          "goals": 5,
+          "perGame": 0,
+          "chance": 59,
           "tag": "racha",
           "recent": 5,
           "window": 6,
           "note": "en racha: 5 goles en sus últimos 5 partidos"
         },
         {
-          "player": "Pape Gueye",
-          "team": "Villarreal",
-          "goals": 4,
-          "perGame": 0.25,
-          "chance": 26,
-          "recent": 1,
-          "window": 6
-        },
-        {
           "player": "Carlos Romero",
           "team": "Villarreal",
           "goals": 3,
           "perGame": 0,
-          "chance": 41,
+          "chance": 42,
           "tag": "racha",
           "recent": 2,
           "window": 6,
           "note": "en racha: 2 goles en sus últimos 5 partidos"
         },
         {
-          "player": "Isaac Romero",
-          "team": "Sevilla",
-          "goals": 5,
-          "perGame": 0.33,
-          "chance": 15,
-          "recent": 2,
-          "window": 6
-        },
-        {
           "player": "Rubén Vargas",
           "team": "Sevilla",
           "goals": 4,
-          "perGame": 0.4,
-          "chance": 14,
+          "perGame": 0,
+          "chance": 30,
           "tag": "racha",
           "recent": 4,
           "window": 6,
           "note": "en racha: 4 goles en sus últimos 5 partidos"
         }
       ],
-      "absences": [
-        {
-          "team": "Sevilla",
-          "player": "Alfonso González",
-          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta julio"
-        },
-        {
-          "team": "Sevilla",
-          "player": "Peque",
-          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta julio"
-        },
-        {
-          "team": "Sevilla",
-          "player": "José Ángel Carmona",
-          "reason": "Lesión: Fractura de tibia — Baja hasta junio"
-        },
-        {
-          "team": "Sevilla",
-          "player": "Miguel Sierra",
-          "reason": "Lesión: Luxación acromioclavicular — Baja hasta enero"
-        }
-      ],
+      "absences": [],
       "news": [
+        {
+          "src": "Marca",
+          "title": "Tena deja la puerta abierta a fichajes en el Villarreal: “El mercado no está cerrado”"
+        },
         {
           "src": "Marca",
           "title": "El Villarreal deja una puerta de mercado abierta"
@@ -553,10 +359,6 @@
         {
           "src": "Marca",
           "title": "El Villarreal refuerza su banda izquierda con Ilyes Hamache"
-        },
-        {
-          "src": "Marca",
-          "title": "El Valencia se mueve: se va Sato al Eldense y llega Ilias del Villarreal"
         }
       ],
       "source": "modelo+cuotas",
@@ -592,11 +394,11 @@
       },
       "advice": "fijo",
       "confidence": 85,
-      "xgHome": 1.98,
-      "xgAway": 0.46,
+      "xgHome": 1.99,
+      "xgAway": 0.47,
       "likelyScore": "2-0",
       "over25": 44,
-      "btts": 32,
+      "btts": 33,
       "formHome": [
         "G",
         "G",
@@ -613,32 +415,23 @@
       ],
       "posHome": 2,
       "posAway": 16,
-      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (85%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 2.0 goles suyos por 0.5 del rival; viene de 3G-1E-1P en sus últimos 5. Baja: Kiko Femenia (Getafe).",
+      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (85%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 2.0 goles suyos por 0.5 del rival; viene de 3G-1E-1P en sus últimos 5. Ojo a Kylian Mbappé (Real Madrid), 4 goles.",
       "scorers": [
         {
           "player": "Kylian Mbappé",
           "team": "Real Madrid",
-          "goals": 17,
-          "perGame": 0.94,
-          "chance": 56,
+          "goals": 4,
+          "perGame": 0,
+          "chance": 44,
           "tag": "racha",
           "recent": 4,
           "window": 6,
           "note": "en racha: 4 goles en sus últimos 5 partidos"
         },
         {
-          "player": "Jude Bellingham",
-          "team": "Real Madrid",
-          "goals": 6,
-          "perGame": 0.35,
-          "chance": 22,
-          "recent": 1,
-          "window": 6
-        },
-        {
           "player": "Arda Güler",
           "team": "Real Madrid",
-          "goals": 5,
+          "goals": 2,
           "perGame": 0,
           "chance": 25,
           "tag": "racha",
@@ -649,69 +442,28 @@
         {
           "player": "Vinicius Junior",
           "team": "Real Madrid",
-          "goals": 3,
+          "goals": 2,
           "perGame": 0,
           "chance": 25,
           "tag": "racha",
           "recent": 2,
           "window": 6,
           "note": "en racha: 2 goles en sus últimos 5 partidos"
-        },
-        {
-          "player": "Enes Ünal",
-          "team": "Getafe",
-          "goals": 3,
-          "perGame": 0.19,
-          "chance": 14,
-          "recent": 1,
-          "window": 6
-        },
-        {
-          "player": "Martín Satriano",
-          "team": "Getafe",
-          "goals": 3,
-          "perGame": 0.18,
-          "chance": 14,
-          "tag": "sequia",
-          "recent": 0,
-          "window": 6,
-          "note": "sin marcar en sus últimos 6 partidos (lleva 3 en la temporada): puede romper la racha"
         }
       ],
-      "absences": [
-        {
-          "team": "Getafe",
-          "player": "Kiko Femenia",
-          "reason": "Lesión: Molestias sin determinar — Duda para la jornada 18"
-        },
-        {
-          "team": "Getafe",
-          "player": "Orel Mangala",
-          "reason": "Lesión: Lesión indeterminada — Duda para la jornada 18"
-        },
-        {
-          "team": "Getafe",
-          "player": "Mario Martín",
-          "reason": "Lesión: Contusión en la rodilla — Disponible para la jornada 18"
-        },
-        {
-          "team": "Real Madrid",
-          "player": "Raúl Asencio",
-          "reason": "Lesión: Fractura de tibia — Baja hasta febrero"
-        }
-      ],
+      "absences": [],
       "news": [
-        {
-          "src": "Marca",
-          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
-        },
         {
           "src": "Marca",
           "title": "El Valencia 'pesca' en la red de fichajes del Real Madrid"
         },
         {
+          "src": "Marca",
+          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
+        },
+        {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Real Madrid"
+          "title": "Mario Martín se recupera y Mangala y Femenía vuelven al grupo del Getafe"
         }
       ],
       "source": "modelo+cuotas",
@@ -737,22 +489,22 @@
       "pick": "2",
       "modelProbs": {
         "p1": 28,
-        "px": 27,
-        "p2": 45
+        "px": 26,
+        "p2": 46
       },
       "marketProbs": {
-        "p1": 37,
+        "p1": 38,
         "px": 27,
-        "p2": 36
+        "p2": 35
       },
       "alt": "1",
       "advice": "doble",
       "confidence": 37,
-      "xgHome": 1.23,
-      "xgAway": 1.61,
+      "xgHome": 1.26,
+      "xgAway": 1.64,
       "likelyScore": "1-1",
-      "over25": 54,
-      "btts": 57,
+      "over25": 55,
+      "btts": 59,
       "formHome": [
         "P",
         "P",
@@ -769,72 +521,21 @@
       ],
       "posHome": 20,
       "posAway": 19,
-      "reasoning": "Elche (19º) parte como favorito: se esperan 1.6 goles suyos por 1.2 del rival; viene de 0G-2E-3P en sus últimos 5. Baja: Pedro Bigas (Elche).",
+      "reasoning": "Elche (19º) parte como favorito: se esperan 1.6 goles suyos por 1.3 del rival; viene de 0G-2E-3P en sus últimos 5. Ojo a Adrián Niño (Málaga), 4 goles.",
       "scorers": [
         {
           "player": "Adrián Niño",
           "team": "Málaga",
-          "goals": 9,
-          "perGame": 0.69,
-          "chance": 57,
+          "goals": 4,
+          "perGame": 0,
+          "chance": 56,
           "tag": "racha",
           "recent": 4,
           "window": 6,
           "note": "en racha: 4 goles en sus últimos 5 partidos"
-        },
-        {
-          "player": "Carlos Dotor",
-          "team": "Málaga",
-          "goals": 2,
-          "perGame": 0.17,
-          "chance": 0,
-          "out": "Lesión — Duda para la jornada 18",
-          "recent": 0,
-          "window": 6
-        },
-        {
-          "player": "Fernando Niño",
-          "team": "Elche",
-          "goals": 6,
-          "perGame": 0.35,
-          "chance": 43,
-          "tag": "sequia",
-          "recent": 0,
-          "window": 6,
-          "note": "sin marcar en sus últimos 6 partidos (lleva 6 en la temporada): puede romper la racha"
-        },
-        {
-          "player": "Buba Sangaré",
-          "team": "Elche",
-          "goals": 2,
-          "perGame": 0.13,
-          "chance": 17,
-          "recent": 1,
-          "window": 6
         }
       ],
-      "absences": [
-        {
-          "team": "Elche",
-          "player": "Pedro Bigas",
-          "reason": "Lesión: Molestias sin determinar — Disponible para la jornada 18"
-        },
-        {
-          "team": "Elche",
-          "player": "Gonzalo Villar",
-          "reason": "Lesión: Trabajo al margen — Disponible para la jornada 18"
-        },
-        {
-          "team": "Elche",
-          "player": "Thomas Lemar",
-          "reason": "Lesión: Rotura en los isquiotibiales — Disponible para la jornada 18"
-        },
-        {
-          "team": "Málaga",
-          "player": "Ramón Enríquez",
-          "reason": "Lesión: Sometido a artroscopia en la rodilla — Baja hasta finales de enero"
-        }
-      ],
+      "absences": [],
       "news": [
         {
           "src": "Marca",
@@ -865,9 +566,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 25,
+        "p1": 24,
         "px": 23,
-        "p2": 52
+        "p2": 53
       },
       "pick": "2",
       "modelProbs": {
@@ -881,12 +582,12 @@
         "p2": 55
       },
       "advice": "fijo",
-      "confidence": 52,
-      "xgHome": 1.54,
-      "xgAway": 1.63,
+      "confidence": 53,
+      "xgHome": 1.62,
+      "xgAway": 1.69,
       "likelyScore": "1-1",
-      "over25": 61,
-      "btts": 64,
+      "over25": 64,
+      "btts": 66,
       "formHome": [
         "P",
         "E",
@@ -903,72 +604,21 @@
       ],
       "posHome": 12,
       "posAway": 6,
-      "reasoning": "Las casas de apuestas ven más favorito a Athletic (52%) que nuestras estadísticas. Partido muy igualado: se esperan 1.5-1.6 goles y hay pocas diferencias entre los dos equipos. Baja: Beñat Prados (Athletic).",
+      "reasoning": "Las casas de apuestas ven más favorito a Athletic (53%) que nuestras estadísticas. Partido muy igualado: se esperan 1.6-1.7 goles y hay pocas diferencias entre los dos equipos. Ojo a Yassir Zabiri (Racing), 5 goles.",
       "scorers": [
         {
           "player": "Yassir Zabiri",
           "team": "Racing",
-          "goals": 13,
-          "perGame": 0.76,
-          "chance": 60,
+          "goals": 5,
+          "perGame": 0,
+          "chance": 61,
           "tag": "racha",
           "recent": 4,
           "window": 6,
           "note": "en racha: 4 goles en sus últimos 5 partidos"
-        },
-        {
-          "player": "Pablo García",
-          "team": "Racing",
-          "goals": 4,
-          "perGame": 0.31,
-          "chance": 0,
-          "out": "Lesión — Duda para la jornada 18",
-          "recent": 2,
-          "window": 6
-        },
-        {
-          "player": "Álex Berenguer",
-          "team": "Athletic",
-          "goals": 6,
-          "perGame": 0.38,
-          "chance": 29,
-          "recent": 1,
-          "window": 6
-        },
-        {
-          "player": "Iñaki Williams",
-          "team": "Athletic",
-          "goals": 3,
-          "perGame": 0.19,
-          "chance": 16,
-          "tag": "sequia",
-          "recent": 0,
-          "window": 6,
-          "note": "sin marcar en sus últimos 6 partidos (lleva 3 en la temporada): puede romper la racha"
         }
       ],
-      "absences": [
-        {
-          "team": "Athletic",
-          "player": "Beñat Prados",
-          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta mediados de septiembre"
-        },
-        {
-          "team": "Athletic",
-          "player": "Gorka Guruzeta",
-          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta mayo"
-        },
-        {
-          "team": "Athletic",
-          "player": "Íñigo Ruiz de Galarreta",
-          "reason": "Lesión: Lesión en el bíceps femoral — Baja hasta mediados de enero"
-        },
-        {
-          "team": "Athletic",
-          "player": "Yeray Álvarez",
-          "reason": "Lesión: Lesión en el sóleo — Baja hasta enero"
-        }
-      ],
+      "absences": [],
       "news": [
         {
           "src": "Marca",
@@ -976,11 +626,11 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Racing - Athletic"
+          "title": "Pitarch explica por qué eligió al Racing y habla de su posición, la titularidad, José Alberto, Canales, Salinas y Sergio Martínez"
         },
         {
-          "src": "Marca",
-          "title": "El Athletic repesca a Eder García"
+          "src": "FutbolFantasy",
+          "title": "El Racing mantiene a cinco jugadores al margen en su tercera sesión"
         }
       ],
       "source": "modelo+cuotas",
@@ -1005,9 +655,9 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 47,
-        "px": 29,
-        "p2": 24
+        "p1": 50,
+        "px": 28,
+        "p2": 22
       },
       "marketProbs": {
         "p1": 50,
@@ -1016,11 +666,11 @@
       },
       "advice": "fijo",
       "confidence": 50,
-      "xgHome": 1.43,
+      "xgHome": 1.51,
       "xgAway": 0.94,
       "likelyScore": "1-1",
-      "over25": 42,
-      "btts": 47,
+      "over25": 44,
+      "btts": 49,
       "formHome": [
         "P",
         "E",
@@ -1037,79 +687,21 @@
       ],
       "posHome": 17,
       "posAway": 13,
-      "reasoning": "Celta (17º) parte como favorito: se esperan 1.4 goles suyos por 0.9 del rival; viene de 0G-1E-4P en sus últimos 5. Baja: Carl Starfelt (Celta).",
-      "scorers": [
-        {
-          "player": "Ferran Jutglà",
-          "team": "Celta",
-          "goals": 3,
-          "perGame": 0.2,
-          "chance": 26,
-          "recent": 1,
-          "window": 6
-        },
-        {
-          "player": "Pablo Durán",
-          "team": "Celta",
-          "goals": 3,
-          "perGame": 0.21,
-          "chance": 26,
-          "recent": 1,
-          "window": 6
-        },
-        {
-          "player": "Pierre-Emerick Aubameyang",
-          "team": "Deportivo",
-          "goals": 7,
-          "perGame": 0.5,
-          "chance": 28,
-          "recent": 2,
-          "window": 6
-        },
-        {
-          "player": "Bil Nsongo",
-          "team": "Deportivo",
-          "goals": 3,
-          "perGame": 0.18,
-          "chance": 13,
-          "recent": 1,
-          "window": 6
-        }
-      ],
-      "absences": [
-        {
-          "team": "Celta",
-          "player": "Carl Starfelt",
-          "reason": "Lesión: Lesión en el semimembranoso"
-        },
-        {
-          "team": "Celta",
-          "player": "Iago Aspas",
-          "reason": "Lesión: Rotura fibrilar en el bíceps femoral — Baja hasta mediados de enero"
-        },
-        {
-          "team": "Celta",
-          "player": "Borja Iglesias",
-          "reason": "Lesión: Molestias en el gemelo — Duda para la jornada 18"
-        },
-        {
-          "team": "Celta",
-          "player": "Álvaro Núñez",
-          "reason": "Lesión: Operado de apendicitis — Baja hasta principios de enero"
-        }
-      ],
+      "reasoning": "Celta (17º) parte como favorito: se esperan 1.5 goles suyos por 0.9 del rival; viene de 0G-1E-4P en sus últimos 5.",
+      "scorers": [],
+      "absences": [],
       "news": [
         {
           "src": "Marca",
-          "title": "El año en el que el Celta Fortuna hizo historia"
-        },
-        {
-          "src": "Marca",
-          "title": "Ni el pichichi Álvaro Marín saca al Celta Fortuna del descenso"
-        },
-        {
-          "src": "Marca",
           "title": "2500 celtistas celebran la Navidad con el Celta antes del derbi"
+        },
+        {
+          "src": "Marca",
+          "title": "La plantilla del Celta tendrá un encuentro con la afición para celebrar la Navidad y en la semana del derbi"
+        },
+        {
+          "src": "Marca",
+          "title": "El año en el que el Celta Fortuna hizo historia"
         }
       ],
       "source": "modelo+cuotas",
@@ -1134,22 +726,22 @@
       },
       "pick": "1",
       "modelProbs": {
-        "p1": 54,
-        "px": 25,
+        "p1": 55,
+        "px": 24,
         "p2": 21
       },
       "marketProbs": {
         "p1": 56,
-        "px": 23,
-        "p2": 21
+        "px": 24,
+        "p2": 20
       },
       "advice": "fijo",
       "confidence": 56,
-      "xgHome": 1.8,
-      "xgAway": 1.05,
+      "xgHome": 1.85,
+      "xgAway": 1.08,
       "likelyScore": "1-1",
-      "over25": 54,
-      "btts": 55,
+      "over25": 56,
+      "btts": 56,
       "formHome": [
         "P",
         "E",
@@ -1166,107 +758,66 @@
       ],
       "posHome": 4,
       "posAway": 9,
-      "reasoning": "Betis (4º) parte como favorito: se esperan 1.8 goles suyos por 1.0 del rival; viene de 1G-2E-2P en sus últimos 5. Baja: Hugo Novoa (Alavés).",
+      "reasoning": "Betis (4º) parte como favorito: se esperan 1.8 goles suyos por 1.1 del rival; viene de 1G-2E-2P en sus últimos 5. Ojo a Toni Martinez (Alavés), 6 goles.",
       "scorers": [
         {
-          "player": "Abde Ezzalzouli",
+          "player": "Nelson Deossa",
           "team": "Betis",
-          "goals": 5,
-          "perGame": 0.38,
-          "chance": 27,
-          "recent": 1,
-          "window": 6
+          "goals": 2,
+          "perGame": 0,
+          "chance": 35,
+          "tag": "racha",
+          "recent": 2,
+          "window": 6,
+          "note": "en racha: 2 goles en sus últimos 5 partidos"
         },
         {
           "player": "Isco Alarcón",
           "team": "Betis",
-          "goals": 4,
-          "perGame": 0.27,
-          "chance": 25,
-          "tag": "racha",
-          "recent": 2,
-          "window": 6,
-          "note": "en racha: 2 goles en sus últimos 5 partidos"
-        },
-        {
-          "player": "Nelson Deossa",
-          "team": "Betis",
-          "goals": 1,
+          "goals": 2,
           "perGame": 0,
-          "chance": 34,
+          "chance": 35,
           "tag": "racha",
           "recent": 2,
           "window": 6,
           "note": "en racha: 2 goles en sus últimos 5 partidos"
-        },
-        {
-          "player": "Lucas Boyé",
-          "team": "Alavés",
-          "goals": 8,
-          "perGame": 0.57,
-          "chance": 30,
-          "tag": "racha",
-          "recent": 3,
-          "window": 6,
-          "note": "en racha: 3 goles en sus últimos 5 partidos"
         },
         {
           "player": "Toni Martinez",
           "team": "Alavés",
           "goals": 6,
-          "perGame": 0.38,
-          "chance": 23,
+          "perGame": 0,
+          "chance": 46,
           "tag": "racha",
           "recent": 6,
           "window": 6,
           "note": "en racha: 6 goles en sus últimos 5 partidos"
         },
         {
-          "player": "Mariano Díaz",
+          "player": "Lucas Boyé",
           "team": "Alavés",
-          "goals": 4,
+          "goals": 3,
           "perGame": 0,
-          "chance": 14,
-          "tag": "sequia",
-          "recent": 0,
+          "chance": 27,
+          "tag": "racha",
+          "recent": 3,
           "window": 6,
-          "note": "sin marcar en sus últimos 6 partidos (lleva 4 en la temporada): puede romper la racha"
+          "note": "en racha: 3 goles en sus últimos 5 partidos"
         }
       ],
-      "absences": [
-        {
-          "team": "Alavés",
-          "player": "Hugo Novoa",
-          "reason": "Lesión: Rotura de ligamento lateral interno — Baja hasta abril"
-        },
-        {
-          "team": "Alavés",
-          "player": "Mikel Rodriguez",
-          "reason": "Lesión: Rotura de lig. cruzado anterior — Baja hasta abril"
-        },
-        {
-          "team": "Betis",
-          "player": "Antony",
-          "reason": "Lesión: Lesión en los isquiotibiales — Baja hasta enero"
-        },
-        {
-          "team": "Betis",
-          "player": "Giovani Lo Celso",
-          "reason": "Lesión: Lesión de rodilla — Baja hasta enero"
-        }
-      ],
+      "absences": [],
       "news": [
         {
           "src": "Marca",
-          "title": "Los nombres propios de un Betis dominador"
+          "title": "Fornals y Valentín Gómez, con el grupo en la vuelta al trabajo del Betis"
+        },
+        {
+          "src": "Marca",
+          "title": "Ceballos reivindica la cantera del Betis: \"Tenemos algo único\""
         },
         {
           "src": "Marca",
           "title": "El Betis encara un comienzo de año decisivo para la financiación del nuevo Villamarín"
-        },
-        {
-          "src": "Marca",
-          "title": "Los nombres propios de un Betis dominador"
         }
       ],
       "source": "modelo+cuotas",
@@ -1762,6 +1313,10 @@
       "news": [
         {
           "src": "Marca",
+          "title": "David Fernández blinda a Raúl en el Real Oviedo: \"Hay proyecto, hay identidad, hay magnitud\""
+        },
+        {
+          "src": "Marca",
           "title": "El Castellón renueva al Zamora de LaLiga Hypermotion"
         }
       ],
@@ -1789,19 +1344,19 @@
     "priced": true,
     "dist": {
       "h": [
-        0.504,
-        0.345,
-        0.118,
-        0.032
+        0.51,
+        0.343,
+        0.116,
+        0.031
       ],
       "a": [
-        0.08,
-        0.201,
-        0.255,
-        0.464
+        0.078,
+        0.199,
+        0.254,
+        0.469
       ]
     },
-    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (50%) y BARCELONA marca más de 2 (46%)."
+    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (51%) y BARCELONA marca más de 2 (47%)."
   },
   "signs": "2 1 1 1 1 2 2 1 1 1 1 1 1 2",
   "ticketSafe": {
@@ -1822,7 +1377,7 @@
       "2"
     ],
     "expectedHits": 7.1,
-    "pAll": 0.005035,
+    "pAll": 0.005229,
     "surprises": []
   },
   "ticketValue": {
@@ -1842,8 +1397,8 @@
       "2",
       "X"
     ],
-    "expectedHits": 6.4,
-    "pAll": 0.000916,
+    "expectedHits": 6.5,
+    "pAll": 0.000952,
     "surprises": [
       10,
       13,
@@ -1857,9 +1412,9 @@
   },
   "expectedHits": 7.1,
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 85%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
-  "confidence": 50,
+  "confidence": 51,
   "columns": 16,
-  "generatedAt": "2026-12-30T06:33:16.678Z",
+  "generatedAt": "2026-12-30T15:14:55.688Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
