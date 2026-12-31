@@ -75,8 +75,8 @@
       "absences": [],
       "news": [
         {
-          "src": "FutbolFantasy",
-          "title": "Alineaciones probables y previa fantasy del Rayo - Atlético"
+          "src": "Marca",
+          "title": "El Tenerife cede a Fran Sabina al Rayo Majadahonda"
         },
         {
           "src": "FutbolFantasy",
@@ -84,7 +84,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Fenerbahçe y Atlético negocian por Sorloth"
+          "title": "Alineaciones probables y previa fantasy del Rayo - Atlético"
         }
       ],
       "source": "modelo+cuotas",
@@ -114,8 +114,8 @@
         "p2": 29
       },
       "marketProbs": {
-        "p1": 37,
-        "px": 28,
+        "p1": 36,
+        "px": 29,
         "p2": 35
       },
       "alt": "2",
@@ -177,8 +177,8 @@
           "title": "Alineaciones probables y previa fantasy del Levante - Valencia"
         },
         {
-          "src": "Marca",
-          "title": "El Valencia rescinde el contrato de Canós y hace hueco al delantero"
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Levante"
         }
       ],
       "source": "modelo+cuotas",
@@ -385,8 +385,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 85,
-        "px": 11,
+        "p1": 86,
+        "px": 10,
         "p2": 4
       },
       "pick": "1",
@@ -396,12 +396,12 @@
         "p2": 7
       },
       "marketProbs": {
-        "p1": 87,
-        "px": 9,
+        "p1": 88,
+        "px": 8,
         "p2": 4
       },
       "advice": "fijo",
-      "confidence": 85,
+      "confidence": 86,
       "xgHome": 1.99,
       "xgAway": 0.47,
       "likelyScore": "2-0",
@@ -423,7 +423,7 @@
       ],
       "posHome": 2,
       "posAway": 16,
-      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (85%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 2.0 goles suyos por 0.5 del rival; viene de 3G-1E-1P en sus últimos 5. Ojo a Kylian Mbappé (Real Madrid), 4 goles.",
+      "reasoning": "Las casas de apuestas ven más favorito a Real Madrid (86%) que nuestras estadísticas. Real Madrid (2º) parte como favorito: se esperan 2.0 goles suyos por 0.5 del rival; viene de 3G-1E-1P en sus últimos 5. Ojo a Kylian Mbappé (Real Madrid), 4 goles.",
       "scorers": [
         {
           "player": "Kylian Mbappé",
@@ -466,12 +466,12 @@
           "title": "Entrenamiento del Real Madrid a puerta abierta, en directo"
         },
         {
-          "src": "Marca",
-          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
+          "src": "FutbolFantasy",
+          "title": "Alineaciones probables y previa fantasy del Real Madrid - Getafe"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Alineaciones probables y previa fantasy del Real Madrid - Getafe"
+          "title": "El Real Madrid hace oficial el fichaje de JJ Gabriel para el Castilla"
         }
       ],
       "source": "modelo+cuotas",
@@ -555,7 +555,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Málaga - Elche"
+          "title": "El Diario de Málaga apuesta por Akieme para debutar como titular ante el Elche"
         }
       ],
       "source": "modelo+cuotas",
@@ -612,22 +612,25 @@
       ],
       "posHome": 12,
       "posAway": 6,
-      "reasoning": "Las casas de apuestas ven más favorito a Athletic (53%) que nuestras estadísticas. Partido muy igualado: se esperan 1.6-1.7 goles y hay pocas diferencias entre los dos equipos. Ojo a Yassir Zabiri (Racing), 5 goles.",
+      "reasoning": "Las casas de apuestas ven más favorito a Athletic (53%) que nuestras estadísticas. Partido muy igualado: se esperan 1.6-1.7 goles y hay pocas diferencias entre los dos equipos.",
       "scorers": [
         {
           "player": "Yassir Zabiri",
           "team": "Racing",
           "goals": 5,
           "perGame": 0,
-          "chance": 61,
-          "tag": "racha",
+          "chance": 0,
+          "out": "Lesión — Disponible para la jornada 18",
           "recent": 4,
-          "window": 6,
-          "note": "en racha: 4 goles en sus últimos 5 partidos"
+          "window": 6
         }
       ],
       "absences": [],
       "news": [
+        {
+          "src": "Marca",
+          "title": "José Alberto: \"Thiago tiene mucho nivel y lo va a demostrar en el Racing”"
+        },
         {
           "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Racing - Athletic"
@@ -635,10 +638,6 @@
         {
           "src": "FutbolFantasy",
           "title": "Thiago Pitarch es oficialmente nuevo jugador del Racing"
-        },
-        {
-          "src": "Marca",
-          "title": "Eder García regresa al Athletic: \"Me llamaron y me dijeron que contaban conmigo\""
         }
       ],
       "source": "modelo+cuotas",
@@ -701,15 +700,15 @@
       "news": [
         {
           "src": "Marca",
+          "title": "El Celta aporta once gallegos al derbi"
+        },
+        {
+          "src": "Marca",
           "title": "2500 celtistas celebran la Navidad con el Celta antes del derbi"
         },
         {
           "src": "Marca",
           "title": "El año en el que el Celta Fortuna hizo historia"
-        },
-        {
-          "src": "Marca",
-          "title": "Ni el pichichi Álvaro Marín saca al Celta Fortuna del descenso"
         }
       ],
       "source": "modelo+cuotas",
@@ -855,9 +854,9 @@
         "p2": 21
       },
       "marketProbs": {
-        "p1": 51,
+        "p1": 50,
         "px": 27,
-        "p2": 22
+        "p2": 23
       },
       "advice": "fijo",
       "confidence": 50,
@@ -909,7 +908,7 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Girona-Sabadell, un derbi inimaginable hace apenas dos años"
+          "title": "El Girona abre las puertas de su entrenamiento"
         },
         {
           "src": "Marca",
@@ -917,7 +916,7 @@
         },
         {
           "src": "Marca",
-          "title": "2026, el año histórico e inolvidable que el Sabadell vivió 'peligrosamente'"
+          "title": "Girona-Sabadell, un derbi inimaginable hace apenas dos años"
         }
       ],
       "source": "modelo+cuotas",
@@ -942,9 +941,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 47,
+        "p1": 48,
         "px": 28,
-        "p2": 25
+        "p2": 24
       },
       "pick": "1",
       "modelProbs": {
@@ -953,12 +952,12 @@
         "p2": 36
       },
       "marketProbs": {
-        "p1": 49,
+        "p1": 50,
         "px": 27,
-        "p2": 24
+        "p2": 23
       },
       "advice": "fijo",
-      "confidence": 47,
+      "confidence": 48,
       "xgHome": 1.03,
       "xgAway": 1.12,
       "likelyScore": "1-1",
@@ -980,7 +979,7 @@
       ],
       "posHome": 9,
       "posAway": 3,
-      "reasoning": "Las casas de apuestas ven más probable el 1 (47%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.0-1.1 goles y hay pocas diferencias entre los dos equipos. Baja: Guille Bueno (Valladolid).",
+      "reasoning": "Las casas de apuestas ven más probable el 1 (48%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.0-1.1 goles y hay pocas diferencias entre los dos equipos. Baja: Guille Bueno (Valladolid).",
       "scorers": [
         {
           "player": "Adrián Arnu",
@@ -1033,8 +1032,8 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 37,
-        "px": 28,
+        "p1": 36,
+        "px": 29,
         "p2": 35
       },
       "pick": "1",
@@ -1044,13 +1043,13 @@
         "p2": 38
       },
       "marketProbs": {
-        "p1": 37,
-        "px": 28,
+        "p1": 36,
+        "px": 29,
         "p2": 35
       },
       "alt": "2",
       "advice": "doble",
-      "confidence": 37,
+      "confidence": 36,
       "xgHome": 1.44,
       "xgAway": 1.5,
       "likelyScore": "1-1",
@@ -1072,7 +1071,7 @@
       ],
       "posHome": 6,
       "posAway": 2,
-      "reasoning": "Las casas de apuestas ven más probable el 1 (37%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.4-1.5 goles y hay pocas diferencias entre los dos equipos. Baja: Rodrigo Ely (Almería).",
+      "reasoning": "Las casas de apuestas ven más probable el 1 (36%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.4-1.5 goles y hay pocas diferencias entre los dos equipos. Baja: Rodrigo Ely (Almería).",
       "scorers": [
         {
           "player": "Sergio Arribas",
@@ -1094,28 +1093,24 @@
         },
         {
           "team": "Almería",
+          "player": "Daijiro Chirino",
+          "reason": "Lesión: Lesión muscular — Baja para la jornada 20"
+        },
+        {
+          "team": "Almería",
           "player": "Quim Junyent",
           "reason": "Lesión: Rotura en los isquiotibiales — Baja hasta mediados de enero"
         },
         {
           "team": "Almería",
-          "player": "Daijiro Chirino",
-          "reason": "Lesión: Contusión — Duda para la jornada 20"
-        },
-        {
-          "team": "Almería",
-          "player": "Adrián Embarba",
-          "reason": "Lesión: Molestias en el tobillo — Duda para la jornada 20"
+          "player": "Mikel Vesga",
+          "reason": "Lesión: Esguince de tobillo — Duda para la jornada 20"
         }
       ],
       "news": [
         {
           "src": "Marca",
           "title": "Propósitos de año nuevo en Granada"
-        },
-        {
-          "src": "Marca",
-          "title": "Peligro de ‘fuga’ en el Granada"
         },
         {
           "src": "Marca",
@@ -1138,8 +1133,8 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 45,
-        "px": 29,
+        "p1": 46,
+        "px": 28,
         "p2": 26
       },
       "pick": "1",
@@ -1149,13 +1144,13 @@
         "p2": 22
       },
       "marketProbs": {
-        "p1": 44,
+        "p1": 45,
         "px": 29,
-        "p2": 27
+        "p2": 26
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 45,
+      "confidence": 46,
       "xgHome": 1.48,
       "xgAway": 0.9,
       "likelyScore": "1-1",
@@ -1205,6 +1200,10 @@
         {
           "src": "Marca",
           "title": "Sandro se encomienda al derbi para cambiar el rumbo de Las Palmas"
+        },
+        {
+          "src": "Marca",
+          "title": "El Tenerife cede a Fran Sabina al Rayo Majadahonda"
         }
       ],
       "source": "modelo+cuotas",
@@ -1339,16 +1338,16 @@
     "priced": true,
     "dist": {
       "h": [
-        0.513,
+        0.511,
         0.343,
-        0.114,
-        0.03
+        0.115,
+        0.031
       ],
       "a": [
         0.078,
         0.199,
         0.254,
-        0.47
+        0.469
       ]
     },
     "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (51%) y BARCELONA marca más de 2 (47%)."
@@ -1372,7 +1371,7 @@
       "2"
     ],
     "expectedHits": 7.1,
-    "pAll": 0.005326,
+    "pAll": 0.005473,
     "surprises": []
   },
   "ticketValue": {
@@ -1393,7 +1392,7 @@
       "X"
     ],
     "expectedHits": 6.5,
-    "pAll": 0.000969,
+    "pAll": 0.000974,
     "surprises": [
       10,
       13,
@@ -1406,10 +1405,10 @@
     "twos": 4
   },
   "expectedHits": 7.1,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 85%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 86%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: GRANADA-ALMERÍA (36%) y MÁLAGA-ELCHE (37%).",
   "confidence": 51,
   "columns": 16,
-  "generatedAt": "2026-12-31T11:00:12.400Z",
+  "generatedAt": "2026-12-31T18:48:47.120Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
