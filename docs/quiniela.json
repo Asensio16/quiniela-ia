@@ -80,11 +80,11 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Alineaciones probables y previa fantasy del Rayo - Atlético"
+          "title": "Actualizada posible alineación de Rayo"
         },
         {
           "src": "FutbolFantasy",
-          "title": "El precio de Nusa aleja al Atlético (MD)"
+          "title": "Alineaciones probables y previa fantasy del Rayo - Atlético"
         }
       ],
       "source": "modelo+cuotas",
@@ -115,8 +115,8 @@
       },
       "marketProbs": {
         "p1": 37,
-        "px": 29,
-        "p2": 34
+        "px": 28,
+        "p2": 35
       },
       "alt": "2",
       "advice": "doble",
@@ -256,12 +256,12 @@
           "title": "Alineaciones probables y previa fantasy del Real Sociedad - Osasuna"
         },
         {
-          "src": "Marca",
-          "title": "Guedes, a seguir su racha contra Osasuna"
+          "src": "FutbolFantasy",
+          "title": "Sarr habla de su vuelta a los terrenos de juego y de los objetivos de la Real Sociedad"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Alineaciones probables y previa fantasy del Real Sociedad - Osasuna"
+          "src": "Marca",
+          "title": "Guedes, a seguir su racha contra Osasuna"
         }
       ],
       "source": "modelo+cuotas",
@@ -386,8 +386,8 @@
       "league": "laliga",
       "probs": {
         "p1": 85,
-        "px": 10,
-        "p2": 5
+        "px": 11,
+        "p2": 4
       },
       "pick": "1",
       "modelProbs": {
@@ -396,8 +396,8 @@
         "p2": 7
       },
       "marketProbs": {
-        "p1": 88,
-        "px": 8,
+        "p1": 87,
+        "px": 9,
         "p2": 4
       },
       "advice": "fijo",
@@ -467,11 +467,11 @@
         },
         {
           "src": "Marca",
-          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
+          "title": "Así queda la Euroliga tras las derrotas del Barça y el Real Madrid"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Alineaciones probables y previa fantasy del Real Madrid - Getafe"
+          "src": "Marca",
+          "title": "El Real Madrid no apostó por él y el Pucela encuentra por fin a su 'killer'"
         }
       ],
       "source": "modelo+cuotas",
@@ -501,9 +501,9 @@
         "p2": 46
       },
       "marketProbs": {
-        "p1": 37,
+        "p1": 38,
         "px": 27,
-        "p2": 36
+        "p2": 35
       },
       "alt": "1",
       "advice": "doble",
@@ -574,9 +574,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 25,
+        "p1": 24,
         "px": 23,
-        "p2": 52
+        "p2": 53
       },
       "pick": "2",
       "modelProbs": {
@@ -585,12 +585,12 @@
         "p2": 39
       },
       "marketProbs": {
-        "p1": 23,
-        "px": 22,
+        "p1": 22,
+        "px": 23,
         "p2": 55
       },
       "advice": "fijo",
-      "confidence": 52,
+      "confidence": 53,
       "xgHome": 1.62,
       "xgAway": 1.69,
       "likelyScore": "1-1",
@@ -612,7 +612,7 @@
       ],
       "posHome": 12,
       "posAway": 6,
-      "reasoning": "Las casas de apuestas ven más favorito a Athletic (52%) que nuestras estadísticas. Partido muy igualado: se esperan 1.6-1.7 goles y hay pocas diferencias entre los dos equipos. Ojo a Yassir Zabiri (Racing), 5 goles.",
+      "reasoning": "Las casas de apuestas ven más favorito a Athletic (53%) que nuestras estadísticas. Partido muy igualado: se esperan 1.6-1.7 goles y hay pocas diferencias entre los dos equipos. Ojo a Yassir Zabiri (Racing), 5 goles.",
       "scorers": [
         {
           "player": "Yassir Zabiri",
@@ -729,8 +729,8 @@
       "league": "laliga",
       "probs": {
         "p1": 56,
-        "px": 23,
-        "p2": 21
+        "px": 24,
+        "p2": 20
       },
       "pick": "1",
       "modelProbs": {
@@ -739,8 +739,8 @@
         "p2": 21
       },
       "marketProbs": {
-        "p1": 57,
-        "px": 23,
+        "p1": 56,
+        "px": 24,
         "p2": 20
       },
       "advice": "fijo",
@@ -844,9 +844,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 50,
+        "p1": 51,
         "px": 28,
-        "p2": 22
+        "p2": 21
       },
       "pick": "1",
       "modelProbs": {
@@ -855,12 +855,12 @@
         "p2": 21
       },
       "marketProbs": {
-        "p1": 50,
-        "px": 27,
-        "p2": 23
+        "p1": 51,
+        "px": 28,
+        "p2": 21
       },
       "advice": "fijo",
-      "confidence": 50,
+      "confidence": 51,
       "xgHome": 1.34,
       "xgAway": 0.77,
       "likelyScore": "1-0",
@@ -943,8 +943,8 @@
       "league": "laliga2",
       "probs": {
         "p1": 47,
-        "px": 28,
-        "p2": 25
+        "px": 29,
+        "p2": 24
       },
       "pick": "1",
       "modelProbs": {
@@ -953,9 +953,9 @@
         "p2": 36
       },
       "marketProbs": {
-        "p1": 49,
-        "px": 27,
-        "p2": 24
+        "p1": 50,
+        "px": 28,
+        "p2": 22
       },
       "advice": "fijo",
       "confidence": 47,
@@ -1143,9 +1143,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 44,
+        "p1": 45,
         "px": 29,
-        "p2": 27
+        "p2": 26
       },
       "pick": "1",
       "modelProbs": {
@@ -1154,13 +1154,13 @@
         "p2": 22
       },
       "marketProbs": {
-        "p1": 43,
+        "p1": 44,
         "px": 29,
-        "p2": 28
+        "p2": 27
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 44,
+      "confidence": 45,
       "xgHome": 1.48,
       "xgAway": 0.9,
       "likelyScore": "1-1",
@@ -1225,8 +1225,8 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "2",
-        "prob": 0.27,
-        "value": 2.076923076923077
+        "prob": 0.26,
+        "value": 2
       },
       "valuePick": true
     },
@@ -1249,9 +1249,9 @@
         "p2": 45
       },
       "marketProbs": {
-        "p1": 25,
+        "p1": 24,
         "px": 27,
-        "p2": 48
+        "p2": 49
       },
       "advice": "fijo",
       "confidence": 48,
@@ -1348,16 +1348,16 @@
     "priced": true,
     "dist": {
       "h": [
-        0.519,
+        0.518,
         0.341,
         0.112,
         0.029
       ],
       "a": [
-        0.077,
+        0.076,
         0.197,
         0.253,
-        0.473
+        0.474
       ]
     },
     "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (52%) y BARCELONA marca más de 2 (47%)."
@@ -1381,7 +1381,7 @@
       "2"
     ],
     "expectedHits": 7.1,
-    "pAll": 0.005016,
+    "pAll": 0.005333,
     "surprises": []
   },
   "ticketValue": {
@@ -1402,7 +1402,7 @@
       "X"
     ],
     "expectedHits": 6.5,
-    "pAll": 0.00097,
+    "pAll": 0.000952,
     "surprises": [
       10,
       13,
@@ -1416,9 +1416,9 @@
   },
   "expectedHits": 7.1,
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 85%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: MÁLAGA-ELCHE (37%) y GRANADA-ALMERÍA (37%).",
-  "confidence": 50,
+  "confidence": 51,
   "columns": 16,
-  "generatedAt": "2026-12-30T21:28:13.487Z",
+  "generatedAt": "2026-12-31T02:45:45.282Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
