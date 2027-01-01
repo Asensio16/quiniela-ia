@@ -10,8 +10,8 @@
       "league": "laliga",
       "probs": {
         "p1": 21,
-        "px": 24,
-        "p2": 55
+        "px": 25,
+        "p2": 54
       },
       "pick": "2",
       "modelProbs": {
@@ -25,7 +25,7 @@
         "p2": 56
       },
       "advice": "fijo",
-      "confidence": 55,
+      "confidence": 54,
       "xgHome": 1.11,
       "xgAway": 1.5,
       "likelyScore": "1-1",
@@ -47,7 +47,7 @@
       ],
       "posHome": 11,
       "posAway": 3,
-      "reasoning": "Las casas de apuestas ven más favorito a Atlético (55%) que nuestras estadísticas. Atlético (3º) parte como favorito: se esperan 1.5 goles suyos por 1.1 del rival; viene de 2G-1E-2P en sus últimos 5. Ojo a Álex Grimaldo (Atlético), 4 goles.",
+      "reasoning": "Las casas de apuestas ven más favorito a Atlético (54%) que nuestras estadísticas. Atlético (3º) parte como favorito: se esperan 1.5 goles suyos por 1.1 del rival; viene de 2G-1E-2P en sus últimos 5. Ojo a Álex Grimaldo (Atlético), 4 goles.",
       "scorers": [
         {
           "player": "Jorge de Frutos",
@@ -89,9 +89,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 11,
+        "p1": 10,
         "px": 15,
-        "p2": 74
+        "p2": 75
       },
       "publicSrc": "lae"
     },
@@ -103,8 +103,8 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 38,
-        "px": 28,
+        "p1": 37,
+        "px": 29,
         "p2": 34
       },
       "pick": "1",
@@ -120,7 +120,7 @@
       },
       "alt": "2",
       "advice": "doble",
-      "confidence": 38,
+      "confidence": 37,
       "xgHome": 1.49,
       "xgAway": 1.18,
       "likelyScore": "1-1",
@@ -197,9 +197,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 57,
+        "p1": 58,
         "px": 23,
-        "p2": 20
+        "p2": 19
       },
       "pick": "1",
       "modelProbs": {
@@ -213,7 +213,7 @@
         "p2": 19
       },
       "advice": "fijo",
-      "confidence": 57,
+      "confidence": 58,
       "xgHome": 1.89,
       "xgAway": 1.19,
       "likelyScore": "1-1",
@@ -266,8 +266,8 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 75,
-        "px": 17,
+        "p1": 76,
+        "px": 16,
         "p2": 8
       },
       "publicSrc": "lae"
@@ -372,8 +372,8 @@
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 57,
-        "px": 25,
-        "p2": 18
+        "px": 26,
+        "p2": 17
       },
       "publicSrc": "lae"
     },
@@ -476,9 +476,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 91,
+        "p1": 92,
         "px": 5,
-        "p2": 4
+        "p2": 3
       },
       "publicSrc": "lae"
     },
@@ -637,7 +637,7 @@
         },
         {
           "src": "Marca",
-          "title": "Eder García regresa al Athletic: \"Me llamaron y me dijeron que contaban conmigo\""
+          "title": "El Athletic repesca a Eder García"
         }
       ],
       "source": "modelo+cuotas",
@@ -700,22 +700,22 @@
       "news": [
         {
           "src": "Marca",
-          "title": "El Celta aporta once gallegos al derbi"
-        },
-        {
-          "src": "Marca",
-          "title": "2500 celtistas celebran la Navidad con el Celta antes del derbi"
-        },
-        {
-          "src": "Marca",
           "title": "El año en el que el Celta Fortuna hizo historia"
+        },
+        {
+          "src": "Marca",
+          "title": "Ni el pichichi Álvaro Marín saca al Celta Fortuna del descenso"
+        },
+        {
+          "src": "Marca",
+          "title": "El Celta aporta once gallegos al derbi"
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
         "p1": 44,
-        "px": 34,
-        "p2": 22
+        "px": 35,
+        "p2": 21
       },
       "publicSrc": "lae"
     },
@@ -816,22 +816,22 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Un año de retos deportivos y grandes decisiones de futuro en el Betis"
+        },
+        {
+          "src": "Marca",
+          "title": "Un año de retos deportivos y grandes decisiones de futuro en el Betis"
+        },
+        {
+          "src": "Marca",
           "title": "El Betis de Pellegrini, seis años a un ritmo frenético"
-        },
-        {
-          "src": "Marca",
-          "title": "Fornals y Valentín Gómez, con el grupo en la vuelta al trabajo del Betis"
-        },
-        {
-          "src": "Marca",
-          "title": "Ceballos reivindica la cantera del Betis: \"Tenemos algo único\""
         }
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 81,
-        "px": 12,
-        "p2": 7
+        "p1": 83,
+        "px": 11,
+        "p2": 6
       },
       "publicSrc": "lae"
     },
@@ -941,8 +941,8 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 48,
-        "px": 27,
+        "p1": 47,
+        "px": 28,
         "p2": 25
       },
       "pick": "1",
@@ -957,7 +957,7 @@
         "p2": 23
       },
       "advice": "fijo",
-      "confidence": 48,
+      "confidence": 47,
       "xgHome": 1.03,
       "xgAway": 1.12,
       "likelyScore": "1-1",
@@ -979,7 +979,7 @@
       ],
       "posHome": 9,
       "posAway": 3,
-      "reasoning": "Las casas de apuestas ven más probable el 1 (48%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.0-1.1 goles y hay pocas diferencias entre los dos equipos. Baja: Guille Bueno (Valladolid).",
+      "reasoning": "Las casas de apuestas ven más probable el 1 (47%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.0-1.1 goles y hay pocas diferencias entre los dos equipos. Baja: Guille Bueno (Valladolid).",
       "scorers": [
         {
           "player": "Adrián Arnu",
@@ -1018,9 +1018,9 @@
       ],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 45,
+        "p1": 46,
         "px": 31,
-        "p2": 24
+        "p2": 23
       },
       "publicSrc": "lae"
     },
@@ -1134,8 +1134,8 @@
       "league": "laliga2",
       "probs": {
         "p1": 46,
-        "px": 28,
-        "p2": 26
+        "px": 29,
+        "p2": 25
       },
       "pick": "1",
       "modelProbs": {
@@ -1212,13 +1212,7 @@
         "px": 30,
         "p2": 12
       },
-      "publicSrc": "lae",
-      "surprise": {
-        "sign": "2",
-        "prob": 0.26,
-        "value": 2.166666666666667
-      },
-      "valuePick": true
+      "publicSrc": "lae"
     },
     {
       "n": 14,
@@ -1316,9 +1310,9 @@
       "news": [],
       "source": "modelo+cuotas",
       "publicPct": {
-        "p1": 19,
+        "p1": 18,
         "px": 21,
-        "p2": 60
+        "p2": 61
       },
       "publicSrc": "lae",
       "surprise": {
@@ -1345,7 +1339,7 @@
       ],
       "a": [
         0.078,
-        0.199,
+        0.198,
         0.254,
         0.47
       ]
@@ -1371,7 +1365,7 @@
       "2"
     ],
     "expectedHits": 7.1,
-    "pAll": 0.005473,
+    "pAll": 0.005213,
     "surprises": []
   },
   "ticketValue": {
@@ -1388,14 +1382,13 @@
       "X",
       "1",
       "1",
-      "2",
+      "1",
       "X"
     ],
-    "expectedHits": 6.5,
-    "pAll": 0.000974,
+    "expectedHits": 6.7,
+    "pAll": 0.001642,
     "surprises": [
       10,
-      13,
       14
     ]
   },
@@ -1405,10 +1398,10 @@
     "twos": 4
   },
   "expectedHits": 7.1,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 86%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: GRANADA-ALMERÍA (36%) y MÁLAGA-ELCHE (37%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 86%) y R.SOCIEDAD-OSASUNA (1, 58%). Lo más abierto: GRANADA-ALMERÍA (36%) y LEVANTE-VALENCIA (37%).",
   "confidence": 51,
   "columns": 16,
-  "generatedAt": "2027-01-01T00:40:17.232Z",
+  "generatedAt": "2027-01-01T08:24:13.089Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
