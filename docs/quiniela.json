@@ -10,8 +10,8 @@
       "league": "laliga",
       "probs": {
         "p1": 21,
-        "px": 25,
-        "p2": 54
+        "px": 24,
+        "p2": 55
       },
       "pick": "2",
       "modelProbs": {
@@ -25,7 +25,7 @@
         "p2": 56
       },
       "advice": "fijo",
-      "confidence": 54,
+      "confidence": 55,
       "xgHome": 1.11,
       "xgAway": 1.5,
       "likelyScore": "1-1",
@@ -47,7 +47,7 @@
       ],
       "posHome": 11,
       "posAway": 3,
-      "reasoning": "Las casas de apuestas ven más favorito a Atlético (54%) que nuestras estadísticas. Atlético (3º) parte como favorito: se esperan 1.5 goles suyos por 1.1 del rival; viene de 2G-1E-2P en sus últimos 5. Ojo a Álex Grimaldo (Atlético), 4 goles.",
+      "reasoning": "Las casas de apuestas ven más favorito a Atlético (55%) que nuestras estadísticas. Atlético (3º) parte como favorito: se esperan 1.5 goles suyos por 1.1 del rival; viene de 2G-1E-2P en sus últimos 5. Ojo a Álex Grimaldo (Atlético), 4 goles.",
       "scorers": [
         {
           "player": "Jorge de Frutos",
@@ -84,7 +84,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Alineaciones probables y previa fantasy del Rayo - Atlético"
+          "title": "Simeone habla del Rayo, de su futuro en el Atlético y de la posibilidad de cerrar el mercado sin fichajes"
         }
       ],
       "source": "modelo+cuotas",
@@ -177,8 +177,8 @@
           "title": "Alineaciones probables y previa fantasy del Levante - Valencia"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Levante"
+          "src": "Marca",
+          "title": "Los últimos pasos que dará Dovbyk antes de fichar por el Valencia"
         }
       ],
       "source": "modelo+cuotas",
@@ -197,9 +197,9 @@
       "priced": true,
       "league": "laliga",
       "probs": {
-        "p1": 58,
+        "p1": 57,
         "px": 23,
-        "p2": 19
+        "p2": 20
       },
       "pick": "1",
       "modelProbs": {
@@ -213,7 +213,7 @@
         "p2": 19
       },
       "advice": "fijo",
-      "confidence": 58,
+      "confidence": 57,
       "xgHome": 1.89,
       "xgAway": 1.19,
       "likelyScore": "1-1",
@@ -256,12 +256,12 @@
           "title": "Alineaciones probables y previa fantasy del Real Sociedad - Osasuna"
         },
         {
-          "src": "Marca",
-          "title": "Guedes, a seguir su racha contra Osasuna"
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Real Sociedad"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Alineaciones probables y previa fantasy del Real Sociedad - Osasuna"
+          "title": "Convocatoria de Real Sociedad disponible"
         }
       ],
       "source": "modelo+cuotas",
@@ -361,12 +361,12 @@
           "title": "Tena deja la puerta abierta a fichajes en el Villarreal: “El mercado no está cerrado”"
         },
         {
-          "src": "Marca",
-          "title": "El Villarreal deja una puerta de mercado abierta"
-        },
-        {
           "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Villarreal - Sevilla"
+        },
+        {
+          "src": "Marca",
+          "title": "Un Sevilla con ilusiones renovadas para 2027"
         }
       ],
       "source": "modelo+cuotas",
@@ -471,7 +471,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Real Madrid se fija en Luka Vušković (J. F. Díaz)"
+          "title": "El Real Madrid comienza el año con cinco bajas y pendiente del alta de Rodrygo"
         }
       ],
       "source": "modelo+cuotas",
@@ -546,16 +546,16 @@
       "absences": [],
       "news": [
         {
-          "src": "Marca",
-          "title": "Al-Thani amenaza con impugnar la última junta de accionistas del Málaga"
-        },
-        {
           "src": "FutbolFantasy",
           "title": "Posibles alineaciones y previa fantasy del Málaga - Elche"
         },
         {
           "src": "FutbolFantasy",
           "title": "El Diario de Málaga apuesta por Akieme para debutar como titular ante el Elche"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Posibles alineaciones y previa fantasy del Málaga - Elche"
         }
       ],
       "source": "modelo+cuotas",
@@ -637,7 +637,7 @@
         },
         {
           "src": "Marca",
-          "title": "El Athletic repesca a Eder García"
+          "title": "Eder García regresa al Athletic: \"Me llamaron y me dijeron que contaban conmigo\""
         }
       ],
       "source": "modelo+cuotas",
@@ -700,15 +700,15 @@
       "news": [
         {
           "src": "Marca",
-          "title": "El año en el que el Celta Fortuna hizo historia"
-        },
-        {
-          "src": "Marca",
-          "title": "Ni el pichichi Álvaro Marín saca al Celta Fortuna del descenso"
+          "title": "Medio siglo después, los jugadores del Celta de 1977 saltarán al césped de Balaídos con la bandera gallega"
         },
         {
           "src": "Marca",
           "title": "El Celta aporta once gallegos al derbi"
+        },
+        {
+          "src": "Marca",
+          "title": "El año en el que el Celta Fortuna hizo historia"
         }
       ],
       "source": "modelo+cuotas",
@@ -728,8 +728,8 @@
       "league": "laliga",
       "probs": {
         "p1": 56,
-        "px": 24,
-        "p2": 20
+        "px": 23,
+        "p2": 21
       },
       "pick": "1",
       "modelProbs": {
@@ -738,9 +738,9 @@
         "p2": 21
       },
       "marketProbs": {
-        "p1": 57,
+        "p1": 56,
         "px": 23,
-        "p2": 20
+        "p2": 21
       },
       "advice": "fijo",
       "confidence": 56,
@@ -816,7 +816,7 @@
       "news": [
         {
           "src": "Marca",
-          "title": "Un año de retos deportivos y grandes decisiones de futuro en el Betis"
+          "title": "El Betis busca recuperar el 'fortín' de La Cartuja"
         },
         {
           "src": "Marca",
@@ -844,8 +844,8 @@
       "league": "laliga2",
       "probs": {
         "p1": 50,
-        "px": 28,
-        "p2": 22
+        "px": 27,
+        "p2": 23
       },
       "pick": "1",
       "modelProbs": {
@@ -891,6 +891,11 @@
         },
         {
           "team": "Girona",
+          "player": "Christian Stuani",
+          "reason": "Lesión: Contusión en el tobillo — Baja para la jornada 20"
+        },
+        {
+          "team": "Girona",
           "player": "Jastin",
           "reason": "Lesión: Lesión en el cuádriceps — Baja para la jornada 20"
         },
@@ -898,21 +903,16 @@
           "team": "Girona",
           "player": "Mauro Furtado",
           "reason": "Lesión: Lesión del ligamento cruzado posterior, ligamento lateral externo e inserción de los isquiotibiales de la rodilla izquierda — Baja para la jornada 20"
-        },
-        {
-          "team": "Girona",
-          "player": "Christian Stuani",
-          "reason": "Lesión: Contusión en el tobillo — Duda para la jornada 20"
         }
       ],
       "news": [
         {
           "src": "Marca",
-          "title": "El Girona abre las puertas de su entrenamiento"
+          "title": "El Girona hace oficial la llegada de Adrián Marín"
         },
         {
           "src": "Marca",
-          "title": "Girona-Sabadell, un derbi inimaginable hace apenas dos años"
+          "title": "El Girona abre las puertas de su entrenamiento"
         },
         {
           "src": "Marca",
@@ -928,8 +928,8 @@
       "publicSrc": "lae",
       "surprise": {
         "sign": "X",
-        "prob": 0.28,
-        "value": 1.473684210526316
+        "prob": 0.27,
+        "value": 1.4210526315789473
       },
       "valuePick": true
     },
@@ -941,9 +941,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 47,
+        "p1": 48,
         "px": 28,
-        "p2": 25
+        "p2": 24
       },
       "pick": "1",
       "modelProbs": {
@@ -952,12 +952,12 @@
         "p2": 36
       },
       "marketProbs": {
-        "p1": 50,
+        "p1": 51,
         "px": 27,
-        "p2": 23
+        "p2": 22
       },
       "advice": "fijo",
-      "confidence": 47,
+      "confidence": 48,
       "xgHome": 1.03,
       "xgAway": 1.12,
       "likelyScore": "1-1",
@@ -979,7 +979,7 @@
       ],
       "posHome": 9,
       "posAway": 3,
-      "reasoning": "Las casas de apuestas ven más probable el 1 (47%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.0-1.1 goles y hay pocas diferencias entre los dos equipos. Baja: Guille Bueno (Valladolid).",
+      "reasoning": "Las casas de apuestas ven más probable el 1 (48%) y pesan más que nuestras estadísticas. Partido muy igualado: se esperan 1.0-1.1 goles y hay pocas diferencias entre los dos equipos. Baja: Guille Bueno (Valladolid).",
       "scorers": [
         {
           "player": "Adrián Arnu",
@@ -998,6 +998,11 @@
           "team": "Valladolid",
           "player": "Guille Bueno",
           "reason": "Lesión: Rotura de ligamento cruzado y menisco — Baja hasta enero"
+        },
+        {
+          "team": "Valladolid",
+          "player": "Ryotaro Ito",
+          "reason": "Lesión: Gripe — Duda para la jornada 20"
         },
         {
           "team": "Valladolid",
@@ -1044,8 +1049,8 @@
       },
       "marketProbs": {
         "p1": 36,
-        "px": 29,
-        "p2": 35
+        "px": 30,
+        "p2": 34
       },
       "alt": "2",
       "advice": "doble",
@@ -1133,9 +1138,9 @@
       "priced": true,
       "league": "laliga2",
       "probs": {
-        "p1": 46,
+        "p1": 45,
         "px": 29,
-        "p2": 25
+        "p2": 26
       },
       "pick": "1",
       "modelProbs": {
@@ -1144,13 +1149,13 @@
         "p2": 22
       },
       "marketProbs": {
-        "p1": 45,
+        "p1": 44,
         "px": 29,
-        "p2": 26
+        "p2": 27
       },
       "alt": "X",
       "advice": "doble",
-      "confidence": 46,
+      "confidence": 45,
       "xgHome": 1.48,
       "xgAway": 0.9,
       "likelyScore": "1-1",
@@ -1187,13 +1192,13 @@
         },
         {
           "team": "Las Palmas",
-          "player": "Kirian Rodríguez",
-          "reason": "Lesión: Molestias sin determinar — Duda para la jornada 20"
+          "player": "Aboubacar Bassinga",
+          "reason": "Lesión: Lesión indeterminada — Duda para la jornada 20"
         },
         {
           "team": "Las Palmas",
-          "player": "Aboubacar Bassinga",
-          "reason": "Lesión: Lesión indeterminada — Duda para la jornada 20"
+          "player": "Nicholas Opoku",
+          "reason": "Lesión: Molestias en la rodilla — Disponible para la jornada 20"
         }
       ],
       "news": [
@@ -1212,7 +1217,13 @@
         "px": 30,
         "p2": 12
       },
-      "publicSrc": "lae"
+      "publicSrc": "lae",
+      "surprise": {
+        "sign": "2",
+        "prob": 0.26,
+        "value": 2.166666666666667
+      },
+      "valuePick": true
     },
     {
       "n": 14,
@@ -1332,19 +1343,19 @@
     "priced": true,
     "dist": {
       "h": [
-        0.513,
-        0.343,
-        0.114,
+        0.515,
+        0.342,
+        0.113,
         0.03
       ],
       "a": [
-        0.078,
+        0.077,
         0.198,
-        0.254,
-        0.47
+        0.253,
+        0.471
       ]
     },
-    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (51%) y BARCELONA marca más de 2 (47%)."
+    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (52%) y BARCELONA marca más de 2 (47%)."
   },
   "signs": "2 1 1 1 1 2 2 1 1 1 1 1 1 2",
   "ticketSafe": {
@@ -1382,13 +1393,14 @@
       "X",
       "1",
       "1",
-      "1",
+      "2",
       "X"
     ],
-    "expectedHits": 6.7,
-    "pAll": 0.001642,
+    "expectedHits": 6.5,
+    "pAll": 0.000915,
     "surprises": [
       10,
+      13,
       14
     ]
   },
@@ -1398,10 +1410,10 @@
     "twos": 4
   },
   "expectedHits": 7.1,
-  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 86%) y R.SOCIEDAD-OSASUNA (1, 58%). Lo más abierto: GRANADA-ALMERÍA (36%) y LEVANTE-VALENCIA (37%).",
+  "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 86%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: GRANADA-ALMERÍA (36%) y LEVANTE-VALENCIA (37%).",
   "confidence": 51,
   "columns": 16,
-  "generatedAt": "2027-01-01T08:24:13.089Z",
+  "generatedAt": "2027-01-01T17:28:36.157Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
