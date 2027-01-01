@@ -256,12 +256,12 @@
           "title": "Alineaciones probables y previa fantasy del Real Sociedad - Osasuna"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Sarr habla de su vuelta a los terrenos de juego y de los objetivos de la Real Sociedad"
-        },
-        {
           "src": "Marca",
           "title": "Guedes, a seguir su racha contra Osasuna"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "Alineaciones probables y previa fantasy del Real Sociedad - Osasuna"
         }
       ],
       "source": "modelo+cuotas",
@@ -471,7 +471,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Real Madrid hace oficial el fichaje de JJ Gabriel para el Castilla"
+          "title": "El Real Madrid se fija en Luka Vušković (J. F. Díaz)"
         }
       ],
       "source": "modelo+cuotas",
@@ -636,8 +636,8 @@
           "title": "Posibles alineaciones y previa fantasy del Racing - Athletic"
         },
         {
-          "src": "FutbolFantasy",
-          "title": "Thiago Pitarch es oficialmente nuevo jugador del Racing"
+          "src": "Marca",
+          "title": "Eder García regresa al Athletic: \"Me llamaron y me dijeron que contaban conmigo\""
         }
       ],
       "source": "modelo+cuotas",
@@ -891,6 +891,11 @@
         },
         {
           "team": "Girona",
+          "player": "Jastin",
+          "reason": "Lesión: Lesión en el cuádriceps — Baja para la jornada 20"
+        },
+        {
+          "team": "Girona",
           "player": "Mauro Furtado",
           "reason": "Lesión: Lesión del ligamento cruzado posterior, ligamento lateral externo e inserción de los isquiotibiales de la rodilla izquierda — Baja para la jornada 20"
         },
@@ -898,11 +903,6 @@
           "team": "Girona",
           "player": "Christian Stuani",
           "reason": "Lesión: Contusión en el tobillo — Duda para la jornada 20"
-        },
-        {
-          "team": "Girona",
-          "player": "Jastin",
-          "reason": "Lesión: Lesión en el cuádriceps — Duda para la jornada 20"
         }
       ],
       "news": [
@@ -942,8 +942,8 @@
       "league": "laliga2",
       "probs": {
         "p1": 48,
-        "px": 28,
-        "p2": 24
+        "px": 27,
+        "p2": 25
       },
       "pick": "1",
       "modelProbs": {
@@ -1178,7 +1178,7 @@
         {
           "team": "Las Palmas",
           "player": "Enrique Clemente",
-          "reason": "Lesión: Meniscopatía externa de la rodilla izquierda — Baja hasta principios de enero"
+          "reason": "Lesión: Meniscopatía externa de la rodilla izquierda — Baja para la jornada 20"
         },
         {
           "team": "Las Palmas",
@@ -1338,16 +1338,16 @@
     "priced": true,
     "dist": {
       "h": [
-        0.511,
+        0.513,
         0.343,
-        0.115,
-        0.031
+        0.114,
+        0.03
       ],
       "a": [
         0.078,
         0.199,
         0.254,
-        0.469
+        0.47
       ]
     },
     "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (51%) y BARCELONA marca más de 2 (47%)."
@@ -1408,7 +1408,7 @@
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 86%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: GRANADA-ALMERÍA (36%) y MÁLAGA-ELCHE (37%).",
   "confidence": 51,
   "columns": 16,
-  "generatedAt": "2026-12-31T18:48:47.120Z",
+  "generatedAt": "2027-01-01T00:40:17.232Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
