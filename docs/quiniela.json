@@ -20,9 +20,9 @@
         "p2": 45
       },
       "marketProbs": {
-        "p1": 20,
+        "p1": 19,
         "px": 24,
-        "p2": 56
+        "p2": 57
       },
       "advice": "fijo",
       "confidence": 55,
@@ -84,7 +84,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Simeone habla del Rayo, de su futuro en el Atlético y de la posibilidad de cerrar el mercado sin fichajes"
+          "title": "Actualizada posible alineación de Rayo"
         }
       ],
       "source": "modelo+cuotas",
@@ -161,7 +161,7 @@
           "goals": 3,
           "perGame": 0,
           "chance": 0,
-          "out": "Lesión — Duda para la jornada 18",
+          "out": "Lesión — Baja confirmada para la jornada 18",
           "recent": 3,
           "window": 6
         }
@@ -170,15 +170,15 @@
       "news": [
         {
           "src": "Marca",
+          "title": "Levante - Valencia| Un derbi de rachas opuestas: previa, análisis, pronóstico y predicción"
+        },
+        {
+          "src": "Marca",
           "title": "El delantero del Levante Iván Romero, en la agenda del Como de Cesc Fabregas"
         },
         {
           "src": "FutbolFantasy",
           "title": "Alineaciones probables y previa fantasy del Levante - Valencia"
-        },
-        {
-          "src": "Marca",
-          "title": "Los últimos pasos que dará Dovbyk antes de fichar por el Valencia"
         }
       ],
       "source": "modelo+cuotas",
@@ -252,16 +252,16 @@
       "absences": [],
       "news": [
         {
+          "src": "Marca",
+          "title": "Real Sociedad - Osasuna | Duelo de propósitos para año nuevo"
+        },
+        {
           "src": "FutbolFantasy",
           "title": "Alineaciones probables y previa fantasy del Real Sociedad - Osasuna"
         },
         {
           "src": "FutbolFantasy",
           "title": "Actualizada posible alineación de Real Sociedad"
-        },
-        {
-          "src": "FutbolFantasy",
-          "title": "Convocatoria de Real Sociedad disponible"
         }
       ],
       "source": "modelo+cuotas",
@@ -365,8 +365,8 @@
           "title": "Posibles alineaciones y previa fantasy del Villarreal - Sevilla"
         },
         {
-          "src": "Marca",
-          "title": "Un Sevilla con ilusiones renovadas para 2027"
+          "src": "FutbolFantasy",
+          "title": "Diario de Sevilla apuesta por Kochorashvili, Fofana y Guridi ante el Villarreal"
         }
       ],
       "source": "modelo+cuotas",
@@ -551,11 +551,11 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "El Diario de Málaga apuesta por Akieme para debutar como titular ante el Elche"
+          "title": "Posibles alineaciones y previa fantasy del Málaga - Elche"
         },
         {
           "src": "FutbolFantasy",
-          "title": "Posibles alineaciones y previa fantasy del Málaga - Elche"
+          "title": "Hinojo, de capricho de Sarabia en Elche a ojito derecho en Cornellà"
         }
       ],
       "source": "modelo+cuotas",
@@ -586,8 +586,8 @@
       },
       "marketProbs": {
         "p1": 22,
-        "px": 23,
-        "p2": 55
+        "px": 22,
+        "p2": 56
       },
       "advice": "fijo",
       "confidence": 53,
@@ -636,8 +636,8 @@
           "title": "Posibles alineaciones y previa fantasy del Racing - Athletic"
         },
         {
-          "src": "Marca",
-          "title": "Eder García regresa al Athletic: \"Me llamaron y me dijeron que contaban conmigo\""
+          "src": "FutbolFantasy",
+          "title": "Actualizada posible alineación de Racing"
         }
       ],
       "source": "modelo+cuotas",
@@ -738,9 +738,9 @@
         "p2": 21
       },
       "marketProbs": {
-        "p1": 56,
+        "p1": 57,
         "px": 23,
-        "p2": 21
+        "p2": 20
       },
       "advice": "fijo",
       "confidence": 56,
@@ -1038,8 +1038,8 @@
       "league": "laliga2",
       "probs": {
         "p1": 36,
-        "px": 29,
-        "p2": 35
+        "px": 30,
+        "p2": 34
       },
       "pick": "1",
       "modelProbs": {
@@ -1048,9 +1048,9 @@
         "p2": 38
       },
       "marketProbs": {
-        "p1": 36,
+        "p1": 37,
         "px": 30,
-        "p2": 34
+        "p2": 33
       },
       "alt": "2",
       "advice": "doble",
@@ -1120,6 +1120,10 @@
         {
           "src": "Marca",
           "title": "El Almería se aprieta el cinturón: reduce su presupuesto hasta los 25 millones"
+        },
+        {
+          "src": "FutbolFantasy",
+          "title": "El Almería avanza en la cesión de Losada"
         }
       ],
       "source": "modelo+cuotas",
@@ -1343,19 +1347,19 @@
     "priced": true,
     "dist": {
       "h": [
-        0.515,
+        0.513,
         0.342,
-        0.113,
+        0.114,
         0.03
       ],
       "a": [
         0.077,
         0.198,
         0.253,
-        0.471
+        0.472
       ]
     },
-    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (52%) y BARCELONA marca más de 2 (47%)."
+    "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (51%) y BARCELONA marca más de 2 (47%)."
   },
   "signs": "2 1 1 1 1 2 2 1 1 1 1 1 1 2",
   "ticketSafe": {
@@ -1413,7 +1417,7 @@
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 86%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: GRANADA-ALMERÍA (36%) y LEVANTE-VALENCIA (37%).",
   "confidence": 51,
   "columns": 16,
-  "generatedAt": "2027-01-01T17:28:36.157Z",
+  "generatedAt": "2027-01-01T23:42:17.915Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
