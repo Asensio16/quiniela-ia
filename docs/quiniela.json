@@ -20,9 +20,9 @@
         "p2": 45
       },
       "marketProbs": {
-        "p1": 19,
+        "p1": 20,
         "px": 24,
-        "p2": 57
+        "p2": 56
       },
       "advice": "fijo",
       "confidence": 55,
@@ -84,7 +84,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Actualizada posible alineación de Rayo"
+          "title": "Audero repasa su fichaje por el Rayo y habla de su adaptación a Vallecas, su futuro y la selección de Indonesia"
         }
       ],
       "source": "modelo+cuotas",
@@ -366,7 +366,7 @@
         },
         {
           "src": "FutbolFantasy",
-          "title": "Diario de Sevilla apuesta por Kochorashvili, Fofana y Guridi ante el Villarreal"
+          "title": "El Villarreal empieza el año con Buchanan, Diatta y Saliba al margen"
         }
       ],
       "source": "modelo+cuotas",
@@ -1347,16 +1347,16 @@
     "priced": true,
     "dist": {
       "h": [
-        0.513,
-        0.342,
-        0.114,
-        0.03
+        0.508,
+        0.344,
+        0.117,
+        0.032
       ],
       "a": [
-        0.077,
-        0.198,
-        0.253,
-        0.472
+        0.078,
+        0.199,
+        0.254,
+        0.469
       ]
     },
     "reasoning": "Lo más probable según las cuotas: ESPANYOL marca 0 (51%) y BARCELONA marca más de 2 (47%)."
@@ -1417,7 +1417,7 @@
   "analysis": "Hay pronóstico real para 14 de los 14 partidos (14 con estadísticas propias, 14 con cuotas) y se reparten los signos en 10 unos, 0 equis y 4 doses. Lo más claro: R.MADRID-GETAFE (1, 86%) y R.SOCIEDAD-OSASUNA (1, 57%). Lo más abierto: GRANADA-ALMERÍA (36%) y LEVANTE-VALENCIA (37%).",
   "confidence": 51,
   "columns": 16,
-  "generatedAt": "2027-01-01T23:42:17.915Z",
+  "generatedAt": "2027-01-02T06:23:15.552Z",
   "dataAsOf": {
     "lastRound": {
       "laliga": 23,
